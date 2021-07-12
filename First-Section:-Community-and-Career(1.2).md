@@ -179,7 +179,7 @@ Complete!</pre>
 * _Document Foundation_ released _LibreOfffice_.
 * Both projects are compatible with _Microsoft Office_.
 * Preferred format is _Open Document Format_(ODF), open and ISO standardized file format.
-* ODF lets user transfer files between operating systems and apps from various venders.
+* ODF lets user transfer files between operating systems and apps from various vendors.
 
 1. Apps offered by OpenOffice/LibreOffice:
 * Writer-Text editor, Calc-Spreadsheets, Impress-Presentation, Draw-Vector drawing, Math-Math formulas, Base-Database 
@@ -190,16 +190,25 @@ Complete!</pre>
 ### Browsers
 * Web pages can act as full featured apps accessible from anywhere without extra software.
 * Main browser in Linux are _Google Chrome_ and _Mozilla Firefox_.
-* Chrome is based on the open source browser _Chromium_(installed with distro pakage manager)
+* Chrome is based on the open source browser _Chromium_(installed with distro package manager)
 * Firefox origins linked to _Netscape_(adopted open source)
 * Mozilla has email app client_ Thunderbird_.
 * Most people use webmail instead of email app.
 * Thunderbird has extra features and integrates best with other apps.
 ***
-## Embedded Systems
-* 
+## Multimedia
+* Desktop apps are best option for multimedia content creation.
+* Video rending often needs lots of system resources, which are best managed by desktop apps.
+* Apps for multimedia:
+1. Blender-3D animations creator
+1. GIMP-image editor to create,edit, and save most bitmap files(JPEG,PNG,GIF,TIFF, and others)
+1. Inkscape-vector graphics editor with SVG(open standard for vector graphics) default, opened by any browser.
+1. Audacity-audio editor used to filter, apply effects, and convert between audio formats(MP3,WAV,OGG,FLAC,etc.)
+1. ImageMagick-command line tool coverts and edits image file types, creates PDF docs from image files and vice versa.
+* Most popular app for video playback is _VLC_. Some prefer _smplayer_
+* Local music playblack app are _Audacious_,_Banshee_,and _Amarok_ that can manage local sound file collections.
 ***
-### Linux + Cloud
+### Server Programs
 * 
 ***
 ### Check for Understanding
