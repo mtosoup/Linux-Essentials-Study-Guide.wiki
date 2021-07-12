@@ -172,10 +172,29 @@ Complete!</pre>
 
 ***
 ### Office Apps
-* 
+* Used to edit text, presentations, spreadsheets, and other formats in office environment. 
+* Apps collections called _office suites_.
+* _OpenOffice.org _suite was most used in Linux.(open source version of _StarOffice_ by _Sun Microsystems_)
+* _Oracle_ acquired Sun which sent project to _Apache Foundation_ and was renamed _Apache OpenOffice_.
+* _Document Foundation_ released _LibreOfffice_.
+* Both projects are compatible with _Microsoft Office_.
+* Preferred format is _Open Document Format_(ODF), open and ISO standardized file format.
+* ODF lets user transfer files between operating systems and apps from various venders.
+
+1. Apps offered by OpenOffice/LibreOffice:
+* Writer-Text editor, Calc-Spreadsheets, Impress-Presentation, Draw-Vector drawing, Math-Math formulas, Base-Database 
+* LibreOffice is licensed under LGPLv3 and OpenOffice is licensed under Apache License 2.0.
+* Libre can use improvements by OpenOffice. OpenOffice can't use improvements by Libre.
+* Most distros include LibreOffice as their default.
 ***
-### Independent Distros
-* 
+### Browsers
+* Web pages can act as full featured apps accessible from anywhere without extra software.
+* Main browser in Linux are _Google Chrome_ and _Mozilla Firefox_.
+* Chrome is based on the open source browser _Chromium_(installed with distro pakage manager)
+* Firefox origins linked to _Netscape_(adopted open source)
+* Mozilla has email app client_ Thunderbird_.
+* Most people use webmail instead of email app.
+* Thunderbird has extra features and integrates best with other apps.
 ***
 ## Embedded Systems
 * 
