@@ -208,15 +208,26 @@ Complete!</pre>
 * Most popular app for video playback is _VLC_. Some prefer _smplayer_
 * Local music playblack app are _Audacious_,_Banshee_,and _Amarok_ that can manage local sound file collections.
 ***
-### Server Programs
-* 
+### Programs for Server
+* Browser connects to remote computer to load a page from website: computer with browser=client  remote computer=server.
+* Server computer(desktop or specialized hardware) needs specific program to manage the info it will provide.
+* Most servers deploy open source server programs.
+* Server program _HTTP server _(_Hyper Text Transfer Protocol_). Most popular=_Apache_,_Nginx_,_lighttpd_.
+* Web pages may require ordinary files(static) or dynamic content rendered from different sources.
+* HTTP server responsible for collecting/sending data back to browser, which arranges content defined by the received HTML doc and supporting files.
+* Rendering page requires operations performed by client and server.
+* Both can use custom scripts for tasks. HTTP server applies PHP. Client(web browser) uses JavaScript.
+* Server programs might request info from other servers = HTTP server wants info from database server.
+* Database organized set of info that stores contents in formatted fashion to read, write, and link data reliably and quickly.
+* Open source database servers used in many applications.
+* Local apps connect to local database server to store data.
+* Most commonly data is organized in predefined tables(_relational database_). Most popular are _MariaDB_(from MySQL)/_PostgreSQL_
 ***
-### Check for Understanding
-1. 
-2. 
-3. 
-4. 
-5. 
+### Data Share
+* Desirable for computers on same local networks to be able to communicate.
+* One computer can act as server and a client.
+* Necessary when accessing files on another computer in the network. Accessing file on desktop from a portable device without copying it.
+
 ### Exploring Exercises
 1. 
 2. 
