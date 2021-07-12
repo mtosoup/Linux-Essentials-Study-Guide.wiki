@@ -1,8 +1,8 @@
 # [Open Source Applications](https://learning.lpi.org/en/learning-materials/010-160/1/1.2/1.2_01/)
-## About Linux
-* 
-* 
-* 
+## Intro
+* App is a program tied to user performed tasks.
+* Linux has office apps, browsers, media players, editors, etc.
+* A choice of apps to perform a certain job
 * 
 * 
 
