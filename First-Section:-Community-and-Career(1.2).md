@@ -50,16 +50,128 @@
 1. `Setting up figlet (2.2.5-2) ...`
 1. `update-alternatives: using /usr/bin/figlet-figlet to provide /usr/bin/figlet (figlet) in auto mode`
 1. `Processing triggers for man-db (2.7.6.1-2) ...`
+* All files copied to correct locations after download, any other configuration will be performed and command is available
+ 
+<pre>$ figlet Awesome!
+    _                                         _
+   / \__      _____  ___  ___  _ __ ___   ___| |
+  / _ \ \ /\ / / _ \/ __|/ _ \| '_ ` _ \ / _ \ |
+ / ___ \ V  V /  __/\__ \ (_) | | | | | |  __/_|
+/_/   \_\_/\_/ \___||___/\___/|_| |_| |_|\___(_)</pre>
+
+* RPM package distro searches are performed using _yum search package_name_ or _dnf search package_name_.
+* RPM search commands accept descriptive terms(see below).
+
+<pre>$ <strong>yum search speaking cow</strong>
+Last metadata expiration check: 1:30:49 ago on Tue 23 Apr 2019 11:02:33 PM -03.
+==================== Name &amp; Summary Matched: speaking, cow ====================
+cowsay.noarch : Configurable speaking/thinking cow</pre>
+* After package location, install with _yum install package_name_ or _dnf install package_name_(see below)
+<pre>$ <strong>sudo yum install cowsay</strong>
+Last metadata expiration check: 2:41:02 ago on Tue 23 Apr 2019 11:02:33 PM -03.
+Dependencies resolved.
+==============================================================================
+ Package         Arch           Version               Repository         Size
+==============================================================================
+Installing:
+ cowsay          noarch         3.04-10.fc28          fedora             46 k
+
+Transaction Summary
+==============================================================================
+Install  1 Package
+
+Total download size: 46 k
+Installed size: 76 k
+Is this ok [y/N]: <strong>y</strong></pre>
+* The package and dependencies will be downloaded and installed(see below)
+<pre>Downloading Packages:
+cowsay-3.04-10.fc28.noarch.rpm                    490 kB/s |  46 kB     00:00
+==============================================================================
+Total                                              53 kB/s |  46 kB     00:00
+Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+Preparing        :                                                          1/1
+Installing       : cowsay-3.04-10.fc28.noarch                               1/1
+Running scriptlet: cowsay-3.04-10.fc28.noarch                               1/1
+Verifying        : cowsay-3.04-10.fc28.noarch                               1/1
+
+Installed:
+cowsay.noarch 3.04-10.fc28
+
+Complete!</pre>
+* Cowsay action fits name.
+<pre>$ cowsay "Brought to you by yum"
+ _______________________
+&lt; Brought to you by yum &gt;
+ -----------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||</pre>
+
+* Figlet and cowsay are a way to get attention of others to important info.
 ***
 
-### Red Hat Family
-* 
-* 
+### Remove Package
+* Uses same commands as install. All commands accept the _remove_ keyword to uninstall a package.
+* DEB use _apt-get remove package_name_/_apt remove package_name_.
+* RPM uses _yum remove package_name_/_dnf remove package_name_.
+* Use sudo for removal.
+* Remove package _figlet_ from DEB distro.
+<pre>$ <strong>sudo apt-get remove figlet</strong>
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+The following packages will be REMOVED:
+  figlet
+0 upgraded, 0 newly installed, 1 to remove and 0 not upgraded.
+After this operation, 741 kB disk space will be freed.
+Do you want to continue? [Y/n] <strong>Y</strong></pre>
+
+* Confirm to erase.(removing below)
+<pre>(Reading database ... 115775 files and directories currently installed.)
+Removing figlet (2.2.5-2) ...
+Processing triggers for man-db (2.7.6.1-2) ...</pre>
+
+* Remove _cowsay_ package from RPM distro.
+<pre>$ <strong>sudo yum remove cowsay</strong>
+Dependencies resolved.
+==================================================================================
+ Package          Arch             Version                Repository         Size
+==================================================================================
+Removing:
+ cowsay           noarch           3.04-10.fc28           @fedora            76 k
+
+Transaction Summary
+==================================================================================
+Remove  1 Package
+
+Freed space: 76 k
+Is this ok [y/N]: <strong>y</strong></pre>
+
+* Confirm to erase package.(see erasing below)
+<pre>Running transaction check
+Transaction check succeeded.
+Running transaction test
+Transaction test succeeded.
+Running transaction
+  Preparing        :                                                          1/1
+  Erasing          : cowsay-3.04-10.fc28.noarch                               1/1
+  Running scriptlet: cowsay-3.04-10.fc28.noarch                               1/1
+  Verifying        : cowsay-3.04-10.fc28.noarch                               1/1
+
+Removed:
+  cowsay.noarch 3.04-10.fc28
+
+Complete!</pre>
+* Config files are kept for package reinstall.
+
 ***
-
-
-
-### SUSE Family
+### Office Apps
 * 
 ***
 ### Independent Distros
