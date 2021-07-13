@@ -285,7 +285,7 @@ Complete!</pre>
 * LAMP is Linux operating system, Apache HTTP server, MySQL(or MariaDB) database and PHP programming.
 * LAMP servers are popular for running web servers. All of the programming languages described before can implement such applications too.
 
-## Check for Understanding Answers
+## Check for Understanding 
 1. Identify if commands are for Debian or Red Hat packaging systems:
 * dpkg=   rpm=    apt-get=   yum=   dnf=  
 2. What is command to install Blender on Ubuntu? After install, how can you execute program?
@@ -295,7 +295,24 @@ Complete!</pre>
 6. Name the app for opening and editing each of the file formats:
 * png=   doc=   xls=   ppt=   wav=
 7. Name software package for sharing files between Windows and Linux machines on a local network.  
-### Exploring Questions
-1. 
-2. 
-3.
+## Exploring Questions
+1. How could you automatically remove package named _cups_ and its configuration files from DEB system? 
+2. Which software package can convert TIFF to JPEG at the command line?
+3. Which software package is needed to open Microsoft Word docs sent by a Windows user?
+
+***
+## Check for Understanding Answers
+1. Identify if commands are for Debian or Red Hat packaging systems:
+* dpkg=Debian   rpm=Red Hat    apt-get=Debian   yum=Red Hat  dnf=Red Hat 
+2. What is command to install Blender on Ubuntu? After install, how can you execute program?
+* apt-get install blender. Executed directly from terminal with command blender or choosing it on app menu.
+3. Which LibreOffice suite app can be used for electronic spreadsheets? Calc
+4. Name the open source browser for the development of Chrome. Chromium
+5. What is the most popular app for editing SVG files in Linux systems? Inkscape
+6. Name the app for opening and editing each of the file formats:
+* png=Gimp doc=LibreOffice Writer xls=LibreOffice Calc  ppt=LibreOffice Impress   wav=Audacity
+7. Name software package for sharing files between Windows and Linux machines on a local network. Samba
+## Exploring Answers
+1. How could you automatically remove package named _cups_ and its configuration files from DEB system? apt-get purge cups
+2. Which software package can convert TIFF to JPEG at the command line? ImageMagick
+3. Which software package is needed to open Microsoft Word docs sent by a Windows user? LibreOffice or OpenOffice
