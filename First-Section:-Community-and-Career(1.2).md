@@ -227,11 +227,28 @@ Complete!</pre>
 * Desirable for computers on same local networks to be able to communicate.
 * One computer can act as server and a client.
 * Necessary when accessing files on another computer in the network. Accessing file on desktop from a portable device without copying it.
+* _Network File System_(NFS) is the protocol used to share files systems on Unix/Linux machines.
+* NFS allows a computer to share 1 or more directories with computers on the network, so they can read/write files to directories.
+* NFS can share an entire operating system's directory tree with clients(_thin clients_) that will use it to boot.
+* Thin clients are implemented to avoid maintenance of each OS on each machine.
+* For other types of operating systems on network the recommendation is using data sharing protocol understood by all.
+* _Samba_,compatible with all operating systems, uses a protocol for sharing files or printers over the network.
+* _Domain controller_(central server) is a service by _Microsoft's Active Directory_ manages access to different local and remote resources. 
+* Linux workstations can use a domain controller by using Samba or an authentication subsystem called * SSSD.
+* Samba version 4 can work as a dc on heterogeneous networks.
+* _Nextcloud _and _ownCloud_ are cloud computing solutions capable of providing methods of web based data sharing.
+* _Netxtcloud_ is a spin-off(_fork_) of _ownCloud_.
+* Shared features = file sharing/sync, collaborative workspaces, calendar, contacts and mail, all through desktop, mobile/web interfaces.
+* Nextcloud has private audio/video conferencing. ownCloud focuses on file sharing/integration with third-party software.
+* Many more features are plugins which can be activated later as needed.
+* Nextcloud and ownCloud offer paid version with extra features and support that can be installed free on a private server to keep sensitive data.
+* As all services need HTTP communication and are written in PHP they must be installed on a previously configured web server, like Apache.
+* Enable HTTPS to encrypt all connections when installing NextCloud/ownCloud on a personal server.
 
-### Exploring Exercises
-1. 
-2. 
-3. 
+### Network Admin
+* Usually network configuration is done by programs on the router responsible for setting up/checking the network availability. 
+* Network services _DHCP(Dynamic Host Configuration Protocol)/DNS(Domain Name System)_ are used for configuration.
+1. DHCP assigns IP address to host using a network cable or via a wireless network.
 ***
 ### Check for Understanding Answers
 1. 
