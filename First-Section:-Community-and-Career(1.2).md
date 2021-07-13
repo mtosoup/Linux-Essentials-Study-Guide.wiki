@@ -263,13 +263,38 @@ Complete!</pre>
 * IP address of the DNS server is given by the ISP's DHCP server and used by connected systems to translate domain names to IP addresses.
 ***
 ## Programming Languages
-* Programs can be a single file or complex system that the OS treats as instructions to be interpreted and performed 
+* Programs can be a single file or complex system that the OS treats as instructions to be interpreted and performed by processor and other devices.
+* Linux systems give developers a chance to understand, modify, or create software that fits their needs.
+* Programs begin as text files(_source code_) written in a human-friendly way to describe how the programs work.
+* Computer processor can't directly execute this code.
+* Interpreted languages = _scripting languages_.
+1. _Compiled languages_  use a _compiler_ to convert source code to a _binary file_ which can be executed.
+* Programs might have to be re-compiled on different computers because compiled binary is specific to a particular processor.
+1. _Interpreted languages_ doesn't need to be previously compiled.
+* Interpreter reads source code and executes instructions each time program runs.
+* Development is easier and faster but interpreted programs are slower than compiled programs.
+### Popular Languages
+1. Javascript-used on web pages originally for form validation routines. Create complex apps on servers and mobile devices.
+1. C-compiled language related operating systems,particularly Unix. Write any program for almost any device. Advantage flexibility/speed. After compilation program runs only in targeted system. 
+* C source code is converted to binary machine code.
+1. Java-compiled language, programs written are portable. Java source code converted to _bytecode_ executed in _Java Virtual Machine_.
+1. Perl-intepreted language process text content. regular expressions focus for text filtering/parsing.
+1. Shell- like Bash shell, is interpreted language, also an interactive interface to run programs. _Shell scripts_ can automate complex or repetitive tasks.
+1. Python-interpreted language and good way to start learning programming.
+1. PHP-interpreted language, most used as a server scripting language for generating web content. PHP programs produce dynamic content for HTML pages. 
+* LAMP is Linux operating system, Apache HTTP server, MySQL(or MariaDB) database and PHP programming.
+* LAMP servers are popular for running web servers. All of the programming languages described before can implement such applications too.
+
 ## Check for Understanding Answers
-1. 
-2. 
-3. 
-4. 
-5. 
+1. Identify if commands are for Debian or Red Hat packaging systems:
+* dpkg=   rpm=    apt-get=   yum=   dnf=  
+2. What is command to install Blender on Ubuntu? After install, how can you execute program?
+3. Which LibreOffice suite app can be used for electronic spreadsheets?
+4. Name the open source browser for the development of Chrome.
+5. What is the most popular app for editing SVG files in Linux systems?
+6. Name the app for opening and editing each of the file formats:
+* png=   doc=   xls=   ppt=   wav=
+7. Name software package for sharing files between Windows and Linux machines on a local network.  
 ### Exploring Questions
 1. 
 2. 
