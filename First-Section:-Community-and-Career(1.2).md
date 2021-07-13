@@ -18,7 +18,7 @@
 * Dpkg, rpm, yum, and dnf work with catalogues of packages, download new packages and dependencies, and check for newer versions of installed packages.
 ***
 
-### Package Install
+## Package Install
 * Command figlet command execution in terminal:
 1. `$ figlet`
 2. `-bash: figlet: command not found`
@@ -116,7 +116,7 @@ Complete!</pre>
 * Figlet and cowsay are a way to get attention of others to important info.
 ***
 
-### Remove Package
+## Remove Package
 * Uses same commands as install. All commands accept the _remove_ keyword to uninstall a package.
 * DEB use _apt-get remove package_name_/_apt remove package_name_.
 * RPM uses _yum remove package_name_/_dnf remove package_name_.
@@ -171,7 +171,7 @@ Complete!</pre>
 * Config files are kept for package reinstall.
 
 ***
-### Office Apps
+## Office Apps
 * Used to edit text, presentations, spreadsheets, and other formats in office environment. 
 * Apps collections called _office suites_.
 * _OpenOffice.org _suite was most used in Linux.(open source version of _StarOffice_ by _Sun Microsystems_)
@@ -187,7 +187,7 @@ Complete!</pre>
 * Libre can use improvements by OpenOffice. OpenOffice can't use improvements by Libre.
 * Most distros include LibreOffice as their default.
 ***
-### Browsers
+## Browsers
 * Web pages can act as full featured apps accessible from anywhere without extra software.
 * Main browser in Linux are _Google Chrome_ and _Mozilla Firefox_.
 * Chrome is based on the open source browser _Chromium_(installed with distro package manager)
@@ -208,7 +208,7 @@ Complete!</pre>
 * Most popular app for video playback is _VLC_. Some prefer _smplayer_
 * Local music playblack app are _Audacious_,_Banshee_,and _Amarok_ that can manage local sound file collections.
 ***
-### Programs for Server
+## Programs for Server
 * Browser connects to remote computer to load a page from website: computer with browser=client  remote computer=server.
 * Server computer(desktop or specialized hardware) needs specific program to manage the info it will provide.
 * Most servers deploy open source server programs.
@@ -223,7 +223,7 @@ Complete!</pre>
 * Local apps connect to local database server to store data.
 * Most commonly data is organized in predefined tables(_relational database_). Most popular are _MariaDB_(from MySQL)/_PostgreSQL_
 ***
-### Data Share
+## Data Share
 * Desirable for computers on same local networks to be able to communicate.
 * One computer can act as server and a client.
 * Necessary when accessing files on another computer in the network. Accessing file on desktop from a portable device without copying it.
@@ -245,12 +245,21 @@ Complete!</pre>
 * As all services need HTTP communication and are written in PHP they must be installed on a previously configured web server, like Apache.
 * Enable HTTPS to encrypt all connections when installing NextCloud/ownCloud on a personal server.
 
-### Network Admin
+## Network Admin
 * Usually network configuration is done by programs on the router responsible for setting up/checking the network availability. 
 * Network services _DHCP(Dynamic Host Configuration Protocol)/DNS(Domain Name System)_ are used for configuration.
-1. DHCP assigns IP address to host using a network cable or via a wireless network.
+###  DHCP 
+* Assigns IP address to host using a network cable or via a wireless network.
+* ISP's DHCP server will provide IP address to requesting device.
+* DHCP server in LANs automatically provide IP addresses to all connected devices.
+* DHCP not configured or working = manual configuration of each device on network.
+* Not pratical to manually set IP address on small/large networks is reason most routers have DHCP server per-configured by default.
+### DNS
+* Domain names are easier to remember than IP addresses.
+* Domain name needs to be translated to an IP address by a DNS server.
+* IP address of the DNS server is given by the ISP's DHCP server and used by connected systems to translate domain names to * IP addresses
 ***
-### Check for Understanding Answers
+## Check for Understanding Answers
 1. 
 2. 
 3. 
