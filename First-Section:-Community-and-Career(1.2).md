@@ -244,10 +244,13 @@ Complete!</pre>
 * Nextcloud and ownCloud offer paid version with extra features and support that can be installed free on a private server to keep sensitive data.
 * As all services need HTTP communication and are written in PHP they must be installed on a previously configured web server, like Apache.
 * Enable HTTPS to encrypt all connections when installing NextCloud/ownCloud on a personal server.
-
+***
 ## Network Admin
 * Usually network configuration is done by programs on the router responsible for setting up/checking the network availability. 
 * Network services _DHCP(Dynamic Host Configuration Protocol)/DNS(Domain Name System)_ are used for configuration.
+* Both can be modified by using the web interface of the router.
+* Ability to restrict IP assignment only to known device/associate a fixed IP address to specific machines.
+* Choice to change default DNS server of ISP. DNS servers provided by Google or OpenDNS are alternatives.
 ###  DHCP 
 * Assigns IP address to host using a network cable or via a wireless network.
 * ISP's DHCP server will provide IP address to requesting device.
@@ -257,8 +260,10 @@ Complete!</pre>
 ### DNS
 * Domain names are easier to remember than IP addresses.
 * Domain name needs to be translated to an IP address by a DNS server.
-* IP address of the DNS server is given by the ISP's DHCP server and used by connected systems to translate domain names to * IP addresses
+* IP address of the DNS server is given by the ISP's DHCP server and used by connected systems to translate domain names to IP addresses.
 ***
+## Programming Languages
+* Programs can be a single file or complex system that the OS treats as instructions to be interpreted and performed 
 ## Check for Understanding Answers
 1. 
 2. 
