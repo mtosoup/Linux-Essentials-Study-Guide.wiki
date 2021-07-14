@@ -31,14 +31,17 @@
 * Countless licenses for FOSS. Free software movement rejects many open source licenses as "free".
 ***
 
-### Red Hat Family
-* 
-* 
+## Licenses
+* A company transfers the **product's rights of use** and user contractually agrees to those rights.
+* German law allows author(Urheber) to give permission to use work, author can't assign/give up authorship.
+* American law allows author to assign/give up authorship.
+* The different versions or mixes of licenses cause confusion or even legal disputes.
+* Representatives of free software and advocates of open source movement created their own organizations based on their principles.
 ***
 
 
 
-### SUSE Family
+## Copyleft
 * 
 ***
 ### Independent Distros
