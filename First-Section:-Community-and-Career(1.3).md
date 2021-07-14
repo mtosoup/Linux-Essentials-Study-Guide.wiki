@@ -38,11 +38,21 @@
 * The different versions or mixes of licenses cause confusion or even legal disputes.
 * Representatives of free software and advocates of open source movement created their own organizations based on their principles.
 ***
-
-
-
 ## Copyleft
-* 
+* **FSF** has **created** the GNU General Public License(**GPL**), which is used by projects, like the **Linux kernel**.
+* GNU Lesser General Public License(**LGPL**) governs combination of free software with code modifications where source code for modifications don't have to be publicly released. 
+1. GNU Affero General Public License(**AGPL**) covers **selling access** to **hosted software**.
+2. GNU Free Documentation License(**FDL**) **extends freedom principles** to software **documentation**.
+* FSF recommends or denounces third-party software licenses, and affiliated projects such as GPL-Violations.org examine alleged free license violations.
+* **FSF** calls **principle** which free licenses applies to modified variants* of software **copyleft**-contrast copyright.
+* Transfer principles of software license as unrestricted as possible to future variants of the software to avert later restrictions.
+* Two software components licensed under different copyleft licenses might not be combinable, since licenses can't be transferred to the subsequent product at the same time.
+* **LGPL **permits the **connect**ion of **free software** with "**non-free**" **components** using** libraries**.
+* **Libraries** have **subroutines or routines **used by other programs.
+* **Proprietary **software calls a **subroutine **from a **free library**.
+* **Dual Licensing** = one **software licensed** under **different licenses**. (Example: free and proprietary licenses)
+* Use case is free version respecting copyleft and paid version which frees licensee from restrictions.
+* Choice of license should be made with caution
 ***
 ### Independent Distros
 * 
