@@ -21,8 +21,14 @@
 
 ### Open Source vs. Free
 * Free and Open Source Software(**FOSS**) and Free/Libre and Open Source Software(**FLOSS**) point to **idea of freedom**.
-* **Stallman** founded the GNU is not Unix(**GNU**) project in **1985** as an initiative to create a way-namely
-* 
+* **Stallman** founded the GNU is not Unix(**GNU**) project in **1985** as an initiative to **create a way**-specifically the OS Unix-from scratch, for **public use and continuous improvement**.
+* **Source code availability** was **technical/organizational need**. In its self-image the free software movement is a **social/political** movement.
+* **Openness **of source code is a defining feature which **created** a **practical approach** to software **development**.
+* **Free software and open source software** use the **same methods** to work on the **same thing**.
+* **Conflicts** between the 2 happen when **joint work results** **don't correspond** to goals of **both **movements.
+* Conflict can arise when **source code** is **revealed **but **doesn't respect the 4 freedoms** of free software, for **example** when there are **restrictions on disclosure,change, or connections with other software components**.
+* **License** determines software **conditions** for **use, distribution, and modification**.
+* Countless licenses for FOSS. Free software movement rejects many open source licenses as "free".
 ***
 
 ### Red Hat Family
