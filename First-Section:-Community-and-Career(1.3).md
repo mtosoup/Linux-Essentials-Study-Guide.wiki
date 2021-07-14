@@ -82,8 +82,18 @@
 5. **CC BY-NC-SA (“Attribution-NonCommercial-ShareAlike”)**-As BY-NC, except **work** may **only** be **shared** under **same conditions**(i.e. copyleft-like license).
 6. **CC BY-NC-ND (“Attribution-NonCommercial-NoDerivatives”)**-**most restrictive**: **distribution allowed** with **attribution** of **author**, but **only unchanged** and under **non-commercial** conditions. 
 ***
-### Linux + Cloud
-* 
+## Open Source Business Models
+* FLOSS environment must develop sustainable business models to continue to thrive.
+1. The collection of money donations(**crowdfunding**) via a **platform** like **Kickstarter** is one approach.
+* **Donors** get **pre-defined bonus** from **developers** in the **event of success**. 
+2. Another is **dual licensing**-free software offered in parallel under a more restrictive or proprietary license, which gives customer more services.
+*  Developed under GPL, **ownCloud** offers "**Business Edition"** under a **proprietary license**.
+3. Another **FLOSS business model** is **professional services**. AN example is ownCloud.
+* Companies lack technical knowledge to set up/operate critical software so they **buy professional services**(**consulting, maintenance, helpdesk**).
+* Companies transfers risks of operation to the manufacturer of the service.
+* Software can become successful and popular. Moodle offers **certification **of trainers, who **show **their **knowledge** to **potential clients**.
+4. Another model is **Software as a Service(SaaS)**-**cloud provider** runs **software** like Customer Relationship Management**(CRM)** or Content Management System(**CMS**) on their servers and **give** customers **access to **installed **app**.
+* Customer pays for use of software using different parameters
 ***
 ### Check for Understanding
 1. 
