@@ -1,23 +1,27 @@
 # [Open Source Applications](https://learning.lpi.org/en/learning-materials/010-160/1/1.2/1.2_01/)
 ## Intro
-* App is a program tied to user performed tasks.
-* Linux has office apps, browsers, media players, editors, etc.
-* A choice of apps to perform a certain job
-* 
-* 
-
+* Misconceptions between **Free software** and **open source software**.
+* **Software **regarded as **property** is called **proprietary**.
 ***
 
-## Distros
-* 
-* 
-* 
-* 
+## Criteria of Free Software
+* **"Free"** is **not **related to **"free of charge" **in the context of** free software**.
+* **Free Software Foundation(FSF)** founded by **Richard Stallman**.
+* Stallman has **"four essential freedoms"** starting from 0:
+1. “The freedom to run the program as you wish, for any purpose (**freedom 0**).”
+* Where,how, and **reason for use** **can't be prescribed/restricted**.
+2. “The freedom to study how the program works, and change it so it does your computing as you wish (**freedom 1**). Access to the source code is a precondition for this.”
+* **Requires individual users and software companies** to make **source code changes available** in a **readable** form.
+3. “The freedom to redistribute copies so you can help others (**freedom 2**).”
+* Explicitly **encourages** the **sharing of software** to build a **community** to better **develop and improve software**.
+4. “The freedom to distribute copies of your modified versions to others (**freedom 3**). By doing this you can give the whole community a chance to benefit from your changes. Access to the source code is a precondition for this.”
+***Anyone **who makes software changes** has right** to make it available to **distribute**. Software **must be free** and **without restrictions** to original freedoms.
+* If a group has **differing ideas** from original authors, it can **create** its own branch(**fork**) while **keep**ing obligatory **freedoms**.
 ***
 
-### Debian Family
-* 
-*  
+### Open Source vs. Free
+* Free and Open Source Software(**FOSS**) and Free/Libre and Open Source Software(**FLOSS**) point to **idea of freedom**.
+* **Stallman** founded the GNU is not Unix(**GNU**) project in **1985** as an initiative to create a way-namely
 * 
 ***
 
