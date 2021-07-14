@@ -93,26 +93,62 @@
 * Companies transfers risks of operation to the manufacturer of the service.
 * Software can become successful and popular. Moodle offers **certification **of trainers, who **show **their **knowledge** to **potential clients**.
 4. Another model is **Software as a Service(SaaS)**-**cloud provider** runs **software** like Customer Relationship Management**(CRM)** or Content Management System(**CMS**) on their servers and **give** customers **access to **installed **app**.
-* Customer pays for use of software using different parameters
+* **Customer pays** for **use** of **software** **based on** different **parameters**. 
+* Availability/Security play role as business-critical factors.
+5. The **customer-specific extensions into free software** model is **common** in **smaller projects**.
+* Usually **customer decides** how to move forward with these extensions(**release them** or **keep them as part of her/his business** model). 
 ***
 ### Check for Understanding
-1. 
-2. 
-3. 
-4. 
-5. 
+1. Summarize each of the "four freedoms" of the Free Software Foundation
+* freedom 0-
+* freedom 1-
+* freedom 2-
+* freedom 3-
+2.What words make the acronym FLOSS? 
+3. Under which license could you ensure that a developed software and the future changes based on it all remain free?
+4. Label the licenses as permissive or copyleft.
+* Simplified BSD License-                  *GPL version 3-               * CC BY-                  * CC BY-SA-
+5. How can a web app published under a free license earn money?
 ### Exploring Exercises
-1. 
-2. 
-3. 
-***
+1. Under which license(including version) are these apps available?
+* Apache HTTP Server-
+* MySQL Community Server-
+* Wikipedia articles (English)-
+* Mozilla Firefox-
+* GIMP-
+2. What steps do you follow to release software under GNU GPL v3? 
+3. Can you combine proprietary software with free software under GPL v3? What must you consider?
+4. Why did FSF release the GNU Affero General Public License(GNU AGPL) as a supplement to the GNU GPL?
+5. What are three examples of free software that have a "Business Edition"(paid version)? 
+
 ### Check for Understanding Answers
-1. 
-2. 
-3. 
-4. 
-5. 
-### Exploring Questions
-1. 
-2. 
-3.
+1. Summarize each of the "four freedoms" of the Free Software Foundation
+* freedom 0- run software
+* freedom 1- study/modify software(source code)
+* freedom 2- distribute software
+* freedom 3- distribute modified software
+2.What words make the acronym FLOSS? Free/Libre Open Source Software
+3. Under which license could you ensure that a developed software and the future changes based on it all remain free? GPL version 3
+4. Label the licenses as permissive or copyleft.
+* Simplified BSD License-permissive        *GPL version 3-copyleft        * CC BY-permissive        * CC BY-SA-copyleft
+5. How can a web app published under a free license earn money?
+* Dual Licensing
+* Offering hosting, services, support
+* Developing proprietary extensions
+### Exploring Exercises
+1. Under which license(including version) are these apps available?
+* Apache HTTP Server-Apache License 2.0
+* MySQL Community Server-GPL 2.0
+* Wikipedia articles (English)-Creative Commons Attribution Share-Alike license (CC-BY-SA)
+* Mozilla Firefox-Mozilla Public License 2.0
+* GIMP-LGPL 3
+2. What steps do you follow to release software under GNU GPL v3? 
+* Secure yourself against the employer with a copyright waiver so you can specify the license.
+* Add a copyright notice to each file.
+* Add a file called COPYING with the full license text to your software.
+* Add a reference to license in every file.
+3. Can you combine proprietary software with free software under GPL v3? What must you consider?
+* Combination is possible if the proprietary software and free software remain separate from each other. The separation is technically guaranteed/recognizable for the users. If  the free software becomes part of your product, you must publish the product under the GPL using to the copyleft principle.
+4. Why did FSF release the GNU Affero General Public License(GNU AGPL) as a supplement to the GNU GPL?
+* The GNU AGPL closes a license gap that arises especially with free software hosted on a server: The GNU AGPL, specifies that software must be made available for download with all changes.
+5. What are three examples of free software that have a "Business Edition"(paid version)? MySQL, Zammad, Nextcloud
