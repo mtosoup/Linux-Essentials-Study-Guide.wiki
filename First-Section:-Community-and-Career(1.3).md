@@ -52,12 +52,21 @@
 * **Proprietary **software calls a **subroutine **from a **free library**.
 * **Dual Licensing** = one **software licensed** under **different licenses**. (Example: free and proprietary licenses)
 * Use case is free version respecting copyleft and paid version which frees licensee from restrictions.
-* Choice of license should be made with caution
+* Choice of license should be made with caution since project development relies of this decision.
 ***
-### Independent Distros
-* 
-***
-## Embedded Systems
+## Defining open source and permissive Licenses
+* Open Source Initiative(**OSI**) **founded** in 1998 by **Eric S. Raymond and Bruce Perens** is mainly concerned with licensing issues.
+* OSI **Open Source Definition**= standardize **procedure** to **check** software **licenses **for **compliance**.
+* 80+ recognized open source licenses on OSI website. List **"OSI-approved"** that **contradict copyleft**, especially **BSD licenses** group.
+* **The Berkeley Software Distribution(BSD)** ,a **variant** of the **Unix OS**,  developed at Berkeley, later **gave rise** to free projects such as **NETBSD, FreeBSD, and OpenBSD**
+* The licenses of these projects **don't have** the **goal** of **establishing terms** of **use** of **modified variants**(**permissive**).
+* **Maximum freedom** should help software be distributed by letting **editors decide** how to proceed with the **edits**-open source or closed source.
+* **2-Clause BSD** also called **Simplified BSD License or FreeBSD** has **two rules**:
+* Redistribution and use in source and binary forms, with/without modification are permitted provided that the following conditions are met:
+1. Redistribution of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistribution in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+## Creative Commons
 * 
 ***
 ### Linux + Cloud
