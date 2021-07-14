@@ -67,7 +67,20 @@
 2. Redistribution in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
 
 ## Creative Commons
-* 
+* Preparation/provision of knowledge and the creative cooperation in solving tasks are extensions of open source.
+* Attempts to convert specific requirements from scientific work to digitized works of art "in the spirit of open source".
+* **Creative Commons(CC)**  believes in enabling sharing and reuse of creativity and knowledge through the provision of free legal tools.
+* The focus of rights assignment goes back from the distributor to the author.
+* The **author** makes her/his **works available **as a **contribution** to a **general process** of **exchange and cooperation**.
+* Author makes her/his work **accessible** to the **community**, but **chooses** from a set of features to determine the **restriction level** of the **license**.
+* **"Choose a License** principle creates recommended license that author can assign.
+### Six combinations and licenses of CC:
+1. **CC BY("Attribution")**- **free** license allows **anyone** to **edit** and **distribute** the work with **credit** to **author**.
+2. **CC BY-SA("Attribution-ShareAlike")**-Like CC BY, except **modified work** only **distributed** under **same license**. Principle reminds of copyleft, "inherited" license.
+3. **CC BY-ND("Attribution-NoDerivatives")**-Like CC BY, except **work** may **only** be **passed** on **unmodified**.
+4. **CC BY-NC("Attribution-NonCommercial")**- work may be **edited** and **distributed** by **naming** the **author**, but only under **non-commercial** conditions.
+5. **CC BY-NC-SA (“Attribution-NonCommercial-ShareAlike”)**-As BY-NC, except **work** may **only** be **shared** under **same conditions**(i.e. copyleft-like license).
+6. **CC BY-NC-ND (“Attribution-NonCommercial-NoDerivatives”)**-**most restrictive**: **distribution allowed** with **attribution** of **author**, but **only unchanged** and under **non-commercial** conditions. 
 ***
 ### Linux + Cloud
 * 
