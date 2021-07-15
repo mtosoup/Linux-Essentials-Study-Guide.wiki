@@ -1,4 +1,4 @@
-# [https://learning.lpi.org/en/learning-materials/010-160/2/2.1/2.1_02/](Command Line Basics 2.1.2)
+# [https://learning.lpi.org/en/learning-materials/010-160/2/2.1/2.1_02/](Command Line Basics)
 ## Intro
 * 
 * 
