@@ -44,10 +44,24 @@ arrelia login:</pre>
 1. GanttProject or ProjectLibre can replace Microsoft Project. Both are compatible with Project Files.
 ***
 ## Industry Uses
-* 
+* **Linux is **utilized in software and Internet industries due to its **stability, flexibility, and performance**.
+* **Vendors** can offer **low cost** service with **scalability**.
+* Large amount of **Linux system **run in **cloud** on a **IaaS, PaaS, or SaaS model**.
+1. Infrastructure as a Service(IaaS) offers **access** to** virtual machines** that are **guest operating systems** on a **host machine** **using** a **hypervisor**.
+* **Hypervisor** allows** guest **operating systems to **run** by **separating/managing resources** **on** the **host** to those guests(**virtualization**).
+* Pay only for resources in IaaS.
+* Xen, KVM, VirtualBox are open source hypervisors. 
+* **Xen** is likely the** oldest**. 
+* **KVM**, used in **public and private cloud**, is the most **popular** with development sponsored by **RedHat**.
+* Oracle's **Virtual Box** is used by **end users** due to its **simplicity**.
+* **OpenStack** is an **open source** software that can be **use various hypervisors** for a **IaaS cloud environment on premise**
+2. Platform as a Service(**PaaS**) gives users access to a **platform** to **deploy and run applications**.
+* Heroku is a PaaS to run code without maintaining containers and virtual machines.
+3. Software as a Service(**SaaS**) is usually **subscription-based** and **accessed** in a web **browser**. **Dropbox and Salesforce** are examples.
+
 ***
 ## Privacy Issues
-* 
+* Almost all browser actions are tracked and analyzed. Security and tracking prevention are important for internet safety.
 ***
 ## Cookies
 * 
