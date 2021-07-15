@@ -126,6 +126,17 @@ arrelia login:</pre>
 * Using **cryptographic hash functionality** GnuPG **guarantees no changes** **after** the **signature **because changes make signature invalid.
 ***
 ## Disk Encryption
+* Secure data by encrypting your whole disk or partition.
+* **Two **methods are **stacked** and **block** device encryption.
+1. **Stacked** are done on top of existing filesystem. 
+* **Files/Directories** are **encrypted before** storage and **decrypted after **reading.
+* Stored content on host system is usually replace by random-looking data but still exist in filesystem.
+* **EncFS** is an **easy** to use **stack method **to secure Linux data without requiring root privileges and works on existing filesystems.
+2. **Block device** done below filesystem layer making sure all that is written is encrypted.
+* Offline the block appears as a big section of random data. 
+* Metadata, directory structure, and permissions are encrypted.
+* De-facto **standard** for **block** encryption on Linux is **dm-crypt** which is** kernel native** and **used** with **LUKS(Linux Unified Key Setup) **extension.
+* LUKS is uses a platform-independent standard for use with different tools.
 ***
 
 
