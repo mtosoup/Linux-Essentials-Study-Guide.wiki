@@ -117,6 +117,13 @@ arrelia login:</pre>
 * TLS is used on HTTPS protocol(**HTTP over TLS**)-allows **sending sensitive data** through the **web**.
 ***
 ## File and E-mail Encyption w/GnuPG
+* **GnuPG(GNU Privacy Guard)**-open source **implementation of OpenPGP** an international standard codified in RFC 4880.
+* **GnuPG** can** sign, encrypt**, and **decrypt** **texts, emails, files, directories,** and **disk partitions**.
+* Uses public-key cryptography to make a pair of files containing public/private key. 
+* Public key encrypts data which the private key can decrypt.
+* Private key can be used to sign files or email. Digital signature works like a real signature.
+* The receiver can view your signature as valid.
+* Using **cryptographic hash functionality** GnuPG **guarantees no changes** **after** the **signature **because changes make signature invalid.
 ***
 ## Disk Encryption
 ***
