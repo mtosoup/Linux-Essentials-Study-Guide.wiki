@@ -25,14 +25,23 @@
 * Machines were simple computers without graphics that were used on first version of Unix.
 * **Gnome Terminal, Konsole, Xterm** are apps that **give access **to **command line environment** allowing **interaction with** a **shell**.
 * Look at app menu of distro when choosing a terminal application.
-* The **terminal** can be **access**ed using the **virtual TTY**. Press C**trl + ALt + F#**. F# represent a function key.
-* 
+* The **terminal** can be **access**ed using the **virtual TTY**. Press Ctrl + ALt + F#**. F# represent a function key.
+* Some combos might run session manager or graphical environment. Others will show a prompt like below:
+<pre>Ubuntu 18.10 arrelia tty3
+arrelia login:</pre>
+* **arrelia** in this instance, is the **hostname** and **tty3(Ctrl + Alt + F3)** is the **terminal**.
+* After entering your login info there will be no graphical environment nor mouse availability without starting X or Wayland. 
 ***
-
-
-
 ## Presentations and Projects
-* 
+* LibreOffice **Impress**, a part of the office suite called LibreOffice, is an open source **tool for presentations**.
+* **Impress** can **save PPT/PPTX** files native to **PowerPoint**. **ODP** is **native** Impress **format**.
+* ODP is part of Open Document Format which is a international standard for this type of file.
+* Everyone can implement the format w/out paying.
+* Choice to use other presentation software and take your files with you that will probably be compatible with those newer softwares. 
+* Code focused tools for presentations:
+1. **Beamer** is a **LaTex class** to create slide presentations using LaTex code. LaTex is typsetting system used for writing scientific documents with complex math symbols.
+1. Reveal.js(NPM package) lets you create presentations using the web.
+1. GanttProject or ProjectLibre can replace Microsoft Project. Both are compatible with Project Files.
 ***
 ## Industry Uses
 * 
