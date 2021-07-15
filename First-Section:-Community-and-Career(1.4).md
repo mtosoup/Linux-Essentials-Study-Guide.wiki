@@ -84,12 +84,24 @@ arrelia login:</pre>
 ## "Private" Windows
 * Not as private as most think.
 * Use **Ctrl + shift + P **in **Firefox**. Use** Ctrl + Shift + N** in **Chrome**.
-* Private windows keep configuration or data from standard profile. After closing the session data is deleted and leaves no trace on computer.
-* Private windows allow you to avoid cookie tracking.
-* Access email or bank websites in private mode on a public computer.
-* Public computer present threats of malware or key loggers.
+* Private windows k**eep configuration or data from standard profile**. After **closing** the session **data is deleted** and leaves no trace on computer.
+* Private windows allow you to **avoid cookie tracking**.
+* Access** email or bank websites** in **private mode** on a **public computer**.
+* **Public computer** present **threats **of **malware** or **key loggers**.
 ***
 ## Passwords
+* Invaders guess simple passwords.
+* Making a sentence that reminds you of a service and picking the first letter of each word is a way to create a good password.
+* The above method has limitations because so many services require passwords.
+* Don't recycle passwords.
+* **Password manager** is the most secure approach for passwords which **stores all passwords and usernames** in **encrypted** format. 
+* Manager is decrypted with master password.
+* Create random passwords when using password manager.
+1. **KeePass**-open source manager for storing passwords in encrypted file within file system.
+* Transparent due to open source and does use your data. Has ports for Windows, Linux, and macOS.
+2. **Bitwarden**-open source manager store data in cloud server.
+* Keep devices synchorinized and easy password access via web.
+* You can **host** your **own** version of **Bitwarden** and **allow anyone access** providing flexibility and **control** over **how their passwords** are **stored/used**.
 ***
 ## Encryption
 ***
