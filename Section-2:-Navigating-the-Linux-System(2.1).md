@@ -1,8 +1,8 @@
-# [Open Source Applications](https://learning.lpi.org/en/learning-materials/010-160/1/1.2/1.2_01/)
+# [Basics of Command Line](https://learning.lpi.org/en/learning-materials/010-160/2/2.1/2.1_01/)
 ## Intro
-* App is a program tied to user performed tasks.
-* Linux has office apps, browsers, media players, editors, etc.
-* A choice of apps to perform a certain job
+* 
+* 
+* 
 * 
 * 
 
