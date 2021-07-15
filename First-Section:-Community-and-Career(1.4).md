@@ -82,6 +82,12 @@ arrelia login:</pre>
 * This is done by adding an extra flag on the header of the HTTP request protocol(DNT: 1) when requesting data from a web server.
 ***
 ## "Private" Windows
+* Not as private as most think.
+* Use **Ctrl + shift + P **in **Firefox**. Use** Ctrl + Shift + N** in **Chrome**.
+* Private windows keep configuration or data from standard profile. After closing the session data is deleted and leaves no trace on computer.
+* Private windows allow you to avoid cookie tracking.
+* Access email or bank websites in private mode on a public computer.
+* Public computer present threats of malware or key loggers.
 ***
 ## Passwords
 ***
