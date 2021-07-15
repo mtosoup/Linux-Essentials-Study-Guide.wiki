@@ -100,12 +100,21 @@ arrelia login:</pre>
 1. **KeePass**-open source manager for storing passwords in encrypted file within file system.
 * Transparent due to open source and does use your data. Has ports for Windows, Linux, and macOS.
 2. **Bitwarden**-open source manager store data in cloud server.
-* Keep devices synchorinized and easy password access via web.
+* Keep devices synchoronized and easy password access via web.
 * You can **host** your **own** version of **Bitwarden** and **allow anyone access** providing flexibility and **control** over **how their passwords** are **stored/used**.
 ***
 ## Encryption
+* Data transferred over internet may be accessed by third parties. 
+* Data on physical media can be read by anyone with access.
+* Encrypt confidential information.
 ***
 ## TLS
+* **Transport Layer Security** protocol uses **cryptography** to offer **secure network connections**.
+* Replaced Secure Socket Layer(**SSL**) due to its security flaws.
+* ** TLS** provides **privacy/authenticity** by using **symmetric** and **public-key cryptography**.
+* Above means no snooping or changing your communication with server during the session.
+* Look for "lock" symbol on address bar.
+* TLS is used on HTTPS protocol(**HTTP over TLS**)-allows **sending sensitive data** through the **web**.
 ***
 ## File and E-mail Encyption w/GnuPG
 ***
