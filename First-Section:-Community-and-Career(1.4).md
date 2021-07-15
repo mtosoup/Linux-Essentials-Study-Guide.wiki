@@ -138,28 +138,40 @@ arrelia login:</pre>
 * De-facto **standard** for **block** encryption on Linux is **dm-crypt** which is** kernel native** and **used** with **LUKS(Linux Unified Key Setup) **extension.
 * LUKS is uses a platform-independent standard for use with different tools.
 ***
-
-
-
-
 ## Check for Understanding
-1. 
-2. 
-3. 
-4. 
-5. 
+1. When should you use a private window?
+2. Describe OpenStack.
+3. What are two valid disk encryption software?
+4. Select true or false for dm-crypt device encryption:
+* Files are encrypted before being written to the disk-
+* The entire filesystem is an encrypted blob-
+* Only files and directories are encrypted, not symlinks-
+* Don’t require root access-
+* Is a block device encryption-
+5. What is Beamer?
 ## Exploring Exercises
-1. 
-2. 
-3. 
+1. What is lightbeam?
+2. What should you remember when using a password manager?
+3. Navigate to  [ https://haveibeenpwned.com/]( https://haveibeenpwned.com/) research website and check if your email was included in data leaks.
 ***
 ## Check for Understanding Answers
-1. 
-2. 
-3. 
-4. 
-5. 
+1. When should you use a private window?
+* Leave no trace on the computer being used
+2. Describe OpenStack.
+* Project allowing creation of IaaS.
+3. What are two valid disk encryption software?
+* EncFS and dm-crypt
+4. Select true or false for dm-crypt device encryption:
+* Files are encrypted before being written to the disk-True
+* The entire filesystem is an encrypted blob-True
+* Only files and directories are encrypted, not symlinks-False
+* Don’t require root access-False
+* Is a block device encryption-True
+5. What is Beamer?- A LaTex presentation tool
 ## Exploring Questions
-1. 
-2. 
-3.
+1. What is lightbeam?
+* Mozilla extension to show first and third party sites you interact with upon visiting a URL.
+2. What should you remember when using a password manager?
+* Memorize your master password and use unique password for various services.
+3. Navigate to  [ https://haveibeenpwned.com/]( https://haveibeenpwned.com/) research website and check if your email was included in data leaks.
+* Search for email to see if it was included in a public database of stolen credentials. Update passwords if you have been affected.
