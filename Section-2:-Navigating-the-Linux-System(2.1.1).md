@@ -46,15 +46,30 @@ $ <strong>type man</strong>
 man is /usr/bin/man</pre>
 ***
 
-## Red Hat Family
-* 
-* 
+## Quoting
+* **Encapsulates data**(spaces,special characters,variables)**using ("",'')**.
+* Bash uses double quotes, single quotes, and escape characters.
+* Commands act differently due to quoting:
+<pre>$ <strong>FOURBIRDS="four birds"</strong>
+$ <strong>touch $FOURBIRDS</strong>
+$ <strong>ls -l</strong>
+-rw-r--r-- 1 bob bob     0 Mar 10 14:56 four
+-rw-r--r-- 1 bob bob     0 Mar 10 14:56 birds
+$ <strong>touch "$FOURBIRDS"</strong>
+$ <strong>ls -l</strong>
+-rw-r--r-- 1 bob bob     0 Mar 10 14:56  four
+-rw-r--r-- 1 bob bob     0 Mar 10 14:58 'four birds'
+-rw-r--r-- 1 bob bob     0 Mar 10 14:56  birds
+$ <strong>touch '$FOURBIRDS'</strong>
+$ <strong>ls -l</strong>
+-rw-r--r-- 1 bob bob     0 Mar 10 15:00 '$FOURBIRDS'
+-rw-r--r-- 1 bob bob     0 Mar 10 14:56  four
+-rw-r--r-- 1 bob bob     0 Mar 10 14:58 'four birds'
+-rw-r--r-- 1 bob bob     0 Mar 10 14:56  birds</pre>
 ***
-
-
-
-### SUSE Family
+### Double Quotes
 * 
+
 ***
 ### Independent Distros
 * 
