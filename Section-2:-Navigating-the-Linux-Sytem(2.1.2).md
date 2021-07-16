@@ -26,7 +26,16 @@ message</pre>
 * Use $ before variable name to access value:
 <pre>$ <strong>echo $message</strong>
 goodbye</pre>
-
+* With a local variable, when a new shell runs it won't inherit local variables from its parent process:
+<pre>$ <strong>echo $message people</strong>
+goodbye people
+$ <strong>bash -c 'echo $message people'</strong>
+people</pre>
+* Remove variables using **unset**:
+<pre>$ <strong>echo $message</strong>
+bye
+$ <strong>unset message</strong>
+$ <strong>echo $message</strong></pre>
 ***
 
 ## Dealing with Global Variables.
