@@ -1,43 +1,38 @@
 # [https://learning.lpi.org/en/learning-materials/010-160/2/2.1/2.1_02/](Command Line Basics)
 ## Intro
-* 
-* 
-* 
-* 
-* 
+* Shells manage a info during the shell sessions.
+* Majority of **data stored** in **variables**.
+***
+## Variables
+* Pieces of storage for data(text/numbers). Variable's value can be accessed and changed.
+* Common tool in most languages.
+* Below types are called **variable scope**.
+1. **Local Variables**
+* Only available to current shell process not inherited by sub processes.
+2. **Environmental Variables**
+* Available in **current shell and sub processes**. Can **pass configuration data** to commands. **Most** are in **capital** letters(**PATH,USER**).
+* Set of default environmental variables gives info on user's home directory. **Set** of **environmental variables **called **environment**.
+***
+
+## Variable Manipulation
+* System admin must create, change, or delete local/environmental variables.
+***
+
+## Dealing with Local Variables
+* Use equal operator(=) to set with no spaces:  **$ message=goodbye**.
+* Use echo to display: 
+<pre>$ <strong>echo message</strong>
+message</pre>
+* Use $ before variable name to access value:
+<pre>$ <strong>echo $message</strong>
+goodbye</pre>
 
 ***
 
-## Distros
-* 
-* 
-* 
+## Dealing with Global Variables.
 * 
 ***
-
-### Debian Family
-* 
-*  
-* 
-***
-
-### Red Hat Family
-* 
-* 
-***
-
-
-
-### SUSE Family
-* 
-***
-### Independent Distros
-* 
-***
-## Embedded Systems
-* 
-***
-### Linux + Cloud
+## PATH Variable
 * 
 ***
 ### Check for Understanding
