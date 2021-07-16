@@ -39,7 +39,22 @@ $ <strong>echo $message</strong></pre>
 ***
 
 ## Dealing with Global Variables.
-* 
+* **Change** variable from **local to environment** to make it available to subprocesses using command **export**:
+<pre>$ <strong>message=goodbye</strong>
+$ <strong>export message</strong></pre>
+* Simple way to export: **$ export message=bye**
+* See if subprocesses can access variable:
+<pre>$ <strong>export message=bye</strong>
+$ <strong>echo $message people</strong>
+bye people
+$ <strong>bash -c 'echo $message people'</strong>
+bye people</pre>
+* Option to use environmental variables before commands:
+<pre>$ <strong>TZ=EST date</strong>
+Fri 16 Jul 10:43:35 EST 2021
+$ <strong>TZ=GMT date</strong>
+Fri 16 Jul 15:43:35 GMT 2021</pre>
+* Use **env** command to **display all environmental variables**.
 ***
 ## PATH Variable
 * 
