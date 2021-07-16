@@ -57,26 +57,65 @@ Fri 16 Jul 15:43:35 GMT 2021</pre>
 * Use **env** command to **display all environmental variables**.
 ***
 ## PATH Variable
-* 
+* Significant environmental variable.
+* Holds list of directories, colon separated, containing executable programs eligible as commands from shell:
+<pre>$ <strong>echo $PATH</strong>
+/home/user/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games</pre>
+* **Append new directory** to variable using colon sign(:): **$ PATH=$PATH:new_directory**
+<pre>$ <strong>echo $PATH</strong>
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+$ <strong>PATH=$PATH:/home/user/bin</strong>
+$ <strong>echo $PATH</strong>
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/bin</pre>
+* Use other variables too:
+<pre>$ <strong>thebin=/opt/bin</strong>
+$ <strong>PATH=$PATH:$thebin</strong>
+$ <strong>echo $PATH</strong>
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/bin:/opt/bin</pre>
+* Look at PATH variable below:
+<pre>$ <strong>echo $PATH</strong>
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin</pre>
+* Use **which** to see how shell calls a command, run with command's name as argument:
+<pre>$ <strong>which nano</strong>
+/usr/bin/nano</pre>
+* Above shows **nano** is found in /usr/bin directory.
+* Remove directory from variable below and check again:
+<pre>$ <strong>PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/bin:/usr/games</strong>
+$ <strong>echo $PATH</strong>
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/bin:/usr/games</pre>
+* Search nano command again:
+<pre>$ <strong>which nano</strong>
+which: no nano in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/sbin:/bin:/usr/games)</pre>
+* Command is no longer executable. Error explains why no command and where command was searched.
+* Add directories back and run again:
+<pre>$ <strong>PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin</strong>
+$ <strong>which nano</strong>
+/usr/bin/nano</pre>
+* Command works once more.
 ***
-### Check for Understanding
-1. 
-2. 
-3. 
-4. 
-5. 
-### Exploring Exercises
-1. 
-2. 
-3. 
+## Check for Understanding
+1. Make local variable number.
+2. Make environmental variable ORDER, using 1 of the 2 techniques above.
+3. Show each of the variable names and their contents.
+4. Tell the scopes of the previously made variables.
+## Exploring Exercises
+1. Make a local variable nr_files and assign number of lines found in the /etc/passwd file. Clue: Look into command wc and command substitution. Use "".
+2. Make environment variable ME. Assign USER's value to it.
+3. Append HOME's value to ME, including the : delimiter. Show contents of ME.
+1. Using above data, make variable today and assign the date for 1 of the time zones.
+1. Make another variable today1 and assign the system's date to it.
 ***
-### Check for Understanding Answers
-1. 
-2. 
-3. 
-4. 
-5. 
-### Exploring Questions
-1. 
-2. 
-3.
+## Check for Understanding
+1. Make local variable number. **$ number=5**
+2. Make environmental variable ORDER, using 1 of the 2 techniques above. 
+* **$ export ORDER=desc**  
+*** $ ORDER=desc**
+  **$ export ORDER**
+3. Show each of the variable names and their contents.
+4. Tell the scopes of the previously made variables.
+## Exploring Exercises
+1. Make a local variable nr_files and assign number of lines found in the /etc/passwd file. Clue: Look into command wc and command substitution. Use "".
+2. Make environment variable ME. Assign USER's value to it.
+3. Append HOME's value to ME, including the : delimiter. Show contents of ME.
+1. Using above data, make variable today and assign the date for 1 of the time zones.
+1. Make another variable today1 and assign the system's date to it.
