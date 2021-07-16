@@ -67,19 +67,17 @@ $ <strong>ls -l</strong>
 -rw-r--r-- 1 bob bob     0 Mar 10 14:58 'four birds'
 -rw-r--r-- 1 bob bob     0 Mar 10 14:56  birds</pre>
 ***
-### Double Quotes
+## Double Quotes
 * 
 
 ***
-### Independent Distros
+## Single Quotes
 * 
 ***
-## Embedded Systems
+## Escape Characters
 * 
 ***
-### Linux + Cloud
-* 
-***
+
 ### Check for Understanding
 1. 
 2. 
