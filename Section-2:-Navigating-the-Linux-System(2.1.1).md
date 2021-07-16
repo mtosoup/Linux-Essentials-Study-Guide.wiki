@@ -97,23 +97,45 @@ I am $USER</pre>
 $USER</pre>
 ***
 ## Check for Understanding
-1. 
-2. 
-3. 
-4. 
-5. 
-### Exploring Exercises
-1. 
-2. 
-3. 
+1. Breakdown lines into command, option/parameter, argument(s):
+* **ls -l /etc**
+* Command:         Option:        Argument:
+* **ls -l -a**
+* Command:         Option:        Argument:
+* **cd /home/user**
+* Command:         Option:        Argument:
+2. What is the type for each command below:
+* cd-              cat-                  exit-
+3. What results will the quoted commands produce?
+* touch "$USER"-
+* touch 'touch'-
+
+##  Exploring Exercises
+1. Create 5 files numbered 1-5 with the prefix game(game1, game2,...) using brace expansion and one command.
+2. Delete all 5 files with one command, using a different special character.
+3. Is there another way to make 2 commands interact? Give examples?
 ***
 ### Check for Understanding Answers
-1. 
-2. 
-3. 
-4. 
-5. 
-### Exploring Questions
-1. 
-2. 
-3.
+1. Breakdown lines into command, option/parameter, argument(s):
+* **ls -l /etc**
+* Command: ls            Option: -l                    Argument: /etc
+* **ls -l -a**
+* Command: ls            Option: -l -a             Argument: none
+* **cd /home/user**
+* Command: cd        Option: none       Argument: /home/user
+2. What is the type for each command below:
+* cd-shell builtin      cat-external command       exit-Shell builtin
+3. What results will the quoted commands produce?
+* touch "$USER"- bob
+* touch 'touch'- Creates the file called touch
+
+### Exploring Answers
+1. Create 5 files numbered 1-5 with the prefix game(game1, game2,...) using brace expansion and one command.
+* Use ranges to express numbers:
+<pre>$ <strong>touch game{1..5}</strong>
+$ <strong>ls</strong>
+game1  game2  game3  game4  game5</pre>
+2. Delete all 5 files with one command, using a different special character.
+* Use ? as the last character in the filename: **$ rm game?**
+3. Is there another way to make 2 commands interact? Give examples?
+* Yes, write data to file that is processed by another command. Collect output and use it as input.(piping)
