@@ -1,4 +1,4 @@
-# [Help with the command line](https://learning.lpi.org/en/learning-materials/010-160/2/2.2/2.2_01/)
+# [https://learning.lpi.org/en/learning-materials/010-160/2/2.2/2.2_01/](Help with the command line)
 ## Intro
 * 
 * 
