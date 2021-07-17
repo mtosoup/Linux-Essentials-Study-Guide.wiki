@@ -54,10 +54,23 @@
 * **Press ?** to find out **how** to **navigate info pages**.
 ***
 ## The /usr/share/doc/ directory
-* 
+* **Has directory** for **most installed packages on system**.
+* **Directory name** is normally **name of package** and version.
+* **Directories** have **README/readme.txt file** which have** package's basic docs**.
+* Can **also** contain **changelog**, h**istory** of **program in detail** or **configuration files examples** for a **certain package**.
+* Files can be read with any text editor.
 ***
 ## The locate Command
-* 
+* The fastest way to locate files is using **locate** command.
+* **Looks** within** database** and **outputs** **each name** that **matches** a string.
+<pre>$ <strong>locate note</strong>
+/lib/udev/keymaps/zepto-znote
+/usr/bin/zipnote
+/usr/share/doc/initramfs-tools/maintainer-notes.html
+/usr/share/man/man1/zipnote.1.gz</pre>
+* Locate **supports** using **wildcards and regex**.
+* **Default** sees** pattern surrounded** by **asterisks**. locate THING= locate *THING*
+* **Database managed** by **updatedb** which runs periodically. Root can run anytime.
 ***
 ## The find Command
 * 
