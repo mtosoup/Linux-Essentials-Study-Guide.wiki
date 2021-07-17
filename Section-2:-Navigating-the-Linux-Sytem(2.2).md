@@ -1,20 +1,34 @@
 # [https://learning.lpi.org/en/learning-materials/010-160/2/2.2/2.2_01/](Help with command line)
 ## Intro
-* 
-* 
-***
-## Variables
-* Pieces of storage for data(text/numbers). Variable's value can be accessed and changed.
-* 
-
+* Documentation is important for understanding command line.
+* Directory **/user/share/doc/** houses most of the documentation.
+* Help can be obtained using  **help, man, info**.
+* Locating files is done by using **locate**.
 ***
 
 ## Built-in Help
-* 
+*** Most commands **show **instructions about usage** when **--help** parameter is used.
+* Instructions usually short.
 ***
 
 ## Man pages
-* 
+* Manual(**man**) page normally installed with software. Use **man** command.
+* Use man as argument before another command.  **$ man mkdir**
+* Push **up/down keys** or **space bar** to go through man pages. **Exit** with **Q**
+* Every page divided into at most 11 sections.
+1. NAME-Command name and brief description
+2. SYNOPSIS-Describes command’s syntax
+3. DESCRIPTION-Describes effects of the command
+4. OPTIONS-All options
+5. ARGUMENTS=All arguments
+6. FILES-help files
+7. EXAMPLES-sample of command line
+8. SEE ALSO-Cross-references related topics
+9. DIAGNOSTICS-Warning/Error messages
+10. COPYRIGHT-Author(s) of command
+11. BUGS-limitations of command
+* Pages arranged in 8 categories.
+
 ***
 
 ## Info Pages
