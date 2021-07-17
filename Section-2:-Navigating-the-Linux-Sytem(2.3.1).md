@@ -31,8 +31,11 @@
 2. 
 3. 
 4. 
+***
+
 ## Exploration Questions
 1. 
 2. 
 3. 
 ***
+
