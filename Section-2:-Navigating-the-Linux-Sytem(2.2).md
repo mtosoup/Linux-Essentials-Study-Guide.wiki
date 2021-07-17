@@ -88,53 +88,133 @@ $ <strong>find ~ -name linuxfun.pdf</strong>
 * First **find** **looks **for file in **Documents directory**. (.)
 * Second **searches** user's **home directory**. (~)
 ***
+
 ## Check for Understanding
 1. Use man command to understand each command:
-
-2. Make environmental variable ORDER, using 1 of the 2 techniques above.
-3. Show each of the variable names and their contents.
-4. Tell the scopes of the previously made variables.
-## Exploring Exercises
-1. Make a local variable nr_files and assign number of lines found in the /etc/passwd file. Clue: Look into command wc and command substitution. Use "".
-2. Make environment variable ME. Assign USER's value to it.
-3. Append HOME's value to ME, including the : delimiter. Show contents of ME.
-1. Using above data, make variable today and assign the date for 1 of the time zones.
-1. Make another variable today1 and assign the system's date to it.
+* ls-show contents
+* cat-
+* cut-
+* cd-
+* cp-
+* mv-
+* mkdir-
+* touch-
+* wc-
+* passwd-
+* rm-
+* rmdir-
+* more-
+* less-
+* whereis-
+* head-
+* tail-
+* sort-
+* tr-
+* chmod-
+* grep-
+2. Open ls info to identify MENU?
+* What are the options?
+* Find option for sorting output by modification time.
+3. Show path of first 3 README files. Use man to identify correct option for locate.
+4. Create test file in home directory. Find absolute path with locate.
+5. Did you immediately find it? What did you do for locate to find it?
+6. Look for test file using find. What syntax was used and what's the absolute path?
 ***
-## Check for Understanding
-1. Make local variable number. **$ day=5**
-2. Make environmental variable ORDER, using 1 of the 2 techniques above. 
-* **$ export ORDER=asc**  
-<pre>$ <strong>ORDER=asc</strong>
-$ <strong>export ORDER</strong></pre>
-3. Show each of the variable names and their contents.
-<pre>$ <strong>echo day</strong>
-day
-$ <strong>echo ORDER</strong>
-ORDER
-$ <strong>echo $number</strong>
-5
-$ <strong>echo $ORDER</strong>
-asc</pre>
-4. Tell the scopes of the previously made variables.
-* Scope of day is in current subshell.  Scope of ORDER is in current system.
-## Exploring Exercises
-1. Make a local variable nr_files and assign number of lines found in the /etc/passwd file. Clue: Look into command wc and command substitution. Use "".
-* **$ nr_files=`wc -l /etc/paswd`**
-2. Make environment variable ME. Assign USER's value to it.
-* **$ export ME=$USER**
-3. Append HOME's value to ME, including the : delimiter. Show contents of ME.
-<pre>$ <strong>ME=$ME:$HOME</strong>
-$ <strong>echo $ME</strong>
-user:/home/user</pre>
-4. Using above data, make variable today and assign the date for 1 of the time zones.
-<pre>$ <strong>today=$(TZ=GMT date)</strong>
-$ <strong>echo $today</strong>
-Fri 16 Jul 15:07:35 GMT 2021</pre>
-<pre>$ <strong>today=$(TZ=EST date)</strong>
-$ <strong>echo $today</strong>
-Fri 16 Jul 10:07:35 EST 2021</pre>
-5. Make another variable today1 and assign the system's date to it.
-<pre>$ <strong>today1=$(date)</strong>
-$ <strong>echo $today1</strong>
-Fri 16 Jul 10:07:35 EST 2021</pre>
+## Exploration Questions
+1. Which command lacks a man page and why?
+2. Create the file tree below:
+<pre>User
+├── Documents
+|   ├──Hello
+|   |   ├──hey2
+|   |   ├──helloa
+|   |   └──ola5
+|   └──World
+|       └──earth9
+├── Downloads
+|   ├──Music
+|   └──Songs
+|       ├──collection1
+|       └──collection2
+├── Test
+|   └── passa
+└── test</pre>
+3. Show current working directory and subfolders.
+4. Look in tree for files that end with a number.
+5. Remove entire tree with one command. 
+***
+## Check for Understanding Answers
+1. Use man command to understand each command:
+* ls-show contents
+* cat-concatenate or view text files
+* cut-remove text file section
+* cd-change directory
+* cp-copy file
+* mv-move file or rename
+* mkdir-create directory
+* touch-create file or change existing file's modified time/date
+* wc-count words,lines, or bytes of file
+* passwd-change user password
+* rm-delete file
+* rmdir-delete directory
+* more-view text files one per screen
+* less-view text files with scrolling a line or page at a time
+* whereis-display file path to a program and related manual files.
+* head-show first lines of file
+* tail-show last lines of file
+* sort-order file by numbers or alphabetically
+* tr-translate/remove characters in file
+* chmod-change file permissions
+* grep-look within file
+2. Open ls info to identify MENU?
+* What are the options?
+  * listed files
+  * information listed
+  * sorting output
+  * details on version sort
+  * general output format
+  * format file timestamps
+  * format file names
+* Find option for sorting output by modification time.
+  * **-t **or **--sort=time**
+3. Show path of first 3 README files. Use man to identify correct option for locate.
+<pre>$ <strong>locate -l 3 README</strong>
+/etc/alternatives/README
+/etc/init.d/README
+/etc/rc0.d/README</pre>
+4. Create test file in home directory. Find absolute path with locate.
+<pre>$ <strong>touch test</strong>
+$ <strong>locate test</strong>
+/home/user/test</pre>
+5. Did you immediately find it? What did you do for locate to find it?
+* **$ sudo updatedb** There is no record because it was just created.
+6. Look for test file using find. What syntax was used and what's the absolute path?
+<pre>$ <strong>find ~ -name test</strong></pre>
+<pre>$ <strong>find . -name test</strong>
+/home/user/test</pre>
+***
+## Exploration Answers
+1. Which command lacks a man page and why? The cd command is built-in shell command.
+2. Create the file tree below:
+<pre>User
+├── Documents
+|   ├──Hello
+|   |   ├──hey2
+|   |   ├──helloa
+|   |   └──ola5
+|   └──World
+|       └──earth9
+├── Downloads
+|   ├──Music
+|   └──Songs
+|       ├──collection1
+|       └──collection2
+├── Test
+|   └── passa
+└── test</pre>
+* Combo of mkdir and touch. 
+3. Show present working directory and subfolders. **$ ls -R**
+4. Look in tree for files that end with a number.
+<pre>$ <strong>find ~ -name "*[0-9]"</strong>
+$ <strong>locate "*[0-9]"</strong></pre>
+5. Remove entire tree with one command. **$ rm -r Documents Downloads Test test**
