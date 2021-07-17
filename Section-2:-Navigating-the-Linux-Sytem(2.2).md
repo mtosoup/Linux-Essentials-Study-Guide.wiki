@@ -45,9 +45,13 @@
 * Use **N** on either to go to **next match**. **Press H** to see menu with all info displayed.
 
 ***
-
 ## Info Pages
-* 
+* Normally **better detailed** than **man pages** and **resemble web pages**.
+* For example, use **$ info mkdir**.
+* For info page, **info** reads file **structured into nodes** within a tree.
+* **Node** has **simple topic** and **info command** has **hyperlinks** to **help move** from **one to another**.
+* Place **cursor** on leading **asterisks** to **access link**.
+* **Press ?** to find out **how** to **navigate info pages**.
 ***
 ## The /usr/share/doc/ directory
 * 
