@@ -28,6 +28,21 @@
 10. COPYRIGHT-Author(s) of command
 11. BUGS-limitations of command
 * Pages arranged in 8 categories.
+1. User command
+2. System calls
+3. Functions of C library
+4. Drivers and device files
+5. Configuration files/file formats
+6. Games
+7. Miscellaneous
+8. System Administrator commands
+9. Kernel functions(not standard)
+* Man pages match one section. Sections can have man pages with same name.
+* Command passwd is user command(passwd 1)/configuration(passwd 5) for /etc/passwd.
+* Man uses less command internally to show content. 
+* **Forward search **with **/(word)** Starts from current place.
+* **Backward **search with **?(word)**. Higlights all matches and goes to 1st match.
+* Use **N** on either to go to **next match**. **Press H** to see menu with all info displayed.
 
 ***
 
