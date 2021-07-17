@@ -73,7 +73,20 @@
 * **Database managed** by **updatedb** which runs periodically. Root can run anytime.
 ***
 ## The find Command
-* 
+* Command **recursively searches** a **directory tree** and **subdirectories**.
+* Has **no database **but **supports wildcards** and **regex**.
+* Needs at minimum the path it should search. 
+* Expression can be added to give filter criteria.
+* Example **-name** expression looks for files with a certain name:
+<pre>~$ <strong>cd Documents</strong>
+~/Documents
+$ <strong>find . -name linuxfun.pdf</strong>
+./linuxfun.pdf
+~/Documents
+$ <strong>find ~ -name linuxfun.pdf</strong>
+/home/bob/Documents/linuxfun.pdf</pre>
+* First **find** **looks **for file in **Documents directory**. (.)
+* Second **searches** user's **home directory**. (~)
 ***
 ## Check for Understanding
 1. Use man command to understand each command:
