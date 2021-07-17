@@ -1,4 +1,4 @@
-# [Archive Files on Command Line](https://learning.lpi.org/en/learning-materials/010-160/3/3.1/3.1_01/)
+# [Searching/Extracting Data](https://learning.lpi.org/en/learning-materials/010-160/3/3.2/3.2_01/)
 
 ## Intro
 * 
