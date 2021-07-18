@@ -129,7 +129,15 @@ Documents</pre>
 * report2021.txt = filename
 ***
 ## Additional ls Options
-* 
+* Many uses for ls command with options below:
+1. ls -lh = longlist and human readable file sizes gives M for megabytes/K for kilobytes.
+1. ls -d */ = -d list directories only. */ shows only subdirectories and no files.
+3. ls -lt = longlist with sort by modification time. Recent changes appear first. Can reverse.
+4. ls -lrt = longlist with modification time. -r reverses sort. Oldest changes first. 
+*  Sort files by access time or status time too.
+5. ls -lX = longlist with sort by file eXtension. Example .txt or .jpg grouped together.  
+6. ls -S = -S sort by file size. Biggest to smallest. No subdirectory contents in sort. 
+7. ls -R = -R show recursive list.
 ***
 ## Recursion in Bash
 * 
