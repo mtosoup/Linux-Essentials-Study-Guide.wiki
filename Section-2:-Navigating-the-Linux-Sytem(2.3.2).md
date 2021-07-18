@@ -118,7 +118,15 @@ Documents</pre>
 * Files set specific configuration settings.
 ***
 ## Long List Option
-* 
+* The command and option **ls -l** makes long list:
+<pre>$ <strong>ls -l</strong>
+-rw-r--r-- 1 user staff      3606 Jan 13  2021 report2021.txt</pre>
+* -rw-r-r-- = file type and permissions of file. Regular files start with - and directory wit d.
+* 1 = num of links to file
+* user staff = ownership of file. user = owner File is part of staff group.
+* 3606 = size file in bytes
+* Jan 13 2021 = time stamp of last modification
+* report2021.txt = filename
 ***
 ## Additional ls Options
 * 
