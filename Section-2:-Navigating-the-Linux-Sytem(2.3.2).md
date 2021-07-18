@@ -1,29 +1,129 @@
 # [https://learning.lpi.org/en/learning-materials/010-160/2/2.3/2.3_02/](Directories and Listing Files)
-## Files/Directories
-* Documentation is important for understanding command line.
-* Directory **/user/share/doc/** houses most of the documentation.
-* Help can be obtained using  **help, man, info**.
-* Locating files is done by using **locate**.
+## Intro
+* Linux systems allow you to create multiple users on one system.
 ***
 
-## File/Directory Names
-*** Most commands **show **instructions about usage** when **--help** parameter is used.
-* Instructions usually short.
+## Home Directories
+* Normal Linux file system:
+<pre>$ <strong>tree -L 1 /</strong>
+/
+├── bin
+├── boot
+├── cdrom
+├── dev
+├── etc
+├── home
+├── lib
+├── mnt
+├── opt
+├── proc
+├── root
+├── run
+├── sbin
+├── srv
+├── sys
+├── tmp
+├── usr
+└── var</pre>
+* Find these directories on the majority of Linux systems.
+* User can find **ls **inside **/bin**, **modify configuration** in * /etc, view **system logs** in **/var**.
+* Filesystem Hierarchy Standard(**FHS**) **defines location** of **files/directories**.
+* Changes in **root** need **administrator permission** and changes to root filesystem affect all.
+* Look at /home directory:
+<pre>$ <strong>tree -L 1 /home</strong>
+/home
+├── user
+├── bob
+└── jill</pre>
+* **Users** can **create/modify** directories/files **without affecting other** users.
+* Examine file structure below:
+<pre>$ <strong>tree /home/user</strong>
+user
+└── Documents
+    ├── Mission-Statement
+    └── Reports
+        └── report2021.txt</pre>
+* Actual filesystem might appear like below:
+<pre>$ <strong>tree /home</strong>
+/home
+├── user
+│&nbsp;&nbsp; └── Documents
+│&nbsp;&nbsp;     ├── Mission-Statement
+│&nbsp;&nbsp;     └── Reports
+│&nbsp;&nbsp;         └── report2021.txt
+├── bob
+│&nbsp;&nbsp; ├── Documents
+│&nbsp;&nbsp; │&nbsp;&nbsp; └── presentation-for-clients.odp
+│&nbsp;&nbsp; └── Music</pre>
+* View **/home** like a **office building**. **Users** have **own office** in building. 
+* **Utilities/maintenance** of building is **done by** the superintendent **root user**.
 ***
 
-## Navigating Filesystem
+## Special Relative Path for Home
+* Command prompt when starting new terminal session:  **$ user@hostname ~ $**
+* ~ = home directory
+* Linux like office building with many users located in /home.
+* Every user individual will be different. See how **su** command is used to **switch user**.
+<pre>user@hostname ~ $ <strong>pwd</strong>
+/home/user
+user@hostname ~ $ <strong>su - bob</strong>
+Password:
+bob@hostname ~ $ <strong>pwd</strong>
+/home/bob</pre>
+* ~ meaning changes with user. Bob's absolute path of ~ is /home/bob. Lara's path of ~ is /home/lara.
+
+***
+## Relative to Home File Paths
+*** Users begin session** in **home** directory. 
+* Below user goes into Documents/Reports subdirectory.
+* cd ~ command return to where you started. Look below:
+<pre>$ <strong>ls</strong>
+Documents
+$ <strong>cd Documents</strong>
+$ <strong>ls</strong>
+Mission-Statement
+Reports
+$ <strong>cd Reports</strong>
+$ <strong>ls</strong>
+report2021.txt
+$ <strong>cd ~</strong>
+$ <strong>ls</strong>
+Documents</pre>
+* Use **cd **command without arguments:
+<pre>$ <strong>cd Documents/Reports</strong>
+$ <strong>pwd</strong>
+/home/user/Documents/Reports
+$ <strong>cd</strong>
+$ <strong>pwd</strong>
+/home/user</pre>
+* Specify home directories of other users below:
+<pre>$ <strong>ls ~bob</strong>
+Documents
+Music</pre>
+* Imagine bob wants to see reports2021.text in user's home and bob has permission:
+* **$ less ~user/Documents/Reports/report2021.txt**
+***
+
+## Hidden Files/Directories
+*  The ls option to **list all files/directories** including **hidden** is **-a**:
+<pre>$ <strong>ls -a ~</strong>
+.
+..
+.bash_history
+.bash_logout
+.bash-profile
+.bashrc
+Documents</pre>
+* Hidden files begin with (.). A user's home directory will have hidden files.
+* Files set specific configuration settings.
+***
+## Long List Option
 * 
 ***
-## Listing Contents of Directory
+## Additional ls Options
 * 
 ***
-## Change Current Directory
-* 
-***
-## Absolute/Relative Paths
-* 
-***
-## ## Special Relative Paths
+## Recursion in Bash
 * 
 ***
 ## Check for Understanding
