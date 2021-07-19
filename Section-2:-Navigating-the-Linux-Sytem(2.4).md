@@ -141,7 +141,79 @@ $ <strong>ls dir3</strong>
 file1</pre>
 ***
 ## Delete Files and Directories
-* 
+* Delete files/directories with **rm** command. Delete directories with **rmdir**.
+* Remove file5 from moving directory:
+<pre>$ <strong>cd ~/linux_essentials-2.4/moving</strong>
+$ <strong>ls</strong>
+dir2  dir3  file5
+$ <strong>rmdir file5</strong>
+rmdir: failed to remove ‘file5’: Not a directory
+$ <strong>rm file5</strong>
+$ <strong>ls</strong>
+dir2  dir3</pre>
+* Have to use rm to delete file rmdir only works with empty directories.
+* Remove the deleting directory:
+<pre>$ <strong>cd ~/linux_essentials-2.4/</strong>
+$ <strong>ls</strong>
+copying  creating  deleting  globs  moving
+$ <strong>rmdir deleting</strong>
+rmdir: failed to remove ‘deleting’: Directory not empty
+$ <strong>ls -l deleting</strong>
+total 0
+drwxrwxr-x. 2 bob bob 6 Mar 26 14:58 directories
+drwxrwxr-x. 2 bob bob 6 Mar 26 14:58 files</pre>
+* Can't delete a non-empty directory with rmdir. Remove empty subdirectory of deleting:
+<pre>$ <strong>ls -a deleting/files</strong>
+.  ..
+$ <strong>rmdir deleting/files</strong>
+$ <strong>ls -l deleting</strong>
+directories</pre>
+* Removing big amounts of files/deep directory structures is not difficult.
+* Delete everything with **rm -r**(be cautious):
+<pre>$ <strong>ls</strong>
+copying  creating  deleting  globs  moving
+$ <strong>rm deleting</strong>
+rm: cannot remove ‘deleting’: Is a directory
+$ <strong>ls -l deleting</strong>
+total 0
+drwxrwxr-x. 2 emma emma 6 Mar 26 14:58 directories
+$ <strong>rm -r deleting</strong>
+$ <strong>ls</strong>
+copying  creating  globs  moving</pre>
+* Use **rm -ri** for safety:
+$ find
+.
+./creating
+./moving
+./moving/dir2
+./moving/dir2/file2
+./moving/dir2/file3
+./moving/dir3
+./moving/dir3/file1
+./globs
+./globs/question1
+./globs/question2012
+./globs/question23
+./globs/question13
+./globs/question14
+./globs/star10
+./globs/star1100
+./globs/star2002
+./globs/star2013
+./globs/question15
+./copying
+./copying/files
+./copying/directories
+$ rm -ri moving
+rm: descend into directory ‘moving’? y
+rm: descend into directory ‘moving/dir2’? y
+rm: remove regular empty file ‘moving/dir2/file2’? y
+rm: remove regular empty file ‘moving/dir2/file3’? y
+rm: remove directory ‘moving/dir2’? y
+rm: descend into directory ‘moving/dir3’? y
+rm: remove regular empty file ‘moving/dir3/file1’? y
+rm: remove directory ‘moving/dir3’? y
+rm: remove directory ‘moving’? y
 ***
 ## Copy Files and Directories
 * 
