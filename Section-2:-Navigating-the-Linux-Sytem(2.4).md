@@ -1,29 +1,33 @@
 # [https://learning.lpi.org/en/learning-materials/010-160/2/2.4/2.4_01/](Create, Move, and Delete Files)
-## Files/Directories
-* Documentation is important for understanding command line.
-* Directory **/user/share/doc/** houses most of the documentation.
-* Help can be obtained using  **help, man, info**.
-* Locating files is done by using **locate**.
+
+## Intro
+* 
 ***
 
-## File/Directory Names
+## Case Sensitivity
 *** Most commands **show **instructions about usage** when **--help** parameter is used.
 * Instructions usually short.
 ***
 
-## Navigating Filesystem
+## Making Directories
 * 
 ***
-## Listing Contents of Directory
+## File Creation
 * 
 ***
-## Change Current Directory
+## Change File Name
 * 
 ***
-## Absolute/Relative Paths
+## Move Files
 * 
 ***
-## ## Special Relative Paths
+## Delete Files and Directories
+* 
+***
+## Copy Files and Directories
+* 
+***
+## Globbing
 * 
 ***
 ## Check for Understanding
