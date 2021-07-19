@@ -112,7 +112,33 @@ $ <strong>mv -i file4 file3</strong>
 mv: overwrite ‘file3’? <strong>y</strong></pre>
 ***
 ## Move Files
-* 
+* Use mv to files between directories. Make a few directories to move files:
+<pre>$ <strong>cd ~/linux_essentials-2.4/moving</strong>
+$ <strong>mkdir dir1 dir2</strong>
+$ <strong>ls</strong>
+dir1  dir2  file1  file2  file3  file5</pre>
+* Move file1 into dir1:
+<pre>$ <strong>mv file1 dir1</strong>
+$ <strong>ls</strong>
+dir1  dir2  file2  file3  file5
+$ <strong>ls dir1</strong>
+file1</pre>
+* Last argument to mv is directory = files moved in. Many files moved in single mv:
+<pre>$ <strong>mv file2 file3 dir2</strong>
+$ <strong>ls</strong>
+dir1  dir2  file5
+$ <strong>ls dir2</strong>
+file2  file3</pre>
+* Use mv to move/rename directories. Rename dir1 to dir3:
+<pre>$ <strong>ls</strong>
+dir1  dir2  file5
+$ <strong>ls dir1</strong>
+file1
+$ <strong>mv dir1 dir3</strong>
+$ <strong>ls</strong>
+dir2  dir3  file5
+$ <strong>ls dir3</strong>
+file1</pre>
 ***
 ## Delete Files and Directories
 * 
