@@ -216,7 +216,61 @@ rm: remove directory ‘moving/dir3’? y
 rm: remove directory ‘moving’? y
 ***
 ## Copy Files and Directories
-* 
+* ** Copy files/directores** with **cp** command. Copy files to copying directory:
+<pre>$ <strong>cd ~/linux_essentials-2.4/copying</strong>
+$ <strong>ls</strong>
+directories  files
+$ <strong>cp /etc/nsswitch.conf files/nsswitch.conf</strong>
+$ <strong>cp /etc/issue /etc/hostname files</strong></pre>
+* Last argument is directory. cp creates copy of previous arguments inside directory.
+* Many files can be copy at once if target is a directory.
+* Both operands are files and both exist cp overwrites second file with copy of first.
+* Overwrite the issue file with hostname file:
+<pre>$ <strong>cd ~/linux_essentials-2.4/copying/files</strong>
+$ <strong>ls</strong>
+hostname  issue  nsswitch.conf
+$ <strong>cat hostname</strong>
+mycomputer
+$ <strong>cat issue</strong>
+Debian GNU/Linux 9 \n \l
+$ <strong>cp hostname issue</strong>
+$ <strong>cat issue</strong>
+mycomputer</pre>
+* Make copy of files directory inside directories directory:
+<pre>$ <strong>cd ~/linux_essentials-2.4/copying</strong>
+$ <strong>cp files directories</strong>
+cp: omitting directory ‘files’</pre>
+* By default cp works on individual files. Use cp -r to copy directory and contents:
+<pre>$ <strong>cp -r files directories</strong>
+$ <strong>find</strong>
+.
+./files
+./files/nsswitch.conf
+./files/fstab
+./files/hostname
+./directories
+./directories/files
+./directories/files/nsswitch.conf
+./directories/files/fstab
+./directories/files/hostname</pre>
+* When directory exists*, cp makes copy of source directory inside of it.
+* If destination not already made cp makes and fill with contents of source directory:
+<pre>$ <strong>cp -r files files2</strong>
+$ <strong>find</strong>
+.
+./files
+./files/nsswitch.conf
+./files/fstab
+./files/hostname
+./directories
+./directories/files
+./directories/files/nsswitch.conf
+./directories/files/fstab
+./directories/files/hostname
+./files2
+./files2/nsswitch.conf
+./files2/fstab
+./files2/hostname</pre>
 ***
 ## Globbing
 * 
