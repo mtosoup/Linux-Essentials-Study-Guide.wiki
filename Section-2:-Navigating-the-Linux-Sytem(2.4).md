@@ -354,14 +354,116 @@ class="error" title="Start tag seen without seeing a doctype first. Expected “
 * [:upper:]=uppercase(A-Z) [:xdigit:]=hexadecimal numerals(usually 0-9, a-f, A-F)
 ***
 ## Check for Understanding
-1. 
-2. 
-3. 
-4. 
+1. Choose directories created by mkdir -p /tmp/outfiles/text/today /tmp/infiles/text/today using the following
+<pre>$ <strong>pwd</strong>
+/tmp
+$ <strong>find</strong>
+.
+./outfiles
+./outfiles/text</pre>
+2. How does -v work in mkdir, rm, and cp?
+3. What happens when attempting to copy 3 files on same command line to an existing file instead of a directory?
+4. What is the result of using mv to move a directory inside itself?
+5. What is the way to remove all files the start with old in your current directory?
+6. What file will log_[a-z]_201?_*_01.txt match?
+*  log_3_2017_Jan_01.txt-   log_+_2017_Feb_01.txt-  
+*  log_b_2007_Mar_01.txt   log_f_201A_Wednesday_01.txt-
+7. Make globs to match list of file names: doc100 doc200 doc301 doc401.
 ***
 
 ## Exploration Questions
-1. 
-2. 
-3. 
+1. Use man page for cp to discover how to make copy of file and have permissions and modifications match original.
+2. What's the purpose of rmdir -p? Explain how rmdir -p differs from rm -r.
+3. NO EXECUTION: What will be the consequence of rm -ri /*?
+4. What is another way to prevent mv from overwriting destination files besides -i?
+5. What does cp -u do?
 ***
+
+## Check for Understanding
+1. Choose directories created by mkdir -p /tmp/outfiles/text/today /tmp/infiles/text/today using the following
+<pre>$ <strong>pwd</strong>
+/tmp
+$ <strong>find</strong>
+.
+./outfiles
+./outfiles/text</pre>
+* /tmp/outfiles/text/today, /tmp/infiles, /tmp/infiles/txt, /tmp/infiles/text/today
+2. How does -v work in mkdir, rm, and cp?
+* Usually -v turns on verbose output. Respective programs output what they are doing as it happens.
+<pre>$ <strong>rm -v a b</strong>
+removed 'a'
+removed 'b'
+$ <strong>mv -v a b</strong>
+'a' -&gt; 'b'
+$ <strong>cp -v b c</strong>
+'b' -&gt; 'c'</pre>
+3. What happens when attempting to copy 3 files on same command line to an existing file instead of a directory?
+* cp will output error message:
+<pre>$ <strong>touch a b c d</strong>
+$ <strong>cp a b c d</strong>
+cp: target 'd' is not a directory</pre>
+4. What is the result of using mv to move a directory inside itself?
+* Error message:
+<pre>$ <strong>mv a a</strong>
+mv: cannot move 'a' to a subdirectory of itself, 'a/a'</pre>
+5. What is the way to remove all files the start with old in your current directory?
+* glob old* with rm: **$ rm old***
+6. What file will log_[a-z]_201?_*_01.txt match?
+*  log_3_2017_Jan_01.txt-no   log_+_2017_Feb_01.txt-no  
+*  log_b_2007_Mar_01.txt-almost   log_f_201A_Wednesday_01.txt-yes
+<pre>$ <strong>ls log_[a-z]_201?_*_01.txt</strong>
+log_f_201A_Wednesday_01.txt</pre>
+7. Make globs to match list of file names: doc100 doc200 doc301 doc401.
+* doc*  doc[1-4]*  doc?0?  doc[1-4]0?
+***
+
+## Exploration Questions
+1. Use man page for cp to discover how to make copy of file and have permissions and modifications match original.
+* Use -p option:
+<pre>$ <strong>man cp</strong>
+-p     same as --preserve=mode,ownership,timestamps
+--preserve[=ATTR_LIST]
+              preserve the specified attributes (default: mode,ownership,time‐
+              stamps), if  possible  additional  attributes:  context,  links,
+              xattr, all</pre>
+2. What's the purpose of rmdir -p? Explain how rmdir -p differs from rm -r.
+* Makes rmdir behave like mkdir -p. If given a tree of empty directories, it removes all of them.
+<pre>$ <strong>find</strong>
+.
+./a
+./a/b
+./a/b/c
+$ <strong>rmdir -p a/b/c</strong>
+$ <strong>ls</strong></pre>
+3. NO EXECUTION: What will be the consequence of rm -ri /*?
+* Removes all files/directories writable by user account includes network file systems.
+4. What is another way to prevent mv from overwriting destination files besides -i?
+* Use -n or --no-clobber option to prevent mv from overwriting files.
+<pre>$ <strong>cat a</strong>
+a
+$ <strong>cat b</strong>
+b
+$ <strong>mv -n a b</strong>
+$ <strong>cat b</strong>
+b</pre>
+5. What does cp -u do?
+* -u causes cp to copy files if destination is missing or older than the source file.
+<pre>$ <strong>ls -l</strong>
+total 24K
+drwxr-xr-x 123 bob student  12K Feb  2 05:34 ..
+drwxr-xr-x   2 bob student 4.0K Feb  2 06:56 .
+-rw-r--r--   1 bob student    2 Feb  2 06:56 a
+-rw-r--r--   1 bob student    2 Feb  2 07:00 b
+$ <strong>cat a</strong>
+a
+$ <strong>cat b</strong>
+b
+$ <strong>cp -u a b</strong>
+$ <strong>cat b</strong>
+b
+$ <strong>cp -u a c</strong>
+$ <strong>ls -l</strong>
+total 12
+-rw-r--r-- 1 bob student 2 Feb  2 06:56 a
+-rw-r--r-- 1 bob student 2 Feb  2 07:00 b
+-rw-r--r-- 1 bob student 2 Feb  2 07:00 c</pre>
