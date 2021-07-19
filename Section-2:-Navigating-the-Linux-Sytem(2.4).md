@@ -84,7 +84,32 @@ bye</pre>
 * **Show** text with **echo**. **Write output** to a specific file with **>**.
 ***
 ## Change File Name
-* 
+* Use **mv** command to move and rename files.
+* Set working directory to **moving** directory: **$ cd ~/linux_essentials-2.4/moving**
+* Make files for practice:
+<pre>$ <strong>touch file1 file22</strong>
+$ <strong>echo file3 &gt; file3</strong>
+$ <strong>echo file4 &gt; file4</strong>
+$ <strong>ls</strong>
+file1  file22  file3  file4</pre>
+* Say file22 should be file2. Fix with mv. Rename rule = **first current second new**:
+<pre>$ <strong>mv file22 file2</strong>
+$ <strong>ls</strong>
+file1  file2  file3  file4</pre>
+* Rename file to name of existing file will overwrite. Look below:
+<pre>$ <strong>cat file3</strong>
+file3
+$ <strong>cat file4</strong>
+file4
+$ <strong>mv file4 file3</strong>
+$ <strong>cat file3</strong>
+file4
+$ <strong>ls</strong>
+file1  file2  file3</pre>
+* Contents of file3 is file4 now. The -i option prompts if you are going to overwrite:
+<pre>$ <strong>touch file4 file5</strong>
+$ <strong>mv -i file4 file3</strong>
+mv: overwrite ‘file3’? <strong>y</strong></pre>
 ***
 ## Move Files
 * 
