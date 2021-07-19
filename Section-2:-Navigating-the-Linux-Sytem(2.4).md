@@ -66,7 +66,22 @@ creating  globs  moving</pre>
 * Illustrates a list of all files/directories/sub-directories of current directory.
 ***
 ## File Creation
-* 
+* Make empty file with **touch** command. 
+* Existing files content not changed with touch only modification timestamp.
+* Command to create some files:
+<pre>$ <strong>touch globs/question1 globs/question2012 globs/question23 globs/question13 globs/question14</strong>
+$ <strong>touch globs/star10 globs/star1100 globs/star2002 globs/star2013</strong></pre>
+* Verify files are in globs directory:
+<pre>$ <strong>cd globs</strong>
+$ <strong>ls</strong>
+question1   question14    question23  star1100  star2013
+question13  question2012  star10      star2002</pre>
+* ** View contents** of text file with **cat**: **$ cat question14**
+* Use **echo** with **>** to make text files:
+<pre>$ <strong>echo bye &gt; question15</strong>
+$ <strong>cat question15</strong>
+bye</pre>
+* **Show** text with **echo**. **Write output** to a specific file with **>**.
 ***
 ## Change File Name
 * 
