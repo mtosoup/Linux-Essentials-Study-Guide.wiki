@@ -273,7 +273,85 @@ $ <strong>find</strong>
 ./files2/hostname</pre>
 ***
 ## Globbing
-* 
+* Pattern match language used by shell to refer to groups of filenames match pattern.
+* **PSIX.1-2017** shows **pattern matching characters**:
+1. * = match any number of any character, includes no character
+2. ? = match any one character
+3. [] match a class of characters
+* Normally Linux users specify many files with glob. Use command below:
+<pre>$ <strong>cd ~/linux_essentials-2.4/globs</strong>
+$ <strong>ls</strong>
+question1   question14  question2012  star10    star2002
+question13  question15  question23    star1100  star2013
+$ <strong>ls star1</strong>*
+star10  star1100
+$ <strong>ls star</strong>*
+star10  star1100  star2002  star2013
+$ <strong>ls star2</strong>*
+star2002  star2013
+$ <strong>ls star2*2</strong>
+star2002
+$ <strong>ls star2013</strong>*
+star2013</pre>
+* Shell expands * to any number of anything. star* = anything starting with star.
+* ls star* = look for files in current directory matching pattern: **$ ls star***:
+* The equivalent is: **$ ls star10 star100 star2002 star2013**
+* * means nothing to ls. Look below:
+<pre>$ <strong>ls star\</strong>*
+ls: cannot access star*: No such file or directory</pre>
+* When you precede with \, you instruct shell not to interpret.
+* ls has argument of star* instead of what glob star* expands.
+* Try commands using ?:
+<pre>$ <strong>ls</strong>
+question1   question14  question2012  star10    star2002
+question13  question15  question23    star1100  star2013
+$ <strong>ls question?</strong>
+question1
+$ <strong>ls question1?</strong>
+question13  question14  question15
+$ <strong>ls question?3</strong>
+question13  question23
+$ <strong>ls question13?</strong>
+ls: cannot access question13?: No such file or directory</pre>
+* [] match ranges or classes of characters. With globs [] use ^ instead of !.
+* Create some file experiments:
+<pre>$ <strong>mkdir brackets</strong>
+$ <strong>cd brackets</strong>
+$ <strong>touch file1 file2 file3 file4 filea fileb filec file5 file6 file7</strong></pre>
+* Ranges for [] expressed with -:
+<pre>$ <strong>ls</strong>
+file1  file2  file3  file4  file5  file6  file7  filea  fileb  filec
+$ <strong>ls file[1-2]</strong>
+file1  file2
+$ <strong>ls file[1-3]</strong>
+file1  file2  file3</pre>
+* Specify more than one range:
+<pre>$ <strong>ls file[1-25-7]</strong>
+file1  file2  file5  file6  file7
+$ <strong>ls file[1-35-6a-c]</strong>
+file1  file2  file3  file5  file6  filea  fileb  filec</pre>
+* [] can match a specific set of characters:
+<pre>$ <strong>ls file[1a5]</strong>
+file1  file5  filea</pre>
+* Use ^ at beginning to match all except certain characters:
+<pre>$ <strong>ls file[^a]</strong>
+file1  file2  file3  file4  file5  file6  file7  fileb  filec</pre>
+* Use [:classname:] to match character class. Match digit class(numerals):
+class="error" title="Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.">&lt;<span class="start-tag">pre</span>&gt;</span><span>$ </span><span>&lt;<span class="start-tag">strong</span>&gt;</span><span>ls file[[:digit:]]</span><span>&lt;/<span class="end-tag">strong</span>&gt;</span><span>
+<span id="line2"></span>file1  file2  file3  file4  file5  file6  file7
+<span id="line3"></span>$ </span><span>&lt;<span class="start-tag">strong</span>&gt;</span><span>touch file1a file11</span><span>&lt;/<span class="end-tag">strong</span>&gt;</span><span>
+<span id="line4"></span>$ </span><span>&lt;<span class="start-tag">strong</span>&gt;</span><span>ls file[[:digit:]a]</span><span>&lt;/<span class="end-tag">strong</span>&gt;</span><span>
+<span id="line5"></span>file1  file2  file3  file4  file5  file6  file7  filea
+<span id="line6"></span>$ </span><span>&lt;<span class="start-tag">strong</span>&gt;</span><span>ls file[[:digit:]]a</span><span>&lt;/<span class="end-tag">strong</span>&gt;</span><span>
+<span id="line7"></span>file1a</span><span>&lt;/<span class="end-tag">pre</span>&gt;</span><span></span></pre>
+* Glob file[[:digit:]a] = file followed by digit or a.
+* Character classes depend on current locale. POSIX requires following character classes for all locales:
+* [:alnum:]=letters/numbers   [:alpha:]=upper/lowercase letters  [:blank:]=spaces/tabs
+* [:cntrl:]=control characters(backspace,bell,escape,NAK) [:digit:]=numerals(0-9)  
+* [:graph:]=graphic characters(all except ctrl and space character)  
+* [:lower:]=lowercase(a-z) [:print:]=printable characters(alnum,punct, and space)
+* [:punct:]=punctuation characters(!,&,") [:space:]=whitespace(tab,spaces,newlines)
+* [:upper:]=uppercase(A-Z) [:xdigit:]=hexadecimal numerals(usually 0-9, a-f, A-F)
 ***
 ## Check for Understanding
 1. 
