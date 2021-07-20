@@ -226,3 +226,43 @@ $ <strong>find</strong>
 ./dir/file2</pre>
 * Use **-r** when adding directory to ZIP file to **include contents** of a directory.
 ***
+## Check for Understanding Questions
+1. Name tools used to create each file.
+* archive.tar-           archive.tgz-              archive.tar.xz
+2. Tell whether file is archived or compressed based on extension.
+* file.tar-          file.tar.bz2-            file.zip-        file.xz-
+3. Add a file to a gzip compressed tar file.
+4. What is the option for tar to include beginning / in absolute paths?
+5. Are various compression levels supported with zip?
+***
+## Exploring Questions
+1. Does tar support globs in file list when extracting files?
+1. How do you check if a decompressed file is the same as before compression?
+1. What is the result of trying to extract a file from tar archive that exist already?
+1. What way can you extract archive.tgz without tar z option?
+***
+## Check for Understanding Questions
+1. Name tools used to create each file.
+* archive.tar-tar      archive.tgz-tar,gzip     archive.tar.xz-tar,xz
+2. Tell whether file is archived or compressed based on extension.
+* file.tar-arc file.tar.bz2-arc,com  file.zip-arc,com    file.xz-com
+3. Add a file to a gzip compressed tar file.
+* Decompress with gunzip, add file with tar uf, compress with gzip
+4. What is the option for tar to include beginning / in absolute paths?
+* -P, --absolute-names Don't strip leading slashes from file names
+5. Are various compression levels supported with zip?
+* Yes, use -#, replace # with numbers 0-9 based on man page.
+***
+## Exploring Questions
+1. Does tar support globs in file list when extracting files?
+* Yes, use --wildcards. Place --wildcards after the tar file when using no dash style?
+<pre>$ <strong>tar xf tarfile.tar --wildcards dir/file</strong>*
+$ <strong>tar --wildcards -xf tarfile.tar dir/file</strong>*</pre>
+2. How do you check if a decompressed file is the same as before compression?
+* Tools have checksums in file format which is verified when they're decompressed.
+3. What is the result of trying to extract a file from tar archive that exist already?
+* The version in tar file overwrites file on filesystem.
+4. What way can you extract archive.tgz without tar z option?
+* Decompress with gunzip first.
+<pre>$ <strong>gunzip archive.tgz</strong>
+$ <strong>tar xf archive.tar</strong></pre>
