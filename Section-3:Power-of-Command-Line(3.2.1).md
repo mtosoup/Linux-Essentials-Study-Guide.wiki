@@ -4,7 +4,7 @@
 * 
 ***
 
-## Compression Tools
+## Regex
 * 
 ***
 ## Archiving Tools
@@ -13,3 +13,16 @@
 ## Managing ZIP 
 * 
 ***
+## Check for Understanding Questions
+1.  
+2. 
+3. 
+4. 
+5.
+***
+## Exploring Questions
+1.  
+2. 
+3. 
+4. 
+5. 
