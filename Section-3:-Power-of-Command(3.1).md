@@ -196,5 +196,33 @@ tar: Cannot update compressed archives
 Try 'tar --help' or 'tar --usage' for more information.</pre>
 ***
 ## Managing ZIP 
-* 
+* Work with Windows using ZIP files. Comparable to tar file.
+* Work with ZIP files using **zip/unzip** on **Linux systems**.
+* **Example creating, zipping, and unpacking ZIP file**:
+<pre>$ <strong>cd ~/linux_essentials-3.1</strong>
+$ <strong>mkdir zip</strong>
+$ <strong>cd zip/</strong>
+$ <strong>mkdir dir</strong>
+$ <strong>touch dir/file1 dir/file2</strong></pre>
+* **Packing files with zip**:
+<pre>$ <strong>zip -r zipfile.zip dir</strong>
+  adding: dir/ (stored 0%)
+  adding: dir/file1 (stored 0%)
+  adding: dir/file2 (stored 0%)
+$ <strong>rm -rf dir</strong></pre>
+* **Unpack ZIP file with unzip**:
+<pre>$ <strong>ls</strong>
+zipfile.zip
+$ <strong>unzip zipfile.zip</strong>
+Archive:  zipfile.zip
+   creating: dir/
+ extracting: dir/file1
+ extracting: dir/file2
+$ <strong>find</strong>
+.
+./zipfile.zip
+./dir
+./dir/file1
+./dir/file2</pre>
+* Use **-r** when adding directory to ZIP file to **include contents** of a directory.
 ***
