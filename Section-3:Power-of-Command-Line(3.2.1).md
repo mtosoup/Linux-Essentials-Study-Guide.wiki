@@ -4,13 +4,25 @@
 * 
 ***
 
-## Regex
+## I/O Redirection
 * 
 ***
-## Archiving Tools
+## Redirect Standard Output
 * 
 ***
-## Managing ZIP 
+## Redirect Standard Error
+* 
+***
+## Redirect Standard Input
+* 
+***
+## Here Docs
+* 
+***
+## Combinations
+* 
+***
+## Pipes
 * 
 ***
 ## Check for Understanding Questions
