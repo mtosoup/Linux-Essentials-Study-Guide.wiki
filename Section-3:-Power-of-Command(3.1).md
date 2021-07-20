@@ -94,7 +94,106 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters</pre>
 ***
 ## Archiving Tools
-* 
+* **tar(tape archive)** likely **most used** tool for **archiving** on Linux systems.
+* **tar balls** = files created with tar. Apps as source code usually tar balls.
+* **Make archive of files used for compression**:
+<pre>$ <strong>cd ~/linux_essentials-3.1</strong>
+$ <strong>tar cf archiving/3.1.tar compression</strong></pre>
+* **c**= **create archive** **f**= **file name **of archive
+* Argument after options = name of file to work on.
+* Rest of arguments are paths to files/directories you want to add to, list, or extract from the file.
+* Example is adding directory compression and its content to archive.
+* **View contents of tar ball with -t on tar**:
+<pre>$ <strong>tar -tf 3.1.tar</strong>
+compression/
+compression/bigfile-xz1.xz
+compression/bigfile-gz9.gz
+compression/hosts.gz
+compression/bigfile2
+compression/bigfile
+compression/bigfile-gz1.gz
+compression/bigfile-xz9.xz
+compression/bigfile3
+compression/bigfile4</pre>
+* The - with tar isn't needed with options.
+* **Extract file**:
+<pre>$ <strong>cd ~/linux_essentials-3.1/archiving</strong>
+$ <strong>ls</strong>
+3.1.tar
+$ <strong>tar xf 3.1.tar</strong>
+$ <strong>ls</strong>
+3.1.tar  compression</pre>
+* **Getting one file from archive. Specify more than one file if needed**:
+<pre>$ <strong>cd ~/linux_essentials-3.1/archiving</strong>
+$ <strong>rm -rf compression</strong>
+$ <strong>ls</strong>
+3.1.tar
+$ <strong>tar xvf 3.1.tar compression/hosts.gz</strong>
+compression/
+compression/bigfile-xz1.xz
+compression/bigfile-gz9.gz
+compression/hosts.gz
+compression/bigfile2
+compression/bigfile
+compression/bigfile-gz1.gz
+compression/bigfile-xz9.xz
+compression/bigfile3
+compression/bigfile4
+$ <strong>ls</strong>
+3.1.tar  compression
+$ <strong>ls compression</strong>
+hosts.gz</pre>
+* Other than absolute paths(/) at beginning, tar files keep whole path to files.
+* 3.1.tar was made with a single directory. Directory will be created in relation to your current directory when extracted.
+* **Clarification example**:
+<pre>$ <strong>cd ~/linux_essentials-3.1/archiving</strong>
+$ <strong>rm -rf compression</strong>
+$ <strong>cd ../compression</strong>
+$ <strong>tar cf ../tar/3.1-nodir.tar *</strong>
+$ <strong>cd ../archiving</strong>
+$ <strong>mkdir untar</strong>
+$ <strong>cd untar</strong>
+$ <strong>tar -xf ../3.1-nodir.tar</strong>
+$ <strong>ls</strong>
+bigfile   bigfile3  bigfile-gz1.gz  bigfile-xz1.xz  hosts.gz
+bigfile2  bigfile4  bigfile-gz9.gz  bigfile-xz9.xz</pre>
+* tar manages compression/decompression of archives quickly.
+* tar calls a compression tool to add to compression algorithm.
+* bzip2 uses j. xz uses J. gzip uses z. 
+* Example **using options to manage archives by adding options to compression algo**:
+<pre>$ <strong>cd ~/linux_essentials-3.1/compression</strong>
+$ <strong>ls</strong>
+bigfile   bigfile3  bigfile-gz1.gz  bigfile-xz1.xz  hosts.gz
+bigfile2  bigfile4  bigfile-gz9.gz  bigfile-xz9.xz
+$ <strong>tar -czf gzip.tar.gz bigfile bigfile2 bigfile3</strong>
+$ <strong>tar -cjf bzip2.tar.bz2 bigfile bigfile2 bigfile3</strong>
+$ <strong>tar -cJf xz.tar.xz bigfile bigfile2 bigfile3</strong>
+$ <strong>ls -l | grep tar</strong>
+-rw-r--r-- 1 bob bob  450202 Jun 27 05:56 bzip2.tar.bz2
+-rw-r--r-- 1 bob bob  548656 Jun 27 05:55 gzip.tar.gz
+-rw-r--r-- 1 bob bob  147068 Jun 27 05:56 xz.tar.xz</pre>
+* .tar files above have been compressed because of various sizes seen.
+* Compressed .tar archives should have second extension showing algorithm used.
+1. .xz for xz, .bz for bzip2, .gz for gzip.  .tgz used sometimes.
+* **Include u option to add files to existing uncompressed tar archives**:
+<pre>$ <strong>cd ~/linux_essentials-3.1/compression</strong>
+$ <strong>ls</strong>
+bigfile   bigfile3  bigfile-gz1.gz  bigfile-xz1.xz  bzip2.tar.bz2  hosts.gz
+bigfile2  bigfile4  bigfile-gz9.gz  bigfile-xz9.xz  gzip.tar.gz    xz.tar.xz
+$ <strong>tar cf plain.tar bigfile bigfile2 bigfile3</strong>
+$ <strong>tar tf plain.tar</strong>
+bigfile
+bigfile2
+bigfile3
+$ <strong>tar uf plain.tar bigfile4</strong>
+$ <strong>tar tf plain.tar</strong>
+bigfile
+bigfile2
+bigfile3
+bigfile4
+$ <strong>tar uzf gzip.tar.gz bigfile4</strong>
+tar: Cannot update compressed archives
+Try 'tar --help' or 'tar --usage' for more information.</pre>
 ***
 ## Managing ZIP 
 * 
