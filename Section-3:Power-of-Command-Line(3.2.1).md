@@ -85,10 +85,50 @@ Be to you too!</pre>
 &gt; hello
 hey
 ola</pre>
-
 ***
 ## Combinations
-* 
+* Combine redirection of stdout and stderr output into same file.
+* **&> and &>>** operators are used. &=combo of channel 1 and channel 2.
+* **&> will overwrite** content. **&>> will append** new info to file.
+* **Both &> and &>>** will **make file** if it **doesn't exist**.
+<pre>$ <strong>find /usr admin &amp;&gt; newfile</strong>
+$ <strong>cat newfile</strong>
+/usr
+/usr/share
+/usr/share/misc
+---------Omitted output----------
+/usr/lib/libmagic.so.1.0.0
+/usr/lib/libdns.so.81
+/usr/games
+find: `admin': No such file or directory
+$ <strong>find /etc/calendar &amp;&gt;&gt; newfile</strong>
+$ <strong>cat newfile</strong>
+/usr
+/usr/share
+/usr/share/misc
+---------Omitted output----------
+/usr/lib/libmagic.so.1.0.0
+/usr/lib/libdns.so.81
+/usr/games
+find: `admin': No such file or directory
+/etc/calendar
+/etc/calendar/default</pre>
+* **Using cut command** below:
+<pre>$ <strong>cut -f 3 -d "/" newfile</strong>
+$ <strong>cat newfile</strong>
+
+share
+share
+share
+---------Omitted output----------
+lib
+games
+find: `admin': No such file or directory
+calendar
+calendar
+find: `admin': No such file or directory</pre>
+* cut cuts specified fields from input file using -f option, 3rd field in example above.
+* Find field by specifying a delimiter using -d option. Delimiter is / in example.
 ***
 ## Pipes
 * 
