@@ -74,7 +74,18 @@ Be!
 Be to you too!</pre>
 ***
 ## Here Docs
-* 
+* **<<** input stream called **here document**. 
+* Represents block of code or text that can be redirected to command or interactive program.
+* Scripting languages(bash,sh,csh) can take input from command line w/out using files.
+* << used to input data into command while word after doesn't tell file name
+* Word seen as delimiter of input and not considered content so cat will not display it:
+<pre>$ <strong>cat &lt;&lt; hello</strong>
+&gt; hey
+&gt; ola
+&gt; hello
+hey
+ola</pre>
+
 ***
 ## Combinations
 * 
