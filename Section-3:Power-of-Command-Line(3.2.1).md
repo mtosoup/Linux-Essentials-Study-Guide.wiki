@@ -28,12 +28,38 @@ $ <strong>cat text</strong>
 Bye!
 Bye to you too!</pre>
 * New file created with >> used:
-<pre>$ <strong>echo "Hello to you too!" &gt;&gt; text2</strong>
+<pre>$ <strong>echo "Bye to you too!" &gt;&gt; text2</strong>
 $ <strong>cat text2</strong>
-Hello to you too!</pre>
+Bye to you too!</pre>
 ***
 ## Redirect Standard Error
-* 
+* Redirect error message with **2>** operator plus file name to put errors.
+* New file made if none exist or old file overwritten.
+* Must specify channel. Search for file/directory and write errors to a file:
+<pre>$ <strong>find /usr games 2&gt; text-error</strong>
+/usr
+/usr/share
+/usr/share/misc
+---------Omitted output----------
+/usr/lib/libmagic.so.1.0.0
+/usr/lib/libdns.so.81
+/usr/games
+$ <strong>cat text-error</strong>
+find: `games': No such file or directory</pre>
+* **Command run without errors. No info written to file**:
+<pre>$ <strong>sort /etc/passwd 2&gt; text-error</strong>
+$ <strong>cat text-error</strong></pre>
+* **Appended** stderr with **2>>** New error at end of file/new file created:
+<pre>$ <strong>sort /etc 2&gt;&gt; text-error</strong>
+$ <strong>cat text-error</strong>
+sort: read failed: /etc: Is a directory</pre>
+<pre>$ <strong>sort /etc/shadow 2&gt;&gt; text-error2</strong>
+$ <strong>cat text-error2</strong>
+sort: open failed: /etc/shadow: Permission denied</pre>
+* Only error message put in file. Other output written to screen or stdout:
+* A **bit bucket**(file accepts input and does nothing): /dev/null.
+* Redirect irrelevant info that you don't want to display or redirect into an important file: **$ sort /etc 2> /dev/null**
+
 ***
 ## Redirect Standard Input
 * 
