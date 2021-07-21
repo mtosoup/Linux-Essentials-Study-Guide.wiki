@@ -131,7 +131,27 @@ find: `admin': No such file or directory</pre>
 * Find field by specifying a delimiter using -d option. Delimiter is / in example.
 ***
 ## Pipes
-* 
+* Link command directly with **pipes(|)**. First command output = second command input.
+* | below:
+<pre>$ <strong>cat /etc/passwd | less</strong>
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/bin/sh
+bin:x:2:2:bin:/bin:/bin/sh
+:</pre>
+* less cmd changes way file is displayed. less shows text file with scrolling option.
+* Default for displaying man pages is less command.
+* Possible to use multiple | at same time.
+* Intermediate commands receive input, change it and produce output called **filters**.
+* Using ls, head, and wc below:
+<pre>$ <strong>ls -l | head | wc -w</strong>
+10</pre>
+* head only displays first 10 lines by default but can be changed.
+* tail displays last 10 lines by default but can be changed.
+* Word count(**wc**) counts lines, words, and bytes of file.
+* wc option **-w** only **count words** within selected lines.
+* wc option **-l** only **count lines** within selected lines.
+* wc option **-c** only **count bytes** within selected lines.
+* Other options available.
 ***
 ## Check for Understanding Questions
 1.  
