@@ -154,15 +154,42 @@ bin:x:2:2:bin:/bin:/bin/sh
 * Other options available.
 ***
 ## Check for Understanding Questions
-1.  
-2. 
-3. 
-4. 
-5.
+1.  List contents of current directory, include ownership/permissions and redirect output to file contents.txt in home directory.
+2. Sort contents of contents.txt and append to end of new file contents-sorted.txt.
+3. Show last 10 lines of /etc/passwd file and redirect to new file in user's Documents directory.
+4. Count words in contents.txt and append output to end of a file field2.txt in home directory. Use input output redirection.
+5. Show first 5 lines of /etc/passwd file and sort output reverse alphabetically.
+6. Using contents.txt count number of characters of last 9 lines.
+7. Count number of files called test in /usr/share directory/subdirectories. Every line output from find command represents a file.
 ***
 ## Exploring Questions
-1.  
-2. 
-3. 
-4. 
-5. 
+1. Choose second field of contents.txt and redirect stdout and stderr to field1.txt. 
+2. Use input redirect operator and tr command, delete dashes from contents.txt.
+3. Advantage of redirecting errors to file.
+4. Replace recurrent spaces in alphabetically sorted contents.txt file with single space.
+5. One command line, eliminate recurrent spaces, select ninth field and sort reverse alphabetically and non-case sensitive. What number of pipes did you have to use?
+***
+## Check for Understanding Answers
+1.  List contents of current directory, include ownership/permissions and redirect output to file contents.txt in home directory. **$ ls -l > contents.txt**
+2. Sort contents of contents.txt and append to end of new file contents-sorted.txt.
+* **$ sort contents.txt >> contents-sorted.txt**
+3. Show last 10 lines of /etc/passwd file and redirect to new file in user's Documents directory.  **$ tail /etc/passwd > Documents/newfile**
+4. Count words in contents.txt and append output to end of a file field2.txt in home directory. Use input output redirection. **$ wc < contents.txt >> field2.txt**
+5. Show first 5 lines of /etc/passwd file and sort output reverse alphabetically.
+* **$ head -n 5 /etc/passwd | sort -r**
+6. Using contents.txt count number of characters of last 9 lines.
+* **$ tail -n 9 contents.txt | wc -c**
+7. Count number of files called test in /usr/share directory/subdirectories. Every line output from find command represents a file.
+<pre>$ <strong>find /usr/share -name test | wc -l</strong>
+125</pre>
+***
+## Exploring Answers
+1. Choose second field of contents.txt and redirect stdout and stderr to field1.txt.
+* **$ cut -f 2 -d " " contents.txt &> field1.txt** 
+2. Use input redirect operator and tr command, delete dashes from contents.txt.
+* **$ tr -d "-" < contents.txt**
+3. Advantage of redirecting errors to file.
+* Redirecting to file can help with maintaining a log file that is monitored often.
+4. Replace recurrent spaces in alphabetically sorted contents.txt file with single space. **$ sort contents.txt | tr -s " "**
+5. One command line, eliminate recurrent spaces, select ninth field and sort reverse alphabetically and non-case sensitive. What number of pipes did you have to use?
+* **S cat contents.txt | tr -s " " | cut -f 9 -d " " | sort -fr**
