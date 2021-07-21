@@ -62,7 +62,16 @@ sort: open failed: /etc/shadow: Permission denied</pre>
 
 ***
 ## Redirect Standard Input
-* 
+* Input data to command from a file instead of keyboard.** Use < operator**:
+<pre>$ <strong>cat &lt; text</strong>
+Bye!
+Bye to you too!</pre>
+* Normally used with commnads not accepting file arguments. **tr** is example.
+* tr command can translate file contents by changing characters in a file.
+* Using tr to delete character:
+<pre>$ <strong>tr -d "y" &lt; text</strong>
+Be!
+Be to you too!</pre>
 ***
 ## Here Docs
 * 
