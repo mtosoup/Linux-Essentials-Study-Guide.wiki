@@ -162,7 +162,7 @@ bin:x:2:2:bin:/bin:/bin/sh
 6. Using contents.txt count number of characters of last 9 lines.
 7. Count number of files called test in /usr/share directory/subdirectories. Every line output from find command represents a file.
 ***
-## Exploring Questions
+## Exploring Exercises
 1. Choose second field of contents.txt and redirect stdout and stderr to field1.txt. 
 2. Use input redirect operator and tr command, delete dashes from contents.txt.
 3. Advantage of redirecting errors to file.
