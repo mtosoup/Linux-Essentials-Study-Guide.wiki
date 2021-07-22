@@ -79,7 +79,7 @@ Using grep and /usr/share/hunspell/en_US.dic file to find matches.
 5. Find all lines with one of the listed words: org , kay or tuna.
 6. Count of lines beginning with one or zero c's followed by string ati.
 ***
-## Exploring Questions
+## Exploring Exercises
 1.  Find regex that matches words in "Include" line and doesn't match words in "Exclude" line:
 
 * Include: pot, spot, apot    Exclude: potic, spots, potatoe
