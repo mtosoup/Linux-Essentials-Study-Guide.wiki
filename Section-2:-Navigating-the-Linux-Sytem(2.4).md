@@ -371,7 +371,7 @@ $ <strong>find</strong>
 7. Make globs to match list of file names: doc100 doc200 doc301 doc401.
 ***
 
-## Exploration Questions
+## Exploring Exercises
 1. Use man page for cp to discover how to make copy of file and have permissions and modifications match original.
 2. What's the purpose of rmdir -p? Explain how rmdir -p differs from rm -r.
 3. NO EXECUTION: What will be the consequence of rm -ri /*?
@@ -379,7 +379,7 @@ $ <strong>find</strong>
 5. What does cp -u do?
 ***
 
-## Check for Understanding
+## Check for Understanding Answers
 1. Choose directories created by mkdir -p /tmp/outfiles/text/today /tmp/infiles/text/today using the following
 <pre>$ <strong>pwd</strong>
 /tmp
@@ -417,7 +417,7 @@ log_f_201A_Wednesday_01.txt</pre>
 * doc*  doc[1-4]*  doc?0?  doc[1-4]0?
 ***
 
-## Exploration Questions
+## Exploring Answers
 1. Use man page for cp to discover how to make copy of file and have permissions and modifications match original.
 * Use -p option:
 <pre>$ <strong>man cp</strong>
