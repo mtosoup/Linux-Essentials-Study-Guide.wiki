@@ -38,7 +38,14 @@ user@hostname ~/Documents/Reports $ <strong>ls</strong>
 report2018.txt</pre>
 ***
 ## Absolute/Relative Paths
-* 
+* **pwd** always **prints absolute path**. Absolute path begins with /. Shows complete path.
+<pre>/
+└── home
+    └── user
+        └── Documents
+            └── Reports</pre>
+* absolute path has all the info to get to Reports from anywhere.
+* **Relative paths are quicker** but have meaning only in relation to current location.
 ***
 ## ## Special Relative Paths
 * 
