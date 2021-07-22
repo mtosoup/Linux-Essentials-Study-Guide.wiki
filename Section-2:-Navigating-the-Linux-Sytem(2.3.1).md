@@ -10,10 +10,13 @@
 *** Most commands **show **instructions about usage** when **--help** parameter is used.
 * Instructions usually short.
 ***
-
-## Navigating Filesystem
-* 
-***
+## Getting Current Location
+* current location = **user@hostname ~/Documents/Reports $** means you are in Reports directory.
+* pwd = print working directory:
+<pre>user@hostname ~/Documents/Reports $ <strong>pwd</strong>
+/home/user/Documents/Reports</pre>
+* Relationships between directories represented with /.  home directory has user sub. user sub is Documents. Documents sub is Reports.
+* Parent of home is root(/).
 ## Listing Contents of Directory
 * 
 ***
