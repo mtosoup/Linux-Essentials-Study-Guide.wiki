@@ -27,5 +27,5 @@
 ## Check for Understanding Questions
 1. 
 ***
-## Exploring Questions
+## Exploring Exercises
 1. 
