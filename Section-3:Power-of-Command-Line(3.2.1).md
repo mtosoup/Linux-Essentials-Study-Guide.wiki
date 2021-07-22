@@ -192,4 +192,4 @@ bin:x:2:2:bin:/bin:/bin/sh
 * Redirecting to file can help with maintaining a log file that is monitored often.
 4. Replace recurrent spaces in alphabetically sorted contents.txt file with single space. **$ sort contents.txt | tr -s " "**
 5. One command line, eliminate recurrent spaces, select ninth field and sort reverse alphabetically and non-case sensitive. What number of pipes did you have to use?
-* **S cat contents.txt | tr -s " " | cut -f 9 -d " " | sort -fr**
+* **$ cat contents.txt | tr -s " " | cut -f 9 -d " " | sort -fr**
