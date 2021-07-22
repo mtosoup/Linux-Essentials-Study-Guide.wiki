@@ -2,6 +2,8 @@
 
 ## Intro
 * 
+***
+
 ## Printing Output
 * 
 ## Make Script Executable
@@ -12,18 +14,32 @@
 * 
 ## Defining Interpreter
 * 
+***
+
 ## Text Editors
 * 
+***
+
 ## Variables
 * 
+***
+
 ## Quotes with Variables
 * 
+***
+
 ## Arguments
 * 
+***
+
 ## Returning Number of Arguments
 * 
+***
+
 ## Conditional Logic
 * 
+***
+
 ## Check for Understanding Questions
 1. 
 ***
