@@ -210,7 +210,7 @@ drwxrwxrwx  2 bill bill  4.0K Jun  5  2016 Wallpapers/</pre>
  
 ***
 
-## Exploration Questions
+## Exploring Exercises
 1. Run ls -lh in a directory with subdirectories. Do file sizes seem correct? Do the represent the contents of all files?
 2. Try du -h and describe the output.
 3. On many systems ll is alias for ls -l. Why are aliases helpful?
@@ -262,7 +262,7 @@ drwxrwxrwx  2 bill bill  4.0K Jun  5  2016 Wallpapers/</pre>
 * Display subdirectories with hidden subdirectories.
 ***
 
-## Exploration Answers
+## Exploring Answers
 1. Run ls -lh in a directory with subdirectories. Do file sizes seem correct? Do the represent the contents of all files?
 * No. Directories have a listed file size of 4096 bytes. Directories here are abstract: don't exist as tree structure on disk. You are seeing a link to a list of files. The links sizes are 4096 bytes.
 2. Try du -h and describe the output.
