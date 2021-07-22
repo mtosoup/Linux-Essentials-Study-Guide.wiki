@@ -71,15 +71,90 @@ aaabbb1
 abab2
 ***
 ## Check for Understanding Questions
-1.  
-2. 
-3. 
-4. 
-5.
+Using grep and /usr/share/hunspell/en_US.dic file to find matches.
+1. Find all lines with cat anywhere on line.
+2. Find all lines not containing any of the characters: sawgtfixk.
+3. Find all lines starting with any 3 letters and word dig.
+4. Find all lines ending with at least one e. 
+5. Find all lines with one of the listed words: org , kay or tuna.
+6. Count of lines beginning with one or zero c's followed by string ati.
 ***
 ## Exploring Questions
-1.  
-2. 
-3. 
-4. 
-5. 
+1.  Find regex that matches words in "Include" line and doesn't match words in "Exclude" line:
+
+* Include: pot, spot, apot    Exclude: potic, spots, potatoe
+
+* Include: arp99, apple, zipper  Exclude: zoo, arive, attack
+
+* Include: arcane, capper, zoology  Exclude: air, coper, zoloc
+
+* Include: 0th/pt, 3th/tc, 9th/pt   Exclude: 0/nm, 3/nm, 9/nm
+
+* Include: Hawaii, Dario, Ramiro   Exclude: hawaii, Ian, Alic
+2. Name a helpful command for searching within files? What other functionalities does it have?
+3. Use one example to look for a certain pattern in the output of the command, with the aid of grep.
+***
+## Check for Understanding Answers
+Using grep and /usr/share/hunspell/en_US.dic file to find matches.
+1. Find all lines with cat anywhere on line.
+<pre>$ <strong>grep "cat" /usr/share/hunspell/en_US.dic</strong>
+Alcatraz/M
+Decatur/M
+Hecate/M
+...</pre>
+2. Find all lines not containing any of the characters: sawgtfixk.
+<pre>$ <strong>grep -v "[sawgtfixk]" /usr/share/hunspell/en_US.dic</strong>
+49269
+0/nm
+1/n1
+2/nm
+2nd/p
+3/nm
+3rd/p
+4/nm
+5/nm
+6/nm
+7/nm
+8/nm
+...</pre>
+3. Find all lines starting with any 3 letters and word dig.
+<pre>$ <strong>grep "^...dig" /usr/share/hunspell/en_US.dic</strong>
+cardigan/SM
+condign
+predigest/GDS
+...</pre>
+4. Find all lines ending with at least one e. 
+<pre>$ <strong>grep -E "e+$" /usr/share/hunspell/en_US.dic</strong>
+Anglicize
+Anglophobe
+Anthropocene
+...</pre>
+5. Find all lines with one of the listed words: org , kay or tuna.
+<pre>$ <strong>grep -E "org|kay|tuna" /usr/share/hunspell/en_US.dic</strong>
+Borg/SM
+George/MS
+Tokay/M
+fortunate/UY
+...</pre>
+6. Count of lines beginning with one or zero c's followed by string ati.
+<pre>$ <strong>grep -cE "^c?ati" /usr/share/hunspell/en_US.dic</strong>
+3</pre>
+***
+## Exploring Answers
+1.  Find regex that matches words in "Include" line and doesn't match words in "Exclude" line:
+
+* Include: pot, spot, apot    Exclude: potic, spots, potatoe    Correct: pot$ 
+
+* Include: arp99, apple, zipper  Exclude: zoo, arive, attack    Correct: p+
+
+* Include: arcane, capper, zoology  Exclude: air, coper, zoloc  Correct: arc|cap|zoo
+
+* Include: 0th/pt, 3th/tc, 9th/pt   Exclude: 0/nm, 3/nm, 9/nm   Correct: [0-9]th.+
+
+* Include: Hawaii, Dario, Ramiro   Exclude: hawaii, Ian, Alic   Correct: ^[A-Z]a.*i+
+
+2. Name a helpful command for searching within files? What other functionalities does it have?
+* sed command can locate and replace characters or sets of characters in a file.
+3. Use one example to look for a certain pattern in the output of the command, with the aid of grep.
+* Found line that has rwx as group permissions
+* **$ cat contents.txt | tr -s " " | grep "^....rwx"**
