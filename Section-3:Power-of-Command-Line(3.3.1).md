@@ -73,7 +73,39 @@ echo "Hello World!"</pre>
 ^X Exit       ^R Read File  ^\ Replace    ^U Uncut Text ^T To Spell   ^_ Go To Line M-E Redo</pre>
 ***
 ## Variables
-* 
+* environment variables normally define characteristics of shell environment.
+* Change script:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username=Carol
+
+echo "Hello $username!"</pre>
+* Created a **variable** called **username** with **Carol** as **value**. No spaces included.
+* Next line uses echo command with variable with $. $ means username will be variable. We will perform a substitution. 
+* Replace variable name with value assigned. **Execute new script**:
+<pre>$ <strong>./new_script.sh</strong>
+Hello Carol!</pre>
+* **Variables** are **case sensitive** and have **alphanumeric characters or underscores**.
+* **Variable substitution** can have format **${username}** , with addition of { } is acceptable.
+* Variables in Bash are seen as strings. Performing math functions is more complex than in C/C++.
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username=Carol
+x=2
+y=4
+z=$x+$y
+echo "Hello $username!"
+echo "$x + $y"
+echo "$z"</pre>
+
+<pre>$ <strong>./new_script.sh</strong>
+Hello Carol!
+2 + 4
+2+4</pre>
 ***
 
 ## Quotes with Variables
