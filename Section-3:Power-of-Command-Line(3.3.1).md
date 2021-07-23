@@ -192,7 +192,35 @@ Number of arguments: 2.</pre>
 ***
 
 ## Conditional Logic
-* 
+* Syntax of conditional differs from most programming languages.
+* **Script should print greeting to a user. More than one user should print error message.**
+  1. Testing the number of users, which are in variable $#. We want to know if value of $# is 1.
+  2. If true, greet user.
+  3. If false, print error message.
+* **Syntax needed to implement this logic**:
+<pre>#!/bin/bash
+
+# A simple script to greet a single user.
+
+if [ $# -eq 1 ]
+then
+  username=$1
+
+  echo "Hello $username!"
+else
+  echo "Please enter only one argument."
+fi
+echo "Number of arguments: $#."</pre>
+* **Logic between if and fi**. **Condition** to test is **between [ ]** include spaces. The **action **to take **if true** is **after then**. 
+* Script outputs greeting or error message. **Always prints number of arguments line**:
+<pre>$ <strong>./new_script.sh</strong>
+Please enter only one argument.
+Number of arguments: 0.
+$ <strong>./new_script.sh Carol</strong>
+Hello Carol!
+Number of arguments: 1.</pre>
+* Use **-eq** for **numerical comparison**. Testing value of $# is equal to one. **More comparisons below**:
+* -ne not equal   -gt greater than   -ge greater than or equal to  -lt less than  -le less than or equal to
 ***
 
 ## Check for Understanding Questions
