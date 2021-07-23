@@ -222,9 +222,117 @@ Number of arguments: 1.</pre>
 * Use **-eq** for **numerical comparison**. Testing value of $# is equal to one. **More comparisons below**:
 * -ne not equal   -gt greater than   -ge greater than or equal to  -lt less than  -le less than or equal to
 ***
-
 ## Check for Understanding Questions
-1. 
+1. User types in shell:
+<pre>$ <strong>PATH=~/scripts</strong>
+$ <strong>ls</strong>
+Command 'ls' is available in '/bin/ls'
+The command could not be located because '/bin' is not included in the PATH environment variable.
+ls: command not found</pre>
+* What did user do?
+* How can we combine current value of PATH with new directory ~/scripts?
+2. Look at script. It uses elif to check for second condition: 
+<pre>&gt;  /!bin/bash
+
+&gt; fruit1 = Apples
+&gt; fruit2 = Oranges
+
+  if [ $1 -lt $# ]
+  then
+    echo "This is like comparing $fruit1 and $fruit2!"
+&gt; elif [$1 -gt $2 ]
+  then
+&gt;   echo '$fruit1 win!'
+  else
+&gt;   echo "Fruit2 win!"
+&gt; done</pre>
+* Lines marked with a > have errors. Fix them.
+3. What is output of situations?
+* **$ ./guided1.sh 3 0**
+* **$ ./guided1.sh 2 4**
+* **$ ./guided1.sh 0 1**
 ***
 ## Exploring Exercises
-1. 
+1. Make script to check if two arguments are passed. If true print arguments in reverse order. View example as guide:
+<pre>if [ $1 == $number ]
+then
+  echo "True!"
+fi</pre>
+2. Code is right but not a number comparison. Search internet to see how code differs from -eq.
+3. An environment variable will print current directory. Find name of variable using env.
+4. Create short script accepting one argument. If argument is passed, check if argument matches name of current directory. True yes. False print no.
+***
+## Check for Understanding Answers
+1. User types in shell:
+<pre>$ <strong>PATH=~/scripts</strong>
+$ <strong>ls</strong>
+Command 'ls' is available in '/bin/ls'
+The command could not be located because '/bin' is not included in the PATH environment variable.
+ls: command not found</pre>
+* What did user do?
+* Contents of PATH are overwritten with directory ~/scripts. ls not found because it isn't in PATH. Only affects current session.
+* How can we combine current value of PATH with new directory ~/scripts?  PATH=$PATH:~/script
+2. Look at script. It uses elif to check for second condition: 
+<pre>&gt;  /!bin/bash
+
+&gt; fruit1 = Apples
+&gt; fruit2 = Oranges
+
+  if [ $1 -lt $# ]
+  then
+    echo "This is like comparing $fruit1 and $fruit2!"
+&gt; elif [$1 -gt $2 ]
+  then
+&gt;   echo '$fruit1 win!'
+  else
+&gt;   echo "Fruit2 win!"
+&gt; done</pre>
+* Lines marked with a > have errors. Fix them.
+<pre>#!/bin/bash
+
+fruit1=Apples
+fruit2=Oranges
+
+if [ $1 -lt $# ]
+then
+  echo "This is like comparing $fruit1 and $fruit2!"
+elif [ $1 -gt $2 ]
+then
+  echo "$fruit1 win!"
+else
+  echo "$fruit2 win!"
+fi</pre>
+3. What is output of situations?
+* **$ ./guided1.sh 3 0**   Apples win!
+* **$ ./guided1.sh 2 4**   Oranges win!
+* **$ ./guided1.sh 0 1**   This is like comparing Apples and Oranges!
+***
+## Exploring Answers
+1. Make script to check if two arguments are passed. If true print arguments in reverse order. View example as guide:
+<pre>if [ $1 == $number ]
+then
+  echo "True!"
+fi</pre>
+
+<pre>#!/bin/bash
+
+if [ $# -ne 2 ]
+then
+  echo "Error"
+else
+  echo "$2 $1"
+fi</pre>
+2. Code is right but not a number comparison. Search internet to see how code differs from -eq.
+* == compares strings if characters of both variables match exactly, condition is true.
+* abc == abc true  abc == ABC false  1 == 1 true 1+1 == 2 false
+* String comparisons produce unexpected behavior with numbers.
+3. An environment variable will print current directory. Find name of variable using env.  PWD
+4. Create short script accepting one argument. If argument is passed, check if argument matches name of current directory. True yes. False print no.
+<pre>#!/bin/bash
+
+if [ "$1" == "$PWD" ]
+then
+  echo "yes"
+else
+  echo "no"
+fi</pre>
