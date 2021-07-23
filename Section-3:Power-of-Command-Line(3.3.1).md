@@ -35,9 +35,17 @@ echo "Hello World!"</pre>
 /bin/bash: ./new_script: Permission denied</pre>
 * **Different error** message, **shows progress**.
 ***
-
 ## Execution Permissions
-* 
+* Investigate by using ls -l to peer into file:
+<pre>$ <strong>ls -l new_script</strong>
+-rw-rw-r-- 1 user user 20 Apr 30 12:12 new_script</pre>
+* File permissions are 664 by default. **File needs execution permission**:
+<pre>$ <strong>chmod +x new_script</strong>
+$ <strong>ls -l new_script</strong>
+-rwxrwxr-x 1 user user 20 Jul 23 12:12 new_script</pre>
+* Execution permission granted to all users. Now **we can execute script**:
+<pre>$ <strong>./new_script</strong>
+Hello World!</pre>
 ***
 
 ## Defining Interpreter
