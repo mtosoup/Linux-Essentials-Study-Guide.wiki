@@ -60,11 +60,18 @@ Hello World!</pre>
 echo "Hello World!"</pre>
 * Save file as new_script.sh. .sh doesn't change execution. It helps identify bash scripts.(.bsh/.sh). Python script use .py.
 ***
-
 ## Text Editors
-* 
+* Two most common are vi and nano.
+1. **vi** is installed by **default **on most Linux system. vi spawned **clone** called vi IMproved(**vim**) which adds some **functionality**.
+* Difficult to learn at first. vi has three modes. In startup, the keys **H, J, K, L** used to **navigate** not type. 
+* **navigation mode** press **I **to enter **insert mode**.
+* Exit insert mode with Esc to get to navigation mode. In navigation mode, **press :** to enter **command mode**.
+* Save, delete, quit, or change options in command mode.
+2. **nano** simple to use. User uses Ctrl to access tools.
+<pre>                         [ Welcome to nano.  For basic help, type Ctrl+G. ]
+^G Get Help   ^O Write Out  ^W Where Is   ^K Cut Text   ^J Justify    ^C Cur Pos    M-U Undo
+^X Exit       ^R Read File  ^\ Replace    ^U Uncut Text ^T To Spell   ^_ Go To Line M-E Redo</pre>
 ***
-
 ## Variables
 * 
 ***
