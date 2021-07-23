@@ -21,7 +21,19 @@ echo "Hello World!"</pre>
 * Above shows command isn't there, but the file does exist.
 ***
 ## Commands and PATH
-* 
+* Typing ls in shell executes a file called ls:
+<pre>$ <strong>which ls</strong>
+/bin/ls</pre>
+* **Bash** contains **environment variable** with all directories where we could locate commands.
+<pre>$ <strong>echo $PATH</strong>
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin</pre>
+* The locations above is where shell expects to find command, delimited by (:). 
+* Shell will look for new_script in directories, but will be unsuccessful(error message generated).
+* Issue solved in three ways. Move new_script into a PATH directory. Add current directory to PATH. Change means to call script.
+* **Specify** current **location** with **script** by using (**./**):
+<pre>$ <strong>./new_script</strong>
+/bin/bash: ./new_script: Permission denied</pre>
+* **Different error** message, **shows progress**.
 ***
 
 ## Execution Permissions
