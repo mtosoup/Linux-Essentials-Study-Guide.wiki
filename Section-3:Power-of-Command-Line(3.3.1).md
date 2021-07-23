@@ -1,17 +1,31 @@
 # [Commands to Script](https://learning.lpi.org/en/learning-materials/010-160/3/3.3/3.3_01/)
 
 ## Intro
-* 
+* Scripts are important for administrators.
 ***
 
 ## Printing Output
-* 
+* **Echo printing argument to stdout**:
+<pre>$ <strong>echo "Hello World!"</strong>
+Hello World!</pre>
+* **Redirect file to send command to file new_script**:
+<pre>$ <strong>echo 'echo "Hello World!"' &gt; new_script</strong>
+$ <strong>cat new_script</strong>
+echo "Hello World!"</pre>
+* File new_script has same command as the first.
+***
+
 ## Make Script Executable
-* 
+*
+***
 ## Commands and PATH
 * 
+***
+
 ## Execution Permissions
 * 
+***
+
 ## Defining Interpreter
 * 
 ***
