@@ -176,7 +176,19 @@ Hello Carol and !</pre>
 ***
 
 ## Returning Number of Arguments
-* 
+* **Variable $# has number of arguments**:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username=$1
+
+echo "Hello $username!"
+echo "Number of arguments: $#."</pre>
+
+<pre>$ <strong>./new_script.sh Carol Dave</strong>
+Hello Carol!
+Number of arguments: 2.</pre>
 ***
 
 ## Conditional Logic
