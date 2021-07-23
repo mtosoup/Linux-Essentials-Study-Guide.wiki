@@ -109,7 +109,43 @@ Hello Carol!
 ***
 
 ## Quotes with Variables
-* 
+* **Change value of variable username**:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username=Carol Smith
+
+echo "Hello $username!"</pre>
+* **Script will give an erro**r:
+<pre>$ <strong>./new_script.sh</strong>
+./new_script.sh: line 5: Smith: command not found
+Hello !</pre>
+* Bash interprets line by line. Interprets space as end of assignment. Sees Smith as name of command. Use "" around string with space:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username="Carol Smith"
+
+echo "Hello $username!"</pre>
+
+$ ./new_script.sh
+Hello Carol Smith!
+* In Bash **""** are weak **allow substitution**. **''** are strong **no substitution** allowed:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username="Carol Smith"
+
+echo "Hello $username!"
+echo 'Hello $username!'</pre>
+
+$ ./new_script.sh
+Hello Carol Smith!
+Hello $username!
+* The second echo command, interpreter prevented substituting $username with Carol Smith. Output is literal.
 ***
 
 ## Arguments
