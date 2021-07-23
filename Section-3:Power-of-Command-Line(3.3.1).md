@@ -47,9 +47,18 @@ $ <strong>ls -l new_script</strong>
 <pre>$ <strong>./new_script</strong>
 Hello World!</pre>
 ***
-
 ## Defining Interpreter
-* 
+* You should specify type of interpreter in first line of script. Called **bang** or **shebang**.
+* shebang tells system how to execute file. For Bash, you will use the absolute path to Bash executable, using which:
+<pre>$ <strong>which bash</strong>
+/bin/bash</pre>
+* shebang begins with #! followed by absolute path above. Open new_script in text editor and insert shebang and a comment:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to document all scripts.
+
+echo "Hello World!"</pre>
+* Save file as new_script.sh. .sh doesn't change execution. It helps identify bash scripts.(.bsh/.sh). Python script use .py.
 ***
 
 ## Text Editors
