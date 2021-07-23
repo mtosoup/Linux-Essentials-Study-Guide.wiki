@@ -14,9 +14,11 @@ $ <strong>cat new_script</strong>
 echo "Hello World!"</pre>
 * File new_script has same command as the first.
 ***
-
 ## Make Script Executable
-*
+* Steps required to make script work. Not what you might assume like below:
+<pre>$ <strong>new_script</strong>
+/bin/bash: new_script: command not found</pre>
+* Above shows command isn't there, but the file does exist.
 ***
 ## Commands and PATH
 * 
