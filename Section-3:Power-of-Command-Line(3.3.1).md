@@ -147,9 +147,32 @@ Hello Carol Smith!
 Hello $username!
 * The second echo command, interpreter prevented substituting $username with Carol Smith. Output is literal.
 ***
-
 ## Arguments
-* 
+* **Arguments can pass to script on execution and change script behavior**:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username=$1
+
+echo "Hello $username!"</pre>
+* Assigning username the value of a **new variable **. Refers to **value** of **first argument**.
+<pre>$ <strong>./new_script.sh Carol</strong>
+Hello Carol!</pre>
+* First nine arguments handled this way. **Example with two arguments**:
+<pre>#!/bin/bash
+
+# This is our first comment. It is also good practice to comment all scripts.
+
+username1=$1
+username2=$2
+echo "Hello $username1 and $username2!"</pre>
+
+<pre>$ <strong>./new_script.sh Carol Dave</strong>
+Hello Carol and Dave!</pre>
+* If second **argument is missing its value will be null**:
+<pre>$ <strong>./new_script.sh Carol</strong>
+Hello Carol and !</pre>
 ***
 
 ## Returning Number of Arguments
