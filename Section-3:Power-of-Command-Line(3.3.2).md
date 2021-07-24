@@ -73,7 +73,25 @@ $ <strong>echo $?</strong>
 0</pre>
 ***
 ## Dealing with Arguments
-* 
+* **Change script where zero arguments throws error. More than zero arguments is a success. Script called friendly2.sh**:
+<pre>     1	#!/bin/bash
+     2
+     3	# a friendly script to greet users
+     4
+     5	if [ $# -eq 0 ]
+     6	then
+     7	  echo "Please enter at least one user to greet."
+     8	  exit 1
+     9	else
+    10	  echo "Hello $@!"
+    11	  exit 0
+    12	fi</pre>
+$ ./friendly2.sh Carol Dave Henry
+Hello Carol Dave Henry!
+* Two built-in variables with all passed arguments($@ and $*). Bash parses arguments and distinguishes each argument when it sees space between them.
+* Contents of $@ look like an array. Arrays in Bash made by adding **spaces between elements** like **variable FILES in script arraytest below**:
+* **FILES="/usr/sbin/accept /usr/sbin/pwck/ usr/sbin/chroot"**
+
 ***
 
 ## For Loops
