@@ -22,9 +22,56 @@ fi
 * Lastly, script displays num of arguments.
 ***
 ## Exit Codes
-* 
-***
+* **Successful use of cat**:
+<pre>$ <strong>cat -n new_script.sh</strong>
 
+     1	#!/bin/bash
+     2
+     3	# A simple script to greet a single user.
+     4
+     5	if [ $# -eq 1 ]
+     6	then
+     7	  username=$1
+     8
+     9	  echo "Hello $username!"
+    10	else
+    11	  echo "Please enter only one argument."
+    12	fi
+    13	echo "Number of arguments: $#."</pre>
+* Successful use of cat with **-n** printing **num of lines**. Good for debugging.
+* **Checking value of built-in variable $?. Observe output**:
+<pre>$ <strong>echo $?</strong>
+0</pre>
+* **Unsuccessful use of cat. Error message appears. Value of $? checked**:
+<pre>$ <strong>cat -n dummyfile.sh</strong>
+cat: dummyfile.sh: No such file or directory
+$ <strong>echo $?</strong>
+1</pre>
+* cat will return exit code. **Code 0 = success**. Any other code = error. Exit code of final command run stored in $?. Exit codes helpful for scripts.
+* Imagine script for copying files to remote drive. Copy task may fail: local machine disconnected or remote drive full. 
+* Checking exit code of copy script, allows you to tell user of problems when running script.
+**Use zero for success and one for failure**:
+<pre>     1	#!/bin/bash
+     2
+     3	# A simple script to greet a single user.
+     4
+     5	if [ $# -eq 1 ]
+     6	then
+     7	  username=$1
+     8
+     9	  echo "Hello $username!"
+    10	  exit 0
+    11	else
+    12	  echo "Please enter only one argument."
+    13	  exit 1
+    14	fi
+    15	echo "Number of arguments: $#."</pre>
+
+<pre>$ <strong>./new_script.sh Carol</strong>
+Hello Carol!
+$ <strong>echo $?</strong>
+0</pre>
+***
 ## Dealing with Arguments
 * 
 ***
