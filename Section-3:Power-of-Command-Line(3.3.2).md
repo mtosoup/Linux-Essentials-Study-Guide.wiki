@@ -203,8 +203,88 @@ $ <strong>echo $?</strong>
 ***
 
 ## Check for Understanding Questions
-1. 
-2.
+1. Look at script1.sh:
+<pre>#!/bin/bash
+
+if [ $# -lt 1 ]
+then
+  echo "This script requires at least 1 argument."
+  exit 1
+fi
+
+echo $1 | grep "^[A-Z]*$" &gt; /dev/null
+if [ $? -ne 0 ]
+then
+  echo "no cake for you!"
+  exit 2
+fi
+
+echo "here's your cake!"
+exit 0</pre>
+* Tell output of each command:
+* ./script1.sh
+* echo $?
+* ./script1.sh cake
+* echo $?
+* ./script1.sh CAKE
+* echo $?
+2. Look at contents of file script2.sh:
+<pre>for filename in $1/*.txt
+do
+   cp $filename $filename.bak
+done</pre>
+* Interpret meaning of script.
 ***
 ## Exploring Exercises
-1. 
+1. Write a script taking any argument amount from user, print arguments which are numbers greater than 10.
+***
+## Check for Understanding Questions
+1. Look at script1.sh:
+<pre>#!/bin/bash
+
+if [ $# -lt 1 ]
+then
+  echo "This script requires at least 1 argument."
+  exit 1
+fi
+
+echo $1 | grep "^[A-Z]*$" &gt; /dev/null
+if [ $? -ne 0 ]
+then
+  echo "no cake for you!"
+  exit 2
+fi
+
+echo "here's your cake!"
+exit 0</pre>
+* Tell output of each command:
+* ./script1.sh   Output: This script requires at least 1 argument.
+* echo $?  Output: 1
+* ./script1.sh cake  Output: no cake for you!
+* echo $?  Output: 2
+* ./script1.sh CAKE  Output: here's your cake!
+* echo $?  Output: 0
+2. Look at contents of file script2.sh:
+<pre>for filename in $1/*.txt
+do
+   cp $filename $filename.bak
+done</pre>
+* Interpret meaning of script.
+* Creates backup copies(cp) of files ending with .txt in a subdirectory defined in first argument($1).
+***
+## Exploring Exercises
+1. Write a script taking any argument amount from user, print arguments which are numbers greater than 10.
+* <pre>#!/bin/bash
+
+for i in $@
+do
+  echo $i | grep "^[0-9]*$" &gt; /dev/null
+  if [ $? -eq 0 ]
+  then
+    if [ $i -gt 10 ]
+    then
+      echo -n "$i "
+    fi
+  fi
+done
+echo ""</pre>
