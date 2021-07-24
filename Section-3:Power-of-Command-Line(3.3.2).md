@@ -95,7 +95,67 @@ Hello Carol Dave Henry!
 ***
 
 ## For Loops
-* 
+* Loops are used to access values in an array. We will use range and another for individual value we are currently working on. Script below:
+<pre>#!/bin/bash
+
+FILES="/usr/sbin/accept /usr/sbin/pwck/ usr/sbin/chroot"
+
+for file in $FILES
+do
+  ls -lh $file
+done</pre>
+
+<pre>$ <strong>./arraytest</strong>
+lrwxrwxrwx 1 root root 10 Apr 24 11:02 /usr/sbin/accept -&gt; cupsaccept
+-rwxr-xr-x 1 root root 54K Mar 22 14:32 /usr/sbin/pwck
+-rwxr-xr-x 1 root root 43K Jan 14 07:17 /usr/sbin/chroot</pre>
+* Working with range of values in a single variable $@. To clear things up, call latter variable username. **Script below now look**:
+<pre>     1	#!/bin/bash
+     2
+     3	# a friendly script to greet users
+     4
+     5	if [ $# -eq 0 ]
+     6	then
+     7	  echo "Please enter at least one user to greet."
+     8	  exit 1
+     9	else
+    10	  for username in $@
+    11	  do
+    12	    echo "Hello $username!"
+    13	  done
+    14	  exit 0
+    15	fi</pre>
+* Variable defined will have a chosen name, and **lines between do.....done** will **execute once** for **each array element**. **Script output**:
+<pre>$ <strong>./friendly2.sh Carol Dave Henry</strong>
+Hello Carol!
+Hello Dave!
+Hello Henry!</pre>
+* **Make output human-friendly with greeting on one line**:
+<pre>     1	#!/bin/bash
+     2
+     3	# a friendly script to greet users
+     4
+     5	if [ $# -eq 0 ]
+     6	then
+     7	  echo "Please enter at least one user to greet."
+     8	  exit 1
+     9	else
+    10	  echo -n "Hello $1"
+    11	  shift
+    12	  for username in $@
+    13	  do
+    14	    echo -n ", and $username"
+    15	  done
+    16	  echo "!"
+    17	  exit 0
+    18	fi</pre>
+* -n with echo suppressing newline after printing. Echoes will print on same line and newline prints after !` on line 16.
+* shift command removes first element of array. **Carol Dave Henry becomes Dave Henry**
+* **Examine output**:
+<pre>$ <strong>./friendly2.sh Carol</strong>
+Hello Carol!
+$ <strong>./friendly2.sh Carol Dave Henry</strong>
+Hello Carol, and Dave, and Henry!</pre>
 ***
 
 ## Using Regex for Error Checking
