@@ -157,9 +157,49 @@ Hello Carol!
 $ <strong>./friendly2.sh Carol Dave Henry</strong>
 Hello Carol, and Dave, and Henry!</pre>
 ***
-
 ## Using Regex for Error Checking
-* 
+* Check errors with grep. We can use **regular expressions with grep**:
+<pre>$ <strong>echo Animal | grep "^[A-Za-z]*$"</strong>
+Animal
+$ <strong>echo $?</strong>
+0</pre>
+
+<pre>$ <strong>echo 4n1ml | grep "^[A-Za-z]*$"</strong>
+$ <strong>echo $?</strong>
+1</pre>
+* **^ = start of line**. **$ = end of line**. **[A-Za-z]** means **range of uppercase/lowercase** letters. *** quantifies and modifies range** of letters to match zero to many letters. Success happens with only letters.
+* **grep shows exit codes based on success(0) or failure(1)**. **Use this to test arguments**:
+<pre>     1	#!/bin/bash
+     2
+     3	# a friendly script to greet users
+     4
+     5	if [ $# -eq 0 ]
+     6	then
+     7	  echo "Please enter at least one user to greet."
+     8	  exit 1
+     9	else
+    10	  for username in $@
+    11	  do
+    12	    echo $username | grep "^[A-Za-z]*$" &gt; /dev/null
+    13	    if [ $? -eq 1 ]
+    14	    then
+    15	      echo "ERROR: Names must only contains letters."
+    16	      exit 2
+    17	    else
+    18	      echo "Hello $username!"
+    19	    fi
+    20	  done
+    21	  exit 0
+    22	fi</pre>
+* Line 12 redirect stdout to /dev/null to suppress it. We want to test exit code(line 13). Standard to use different exit codes for different errors.
+<pre>$ <strong>./friendly2.sh Carol Dave Henry</strong>
+Hello Carol!
+Hello Dave!
+Hello Henry!
+$ <strong>./friendly2.sh 42 Carol Dave Henry</strong>
+ERROR: Names must only contains letters.
+$ <strong>echo $?</strong>
+2</pre>
 ***
 
 ## Check for Understanding Questions
