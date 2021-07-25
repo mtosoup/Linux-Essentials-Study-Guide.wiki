@@ -70,13 +70,14 @@
 * Choices of operating systems not based on Linux kernel.
 ***
 ## Unix
-* Unix preceded Linux. Use to be sold with hardware. Still commercial Unixes(AIX and HP-UX).
+* Unix preceded Linux and was sold with hardware. Still commercial Unixes(AIX and HP-UX).
 * Family of **BSD operating systems** based on **Unix**.(FreeBSD, NetBSD, OpenBSD)
 * Unix was the go to for enterprise but Linux is being employed by enterprises now.
 * **Unix operating systems** = AIX, FreeBSD, NetBSD, OpenBSD, Irix, Solaris, HP-UX
 ***
 ## MacOS
-* 
+* **Based on BSD Unix**, using Bash, easy to use if you're familiar with Unix or Linux.
+* See reported operating system: **$ uname -s**
 ***
 ## Windows
 * 
