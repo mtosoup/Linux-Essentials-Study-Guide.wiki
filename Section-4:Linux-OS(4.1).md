@@ -12,7 +12,11 @@
 * **Windows-Based** Operating Systems = **Windows Server and Windows Desktop**
 ***
 ## Kernel and Distributions
-* 
+* **Linux = kernel = core** of each Linux distribution.
+* The Linux Foundation works on kernel.
+* **Distribution** = **kernel + environment** that makes kernel **usable for interaction**.
+* Distribution needs a minimum of command line shell(Bash) and basic commands to access and control system.
+* See kernel version: **$ uname -r**
 ***
 ## Types of Distributions
 * 
