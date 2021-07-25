@@ -66,8 +66,8 @@
 ## Linux on Cloud
 * Familiarize yourself with Linux by using one in public cloud. Create account with cloud provider to practice using various distros.
 ***
-## Other Operating System
-* 
+## Other Operating Systems
+* Choices of operating systems not based on Linux kernel.
 ***
 ## Unix
 * 
