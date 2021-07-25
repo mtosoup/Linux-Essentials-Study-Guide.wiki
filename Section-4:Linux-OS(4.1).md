@@ -64,7 +64,7 @@
 * **Virtualized and containerized apps** in local/remote clouds **probably use Linux** as **embedded system**. 
 ***
 ## Linux on Cloud
-* 
+* Familiarize yourself with Linux by using one in public cloud. Create account with cloud provider to practice using various distros.
 ***
 ## Other Operating System
 * 
