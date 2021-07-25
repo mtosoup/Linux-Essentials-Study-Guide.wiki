@@ -1,10 +1,15 @@
 # [Choosing an OS](https://learning.lpi.org/en/learning-materials/010-160/4/4.1/4.1_01/)
 
 ## Intro
-* 
+* Examine and have knowledge of operating systems before choosing one for a business or yourself.
 ***
 ## Operating System
-* 
+* OS **lets apps run in** and **on top of it**.
+* **Has drivers **to **access hardware**(disk/partitions, screens, keyboards, network cards, and more).
+* **Linux-based** Operating Systems = **Enterprise and Consumer**
+* **Unix**
+* **macOS**
+* **Windows-Based** Operating Systems = **Windows Server and Windows Desktop**
 ***
 ## Kernel and Distributions
 * 
