@@ -59,7 +59,9 @@
 * **Common desktop GNOME and KDE**.
 ***
 ## Linux on Servers
-* 
+* **Common in enterprise**. Maintained by Linux engineers. 
+* Client apps won't differ between Linux and other operating systems on the backend.
+* **Virtualized and containerized apps** in local/remote clouds **probably use Linux** as **embedded system**. 
 ***
 ## Linux on Cloud
 * 
