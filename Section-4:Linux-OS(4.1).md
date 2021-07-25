@@ -46,7 +46,9 @@
 * People can create their own version on a Linux distro.
 ***
 ## Support Lifecycle
-* 
+* **Enterprise Distros** have **longer support life**. **RHEL** has **10 years** support.
+* Consumer offer support through forums. Software updates frequently available for 3 releases.
+* Ubuntu LTS editions have 5 year support from original release.
 ***
 ## Linux as Desktop
 * 
