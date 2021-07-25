@@ -84,14 +84,27 @@
 * OS licenses include with hardware.
 ***
 ## Check for Understanding Questions
-1. 
-1. 
-1. 
-1. 
-1. 
+1. What is the common component of Linux distributions?
+2. Which OS is in use for macOS?
+3. What is the difference between a distro and Linux kernel?
+4. Name a Linux desktop environment.
+5. Which component allows hardware access in an OS?
 ***
 ## Exploring Exercises
-1. 
-1. 
-1. 
+1. Find kernel version of your Linux system using command line.
+2. Find cloud providers. Choose one to see available operating system for deployment. 
 ***
+## Check for Understanding Answers
+1. What is the common component of Linux distributions? Linux Kernel
+2. Which OS is in use for macOS? Darwin
+3. What is the difference between a distro and Linux kernel? 
+* Kernel part of distro. Distribution uses apps to surround kernel to make it useful.
+4. Name a Linux desktop environment. Wayland
+5. Which component allows hardware access in an OS? Drivers
+***
+## Exploring Answers
+1. Find kernel version of your Linux system using command line.
+<pre>$ <strong>uname -r</strong>
+4.15.0-47-generic</pre>
+2. Find cloud providers. Choose one to see available operating system for deployment.
+* AWS has Debian, Red Hat, SUSE, or Ubuntu even Windows.
