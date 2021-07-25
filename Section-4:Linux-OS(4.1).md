@@ -80,7 +80,8 @@
 * See reported operating system: **$ uname -s**
 ***
 ## Windows
-* 
+* Most widely used among desktops and laptops.
+* OS licenses include with hardware.
 ***
 ## Check for Understanding Questions
 1. 
