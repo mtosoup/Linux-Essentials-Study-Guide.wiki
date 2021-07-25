@@ -19,7 +19,31 @@
 * See kernel version: **$ uname -r**
 ***
 ## Types of Distributions
-* 
+* **Distributions categorized** in **three sets**:
+1. **Enterprise Grade** = Red Hat Enterprise Linux, CentOS, SUSE Linux Enterprise Server, Debain GNU/Linux, Ubuntu LTS
+2. **Consumer Grade** = Fedora, Ubuntu non-LTS, openSUSE
+3. **Experimental/Hacker** = Arch, Gentoo, Kali
+### Enterprise Grade 
+1. Designed to be used in **large organizations** using enterprise hardware.
+2.  Enterprise users **need stability** of their hardware and software.
+3.  Distros usually have **older releases of kernel** and other software for reliability.
+4.  **Frequently security fixes** are ported back to these stable versions.
+5.  Distro could **lack support for newest** consumer **hardware** and supply **older software package** versions.
+6.  Often choose **established hardware components** and build services on stable software.
+### Consumer Grade
+1.  Targeted toward **small business, home, or hobbyist**.
+2.  Probably uses **latest hardware** found on consumer systems.
+3.  Systems **require newest drivers** to best use the newest hardware.
+4.  The **uncertainty of the new software/hardware** makes **large enterprises avoid** these distros.
+5.  Newer kernel, latest drivers, and lastest hardware is **important** in **gaming market** of Linux.
+### Experimental/Hacker 
+1. Have **most updated versions** of software(**bugs/untested features**). 
+2. Use **rolling release model**(updates any time) 
+3. Meant for advanced users.
+* Using **enterprise grade** hardware on **server or desktop** = use **enterprise grade** or **consumer grade Linux**.
+* Using **consumer grade hardware** and want **latest hardware innovations** = Linux distro **match needs** of **hardware**.
+* **Ubuntu** based on **Debian** = same packaging(**DPKG**). **Fedora** = **testing RHEL** potential features.
+* People can create their own version on a Linux distro.
 ***
 ## Support Lifecycle
 * 
