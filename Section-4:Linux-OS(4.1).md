@@ -51,7 +51,12 @@
 * Ubuntu LTS editions have 5 year support from original release.
 ***
 ## Linux as Desktop
-* 
+* **Linux as desktop system** likely **more difficult** for **enterprise**. **Desktop support** is **commercial operating system offerings**.
+* **Enterprise customers **makes **big investments in software solutions** tied to **specific desktop operating systems**.
+* **Linux desktops** used in **large organizations** like Amazon**(Amazon Linux 2**).
+* **Amazon Linux 2** used on AWS and **internally for servers and desktops**.
+* Smaller business and home use can be great because of all the free and open source software.
+* **Common desktop GNOME and KDE**.
 ***
 ## Linux on Servers
 * 
