@@ -55,9 +55,55 @@ Swap:            99           0          99</pre>
 * Second line is info on swap space.
 * shared and buff/cache is used for other system functions. available = use for application if needed.
 ***
-## Processes
-* 
-*
+## Processors
+* **CPU = processor**  All processors are not CPUs.
+* General purpose computer has CPU which processes binary commands specified by software.
+* **Modern computers** frequently have other **task specific processors**.
+* **Graphical Processing Unit(GPU)** is most recognizable.
+* Intel/AMD create processors supporting same instructions but have vendor specific packaging, performance, and power consumption.
+* Software distros use designations to point out minimum set of instructions necessary to operate:
+1. i386-references 32-bit instruction set(Intel 80386)
+2 x86-references 32-bit instruction sets with 80386 successors(80486, 80586, Pentium)
+3. x64/x86-64-references processors supporting 32-bit/64-bit instructions of x86 family
+4. AMD-reference to x86 support of AMD processors
+5. AMD64-reference to x64 support of AMD processor
+1. ARM-references Reduced Instruction Set Computer(RISC) CPU not base on x86 instruction set. Frequently used by embedded, mobile, table, and battery operated devices. Version of Linux for ARM used by Raspberry Pi.
+* File **/proc/cpuinfo** has **info** on **system's processor**. Use **lscpu** command to get a **basic result**. Output of Raspberry Pi B+ below:
+<pre>$ <strong>lscpu</strong>
+Architecture:          armv7l
+Byte Order:            Little Endian
+CPU(s):                4
+On-line CPU(s) list:   0-3
+Thread(s) per core:    1
+Core(s) per socket:    4
+Socket(s):             1
+Model:                 4
+Model name:            ARMv7 Processor rev 4 (v7l)
+CPU max MHz:           1400.0000
+CPU min MHz:           600.0000
+BogoMIPS:              38.40
+Flags:                 half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm crc32</pre>
+* Factors associated with CPUs and processors that should be considered for specific operational environments:
+### Bit size
+* For CPUs this relates to native size of data manipulated and amount of memory accessible.
+* Modern system are 32-bit or 64-bit. 
+* Apps needing more than 4 GB = run of 64-bit system. Apps needing 4 GB or less = run on 32-bit system.
+* 32-bit apps usually run on 64-bit systems. 64-bit apps can't run on 32-bit.
+### Clock Speed
+*  Expressed in megahertz(MHz) or gigahertz(GHz). Speed processor processes instructions.
+* Active multi-tasking user hardly has CPU active 2 or 3 percent of the time.
+* Encryption or video rendering can impact throughput an wait time on CPU speed.
+### Cache
+* CPU-speed cache memory provides a high-speed buffer between CPUs and system memory.
+* Cache separated into many layers(L1, L2, L3, L4).
+* More cache is normally better.
+### Cores
+* Core is individual CPU.
+* Hyper-Threading Technology(HTT) lets a physical CPU simultaneously process multiple instructions = virtually multiple CPUs.
+* Multiple physical cores are packaged as single physical processor chip.
+* Some motherboards support multiple chips.
+* More cores does not always equate to better system throughput.
+* More cores are good for video frame rendering, web page rending, or multi-user virtual machine environments.
 ## Storage
 * 
 ***
