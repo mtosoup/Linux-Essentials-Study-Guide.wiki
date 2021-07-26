@@ -132,7 +132,14 @@ mmcblk0     179:0    0 29.7G  0 disk
 +-mmcblk0p2 179:2    0 29.7G  0 part /</pre>
 ***
 ## Partitions
-* 
+* Storage device = long sequence of storage locations.
+* Partitioning tells Linux to look at locations as single sequence or multiple independent sequences.
+* Partitions are seen as individual devices.
+* Usually created during system configuration.
+* Having multiple partitions might be for managing storage, isolating encryption overhead, support multiple file systems, boot various operating systems.
+* Raw devices must be formatted for usability. This writes file system to device and prepares partition for file operations.
+* Device can't be used for file operations without file system.
+* Can't use partitions of one physical device as fault tolerant design.
 ***
 ## Peripherals
 * 
