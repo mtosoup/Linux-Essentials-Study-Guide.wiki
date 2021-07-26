@@ -105,15 +105,39 @@ Flags:                 half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva i
 * More cores does not always equate to better system throughput.
 * More cores are good for video frame rendering, web page rending, or multi-user virtual machine environments.
 ## Storage
+* Way to keep programs and data.
+* Hard Disk Drives(HDDs)/Sold State Drives(SSDs) are most common storage devices for servers and desktops.
+* USB memory sticks and optical devices are normally secondary devices.
+* **HDDs have magnetic media** for storage and kept in a sealed package for protection.
+*** SSD is like a USB memory stick** with more capacity. Store info in microchips. No moving parts.
+* HDD capacity predicated on scaling physical components. SDD capacity related to microchip numbers.
+* **SDD is 3 to 10 times more expensive** but access speed is commonly 3 to 5 times faster than HDD.
+* HDD must wait for location on disk to rotate to know location to read/write, SDD is random access.
+* **SDD consume less power** and more reliable because of no moving parts.
+* Large storage capacity is not always better. Failed storage device = no access to info on device.
+* **Latency more essential than capacity** for apps reading/writing large amounts of data.
+* ** SCSI(Small Computer System Interface)** or **SATA(Serial AT Attachment)** are used for **connecting** with **storage devices**.
+* Interfaces supported by connector on motherboard.
+* Initial load is from storage device connected to motherboard. Firmware determines order for access.
+* **RAID(Redundant Array of Independent Disks)** are storage systems **applied to avoid loss** of info.
+* RAID array has several physical devices with duplicate copies of info.
+* Different physical RAID configurations are 0, 1, 5, 6, and 10.
+* Each configuration has different storage size, performance characteristics, and ways to store redundant data or checksums for recovery.
+* **Data** is **read/write** in **blocks of bytes** by storage devices. Use **lsblk** to **list block devices** available.
+* Raspberry Pi using SD card as storage below:
+<pre>$ <strong>lsblk</strong>
+NAME        MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+mmcblk0     179:0    0 29.7G  0 disk
++-mmcblk0p1 179:1    0 43.9M  0 part /boot
++-mmcblk0p2 179:2    0 29.7G  0 part /</pre>
+***
+## Partitions
 * 
 ***
-## Linux on Servers
+## Peripherals
 * 
 ***
-## Linux on Cloud
-* 
-***
-## Other Operating System
+## Drives/Device Files
 * 
 ***
 ## Unix
