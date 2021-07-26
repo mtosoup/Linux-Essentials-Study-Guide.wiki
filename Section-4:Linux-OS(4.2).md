@@ -142,7 +142,20 @@ mmcblk0     179:0    0 29.7G  0 disk
 * Can't use partitions of one physical device as fault tolerant design.
 ***
 ## Peripherals
-* 
+* Give systems output and access to real world.
+* Many motherboards have built-in external connectors and firmware support for legacy peripheral interfaces for devices like keyboards, mouse, sound, video, and network.
+* Newer motherboards use Ethernet connector to support networks, HDMI for graphical needs, and one or more USB connectors for almost everything else.
+* Different versions of USB ports are found on a single motherboard.
+* Expansion slots let users add special circuit boards(expansion cards) to support custom, legacy, and non-standard peripherals.
+* Common **expansion cards** are **graphic, sound, and network interfaces**.
+* Expansion cards support RAID and special format legacy interfaces with serial/parallel connections.
+* System on a Chip(SoC) configurations has power, performance, space, an reliability advantage over motherboard configurations.
+* **SoC packages processors, system memory, SSD, and hardware **to manage peripherals as **single integrated circuit package**.
+* Peripherals supported by SoC are limited by packaged components.
+* **Phones, tablets**, and other **portable devices** are based on **SoC technology**.
+* Laptops are like workstations but include default display, keyboard, and mouse.
+* All-In-One systems are like laptops but need mouse and keyboard.
+* Motherboards or SoC controllers have built-in peripherals for a specific use.
 ***
 ## Drives/Device Files
 * 
