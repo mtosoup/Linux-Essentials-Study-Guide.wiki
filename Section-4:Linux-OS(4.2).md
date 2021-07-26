@@ -158,16 +158,21 @@ mmcblk0     179:0    0 29.7G  0 disk
 * Motherboards or SoC controllers have built-in peripherals for a specific use.
 ***
 ## Drives/Device Files
-* 
-***
-## Unix
-* 
-***
-## MacOS
-* 
-***
-## Windows
-* 
+* Drivers accept standard set of requests and translate them into device suitable control activities.
+* Drivers allow user and apps users run to read from file /home/bob/stuff w/out thinking where the file is stored(HDD,SSD,etc).
+* **Device files** located in **/dev directory**. Identify physical devices, device access, and supported drivers.
+* **SCSI and SATA** storage devices **filenames** **start** with prefix **sd** followed by a or b to indicate physical device, then number for partition.
+* /dev/sda = entire first storage device. /dev/sda3 = partion 3 in first storage device.
+* Device file has naming convention for the device.
+* Device files for SD cards normally use mmcblk as prefix:
+<pre>$ <strong>ls -l mmcblk</strong>*
+brw-rw---- 1 root disk 179, 0 Jun 30 01:17 mmcblk0
+brw-rw---- 1 root disk 179, 1 Jun 30 01:17 mmcblk0p1
+brw-rw---- 1 root disk 179, 2 Jun 30 01:17 mmcblk0p2</pre>
+* **Listing details for device file differ from typical file details**:
+* **First letter** of permission is **b** which means blocks are read from and written to device in blocks.
+* Size field is two values. First value normally points to a certain driver in kernel. Second value is specific device handled by driver.
+* **Filename** has **number** for **physical device** so naming convention adapts by indicating partition suffix as **p** **followed by** a **digit**.
 ***
 ## Check for Understanding Questions
 1. 
