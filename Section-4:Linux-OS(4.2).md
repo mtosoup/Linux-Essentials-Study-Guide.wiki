@@ -33,11 +33,31 @@
 * **Virtualization extensions** of modern CPUs is an **often changed** **firmware setting**.
 ***
 ## Memory
-* 
+* Holds data and program code of running apps.
+* **System memory** **referred** to **as RAM**(Random Access Memory).
+* DIMM, SIMM, DDR are terms associated with system memory.
+* Memory is **most often packaged** on **circuit board modules** **plugged in motherboard**.
+* Memory modules are 2 GB to 64 GB. **4 GB** is likely **minimum **system memory for **general purpose apps**.
+* **16 GB** enough for **workstations** but limits running gaming, video, or high-end audio apps.
+* **128 GB** to **256 GB** for **servers**.
+* User don't usually need to be concern with how system memory works in Linux.
+* Linux deals with the allocation of system memory for an app.
+* If app needs more than available memory, Linux moves **idle apps** in memory into **swap space**.
+* Idle apps move from disk swap spaces to memory when they have to run.
+* Systems **w/out** dedicated **video hardware** use part of **memory(about 1 GB)** for **video display storage**.
+* Dedicated video hardware has memory separate from system memory.
+* **Getting info about system memory with command line**:
+<pre>$ <strong>free -m</strong>
+              total        used        free      shared  buff/cache   available
+Mem:            748          37          51          14         660         645
+Swap:            99           0          99</pre>
+* First line is total memory available, memory being used, and memory that is free.
+* Second line is info on swap space.
+* shared and buff/cache is used for other system functions. available = use for application if needed.
 ***
 ## Processes
 * 
-***
+*
 ## Storage
 * 
 ***
