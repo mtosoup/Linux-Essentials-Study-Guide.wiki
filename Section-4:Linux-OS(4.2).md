@@ -175,14 +175,54 @@ brw-rw---- 1 root disk 179, 2 Jun 30 01:17 mmcblk0p2</pre>
 * **Filename** has **number** for **physical device** so naming convention adapts by indicating partition suffix as **p** **followed by** a **digit**.
 ***
 ## Check for Understanding Questions
-1. 
-1. 
-1. 
-1. 
-1. 
+1. Explain terms below:
+* Processor-
+* CPU-
+* GPU-
+2. Which components and characteristics would have highest impact on system usability when running video editing apps? 
+* CPU cores-
+* CPU speed-
+* Available system memory-
+* Storage system-
+* GPU-
+* Video display-
+3. What would be name of device file in /dev for partition 3 of the third SATA drive in a system?
 ***
 ## Exploring Exercises
-1. 
-1. 
-1. 
+1. After running lsblk, identify parameters. If system not available use lsblk -f for Raspberry Pi system:
+<pre>$ <strong>lsblk -f</strong>
+NAME        FSTYPE LABEL  UUID                                 MOUNTPOINT
+mmcblk0
++-mmcblk0p1 vfat   boot   9304-D9FD                            /boot
++-mmcblk0p2 ext4   rootfs 29075e46-f0d4-44e2-a9e7-55ac02d6e6cc /</pre>
+* Type and count of devices
+* Partition structure of devices
+* File system type and mount for partition
 ***
+## Check for Understanding Answers
+1. Explain terms below:
+* Processor-applies to any processor
+* CPU-Central Processing Unit. Gives support for general purpose computational tasks.
+* GPU- Graphical Processing Unit. Optimized for supporting presentation of graphics.
+2. Which components and characteristics would have highest impact on system usability when running video editing apps? 
+* CPU cores-Yes Multiple cores support simultaneous presentation and rending tasks  
+* CPU speed-Yes Requires a large amount of computational activity
+* Available system memory-Likely Uncompressed video is large. More memory lets system handle more frames of uncompressed video. 
+* Storage system-Yes Overhead of SSD supports efficient transfer.
+* GPU-No Mostly impacts presentation of video
+* Video display-No Mostly impacts presentation of video
+3. What would be name of device file in /dev for partition 3 of the third SATA drive in a system?  sdc3
+***
+## Exploring Answers
+1. After running lsblk, identify parameters. If system not available use lsblk -f for Raspberry Pi system:
+<pre>$ <strong>lsblk -f</strong>
+NAME        FSTYPE LABEL  UUID                                 MOUNTPOINT
+mmcblk0
++-mmcblk0p1 vfat   boot   9304-D9FD                            /boot
++-mmcblk0p2 ext4   rootfs 29075e46-f0d4-44e2-a9e7-55ac02d6e6cc /</pre>
+* Based on listing for Raspberry Pi system:
+* Type and count of devices-One device: mmcblk0. mmcblk = SD memory card
+* Partition structure of devices-two partitions: mmcblk0p1  mmcblk0p2
+* File system type and mount for partition
+* Partition 1 uses vfat. Used to boot system mounted as /boot. 
+* Partition 2 is ext4. Used as primary file system and mounted as /.
