@@ -3,48 +3,45 @@
 ## Intro
 * 
 ***
-## Operating System
+## Processes
 * 
 ***
-## Kernel and Distributions
+## Explore Processes Dynamically: top
 * 
 ***
-## Types of Distributions
+## Snapshot of Processes: ps
 * 
 ***
-## Support Lifecycle
+## Process Info in the /proc Directory
 * 
 ***
-## Linux as Desktop
+## System Load
 * 
 ***
-## Linux on Servers
+## System Logging and Messaging
 * 
 ***
-## Linux on Cloud
+## Logging with syslog Daemon
 * 
 ***
-## Other Operating System
+## Accessing Log Files
 * 
 ***
-## Unix
+## Kernel Ring Buffer
 * 
 ***
-## MacOS
-* 
-***
-## Windows
+## System Journal: systemd-journald
 * 
 ***
 ## Check for Understanding Questions
 1. 
-1. 
-1. 
-1. 
-1. 
+3. 
+4. 
+5. 
+6. 
 ***
 ## Exploring Exercises
 1. 
-1. 
-1. 
+2. 
+3. 
 ***
