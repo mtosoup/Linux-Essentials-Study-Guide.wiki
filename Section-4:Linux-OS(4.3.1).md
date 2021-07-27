@@ -186,12 +186,45 @@ Swap:          4,0G          0B        4,0G</pre>
 
 ***
 ## Check for Understanding Questions
-1. 
-1. 
-1. 
-1. 
+1. Find out location of programs with which command:
+* Program               which command                     Path to Executable(output)                  Root privileges?
+* swapon
+* kill
+* cut
+* usermod
+* cron
+* ps
+2. Are the files found in /etc or ~?
+* .bashrc-    bash.bashrc-     passwd-     .profile-    resolv.conf-     sysctl.conf-
+3. Give meaning of number elements for kernel file vmlinuz-4.15.0-50-generic in /boot:
+* 4-          15-             0-               50-
+4. Name command to list all hard drives and partitions in /dev. 
 ***
 ## Exploring Exercises
-1. 
-1. 
+1. Device files for hard drives named based on controllers used. /dev/sd* for SCSI(Small Computer System Integration)/SATA
+* How was IDE(Integrated Drive Electronics) drive represented?
+* How is modern NVMe(Non-Volatile Memory Express) drive represented?
+2. Match field in output of free with key from /proc/meminfo:
+* total-            free-              shared-                 buff/cache-             available-       
 ***
+## Check for Understanding Answers
+1. Find out location of programs with which command:
+* Program               which command                     Path to Executable(output)                 Root privileges?
+* swapon              which swapon                          /sbin/swapon                             Yes
+* kill                which kill                           /bin/kill                                 No
+* cut                 which cut                           /usr/bin/cut                               No
+* usermod             which usermod                       /usr/sbin/usermod                          Yes
+* cron                which cron                         /usr/sbin/cron                              Yes
+* ps                  which ps                           /bin/ps                                     No
+2. Are the files found in /etc or ~?
+* .bashrc- ~   bash.bashrc- /etc     passwd- /etc     .profile- ~    resolv.conf- /etc     sysctl.conf- /etc
+3. Give meaning of number elements for kernel file vmlinuz-4.15.0-50-generic in /boot:
+* 4-Kernel version          15-Major revesion             0-Minor revision               50-Patch number
+4. Name command to list all hard drives and partitions in /dev.  ls /dev/sd*
+***
+## Exploring Answers
+1. Device files for hard drives named based on controllers used. /dev/sd* for SCSI(Small Computer System Integration)/SATA
+* How was IDE(Integrated Drive Electronics) drive represented? /dev/hd*
+* How is modern NVMe(Non-Volatile Memory Express) drive represented? /dev/nvme*
+2. Match field in output of free with key from /proc/meminfo:
+* total-MemTotal / SwapTotal   free-MemFree / SwapFree     shared-Shmem   buff/cache-Buffers, Cached and SReclaimable    available-MemAvailable    
