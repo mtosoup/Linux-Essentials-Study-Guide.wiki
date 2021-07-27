@@ -159,7 +159,31 @@ crw--w---- 1 root tty     4,  1 may 25 17:26 /dev/tty1
 08:00:27:02:b2:74</pre>
 ***
 ## Memory/Memory Types
-* 
+1. On Linux systems, two main memory types:
+* **Physical Memory(RAM)**-chips made of integrated circuits with millions of transistors and capacitors. 
+* Circuits form memory cells(building blocks of computer memory).
+* Every cell includes a hexadecimal code(memory address) in order to be referenced.
+2.** Swap(swap space)**-part of virtual memory on hard disk used when no more RAM available. 
+* Concept of virtual memory that's an abstraction of total amount of usable, addressing memory(RAM and disk space) seen by apps.
+* **free parses /roc/meminfo and shows amount of free/used memory in system**:
+<pre>$ <strong>free</strong>
+              total        used        free      shared  buff/cache   available
+Mem:        4050960     1474960     1482260       96900     1093740     2246372
+Swap:       4192252           0     4192252</pre>
+* **total**=total amount physical and swap installed
+* **used**=amount of physical and swap currently in use
+* **free**=amount of physical and swap not in use
+* **shared**=amount of physical memory used(mainly tmpfs)
+* **buff/cache**=amount of physical memory in use by kernel buffers and page cache and slabs
+* **available**=estimate of physical memory available for new processes
+* free displays **values in kibibytes** but * allows for various switches to show results in **different measurement units**. **Options below**:
+* -b=bytes -m=mebibytes -g=gibibytes -h=Human-readable
+* **-h always easy to read**:
+<pre>$ <strong>free -h</strong>
+              total        used        free      shared  buff/cache   available
+Mem:           3,9G        1,4G        1,5G         75M        1,0G        2,2G
+Swap:          4,0G          0B        4,0G</pre>
+
 ***
 ## Check for Understanding Questions
 1. 
