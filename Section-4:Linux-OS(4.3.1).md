@@ -3,37 +3,37 @@
 ## Intro
 * 
 ***
-## Operating System
+## Programs and Configuration
 * 
 ***
-## Kernel and Distributions
+## Binary File Storage
 * 
 ***
-## Types of Distributions
+## Configuration File Storage
 * 
 ***
-## Support Lifecycle
+## Linux Kernel
 * 
 ***
-## Linux as Desktop
+## Kernel Storage
 * 
 ***
-## Linux on Servers
+## /proc Directory
 * 
 ***
-## Linux on Cloud
+## /proc/sys Directory
 * 
 ***
-## Other Operating System
+## Hardware Devices
 * 
 ***
-## Unix
+## /dev Directory
 * 
 ***
-## MacOS
+## /sys Directory
 * 
 ***
-## Windows
+## Memory/Memory Types
 * 
 ***
 ## Check for Understanding Questions
@@ -41,10 +41,8 @@
 1. 
 1. 
 1. 
-1. 
 ***
 ## Exploring Exercises
-1. 
 1. 
 1. 
 ***
