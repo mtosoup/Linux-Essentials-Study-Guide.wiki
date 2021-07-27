@@ -151,7 +151,12 @@ crw--w---- 1 root tty     4,  1 may 25 17:26 /dev/tty1
 * **/dev/urandom**-creates pseudo-random numbers
 ***
 ## /sys Directory
-* 
+* sys filesystem (sysfs) mounted on /sys. Introduced with kernel 2.6 and improved /proc/sys.
+* Directory for kernel with info about hardware devices.
+* Directory's data is organized in categories.
+* **Check MAC address of network card (enp0s3)**:
+<pre>$ <strong>cat /sys/class/net/enp0s3/address</strong>
+08:00:27:02:b2:74</pre>
 ***
 ## Memory/Memory Types
 * 
