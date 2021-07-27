@@ -112,7 +112,16 @@ hid_generic 16384 0 - Live 0xffffffffc0569000
 (...)</pre>
 ***
 ## /proc/sys Directory
-* 
+* **Contains kernel config settings in files classified in categories by subdirectory**:
+<pre>$ <strong>ls /proc/sys</strong>
+abi  debug  dev  fs  kernel  net  user  vm</pre>
+* Majority of files are similar to a switch with two possible values: 0 or 1 (on or off).
+* Example: **/proc/sys/net/ipv4/ip_forward-values enable/disable machine to act as router(able to foward packets)**:
+<pre>$ <strong>cat /proc/sys/net/ipv4/ip_forward</strong>
+0</pre>
+* **Execptions: /proc/sys/kernel/pid_max-maximum PID allowed**:
+<pre>$ <strong>cat /proc/sys/kernel/pid_max</strong>
+32768</pre>
 ***
 ## Hardware Devices
 * 
