@@ -70,8 +70,15 @@
 * Next PID 1(**systemd** now) **starts chain of processes**.   /sbin/init used before systemd. You can /sbin/init linked to /lib/systemd/systemd.
 * After processes are active, the **kernel allocates resources** to them(keyboard,mouse,disk,memory,network interfaces,etc).
 ***
-## Kernel Storage
-* 
+## Kernel Storage /boot
+* Kernel lives in /boot with other boot files. 
+* Most files have kernel version number components in names(kernel version, major revision, minor revision/patch number).
+* **/boot directory has following file types, with names related to kernel version**:
+* config-4.9.0-9-amd64-config settings for kernel like options and modules compiled with kernel
+* initrd.img-4.9.0-9-amd-intial RAM disk image helps startup process by loading temporary root filesystem in memory
+* System-map-4.9.0-9-amd64-has memory address locations for kernel symbol names. File's contents change on kernel rebuild as memory locations could be different. Kernel uses file to find memory address locations for certain kernel symbol or vice-versa.
+* vmlinuz-4.9.0-9-amd64-kernel proper in self-extracting,space-saving, compressed format(z=compressed, vm=virtual memory).
+* grub-config directory for grub2 bootloader
 ***
 ## /proc Directory
 * 
