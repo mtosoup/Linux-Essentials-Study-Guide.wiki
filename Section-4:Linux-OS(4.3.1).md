@@ -66,7 +66,9 @@
 * Some **configuration files are sourced after their programs start**. (.gitconfig, .emacs.d, .ssh, etc)
 ***
 ## Linux Kernel
-* 
+* **Kernel** has to be **loaded into protected area of memory** before processes can run.
+* Next PID 1(**systemd** now) **starts chain of processes**.   /sbin/init used before systemd. You can /sbin/init linked to /lib/systemd/systemd.
+* After processes are active, the **kernel allocates resources** to them(keyboard,mouse,disk,memory,network interfaces,etc).
 ***
 ## Kernel Storage
 * 
