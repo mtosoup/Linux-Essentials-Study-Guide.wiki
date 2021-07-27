@@ -127,7 +127,28 @@ abi  debug  dev  fs  kernel  net  user  vm</pre>
 * Device information and kernel's configuration settings all stored in special files inside virtual directories.
 ***
 ## /dev Directory
-* 
+* Device directory has device files(or nodes) for connected hardware devices. 
+* Files used as interface for devices and processes using them.
+* **Files fall into two categories**:
+1. **Block devices**-data read/written in blocks which can be addressed individually.(Hard disk(/dev/sda), USB flash drives, CDs, DVDS,etc.)
+2. **Character devices**-data read/written sequentially one character at a time. (Keyboards, text console(/dev/console), serial ports(/dev/ttyS0),etc)
+* Use **ls -l** to tell difference between device files. **Checking for hard disk and partitions**:
+<pre># <strong>ls -l /dev/sd</strong>*
+brw-rw---- 1 root disk 8, 0 may 25 17:02 /dev/sda
+brw-rw---- 1 root disk 8, 1 may 25 17:02 /dev/sda1
+brw-rw---- 1 root disk 8, 2 may 25 17:02 /dev/sda2
+(...)</pre>
+* **Serial terminals (TeleTYpewriter)**:
+<pre># <strong>ls -l /dev/tty</strong>*
+crw-rw-rw- 1 root tty     5,  0 may 25 17:26 /dev/tty
+crw--w---- 1 root tty     4,  0 may 25 17:26 /dev/tty0
+crw--w---- 1 root tty     4,  1 may 25 17:26 /dev/tty1
+(...)</pre>
+* First character is b for block and c for character.
+* **/dev has special files for various programming purposes**:
+* **/dev/zero**-gives all null characters requested
+* **/dev/null(bit bucket)**-gets rid of all info sent to it.
+* **/dev/urandom**-creates pseudo-random numbers
 ***
 ## /sys Directory
 * 
