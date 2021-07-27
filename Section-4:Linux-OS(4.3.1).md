@@ -81,7 +81,35 @@
 * grub-config directory for grub2 bootloader
 ***
 ## /proc Directory
-* 
+* **Virtual or pseudo filesystem**=contents **not written** to disk but **loaded in memory**.
+* Dynamically populated on each computer boot up and reflects current state of system.
+* Has info about running processes, kernel config, and system hardware
+* **/proc/cpuinfo-keeps info on system's CPU**:
+<pre>$ <strong>cat /proc/cpuinfo</strong>
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 158
+model name	: Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz
+stepping	: 10
+cpu MHz		: 3696.000
+cache size	: 12288 KB
+(...)</pre>
+* **/proc/cmdline-keeps strings passed to kernel on boot**:
+<pre>$ <strong>cat /proc/cmdline</strong>
+BOOT_IMAGE=/boot/vmlinuz-4.9.0-9-amd64 root=UUID=5216e1e4-ae0e-441f-b8f5-8061c0034c74 ro quiet</pre>
+* **/proc/modules-displays modules list loaded into kernel**:
+<pre>$ <strong>cat /proc/modules</strong>
+nls_utf8 16384 1 - Live 0xffffffffc0644000
+isofs 40960 1 - Live 0xffffffffc0635000
+udf 90112 0 - Live 0xffffffffc061e000
+crc_itu_t 16384 1 udf, Live 0xffffffffc04be000
+fuse 98304 3 - Live 0xffffffffc0605000
+vboxsf 45056 0 - Live 0xffffffffc05f9000 (O)
+joydev 20480 0 - Live 0xffffffffc056e000
+vboxguest 327680 5 vboxsf, Live 0xffffffffc05a8000 (O)
+hid_generic 16384 0 - Live 0xffffffffc0569000
+(...)</pre>
 ***
 ## /proc/sys Directory
 * 
