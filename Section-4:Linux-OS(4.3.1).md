@@ -124,7 +124,7 @@ abi  debug  dev  fs  kernel  net  user  vm</pre>
 32768</pre>
 ***
 ## Hardware Devices
-* 
+* Device information and kernel's configuration settings all stored in special files inside virtual directories.
 ***
 ## /dev Directory
 * 
