@@ -29,7 +29,41 @@
 /usr/bin/git</pre>
 ***
 ## Configuration File Storage
-* 
+### /etc Directory
+* **Early Unix** had **folder** for **every data type**. (/bin = binaries, /boot = kernel(s)
+* **/etc**(et cetera) * developed to * keep files, mainly configuration, **not belonging** to **other categories**. 
+* /etc now main folder for configuration files.
+* **Various patterns for configuration files names**:
+1. **ad hoc extension or no extension**:
+   * **group**-system group database
+   * **hostname**-host computer name
+   * **hosts**-list of IP addresses and hostname translations
+   * **passwd**-system user database(seven fields divided with : giving info on user
+   * **profile**-configuration file for Bash system-wide 
+   * **shadow**-encrypted file user passwords.
+2. **Initialization files ending in rc**:
+   * **bash.bashrc**-.bashrc file for interactive shell system-wide
+   * **nanorc**-sample file for GNU nano
+3. **Ending in .conf**:
+   * **resolv.conf**-configuration file for resolver(gives access to DNS)
+   * **sysctl.conf**-configuration file sets system variables for kernel
+4. **Directories with .d suffix**:
+   * Unique .conf evolved to .d directory to build modular/robust configurations. Example: logrotate.conf and logrotate.d directories.
+   * Web server package with logrotate configuration placed in logrotate.d directory.
+   * File updated by webserver package w/out intefering with logrotate configuration.
+   * Packages add specific tasks placing files in /etc/cron.d instead of changing /etc/crontab.
+   * Debian uses this for apt tool. Has /etc/apt/sources.lst and **/etc/apt/sources.list.d directory**:
+<pre>$ <strong>ls /etc/apt/sources</strong>*
+/etc/apt/sources.list
+/etc/apt/sources.list.d:</pre>
+### Config Files in HOME (.)
+* Programs keep configuration/setting hidden from user by default. Hidden files begin with a dot.
+* Dotfiles can be **Bash scripts for customizing user's shell session and sourced on user login**:
+  1. .bash_history-keeps command line history
+  2. .bash_logout- has commands to execute when exiting login shell
+  3. .bashrc-Bash's initialization script for non-login shells
+  4. .profile-Bash's initialization script for login shells
+* Some **configuration files are sourced after their programs start**. (.gitconfig, .emacs.d, .ssh, etc)
 ***
 ## Linux Kernel
 * 
