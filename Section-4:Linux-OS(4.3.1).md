@@ -11,7 +11,22 @@
 * Configuration data is stored in text files.
 ***
 ## Binary File Storage
-* 
+* **Programs distributed** in **three-tier structure**:
+1. **First** tier is **/**. Contains necessary programs in * single-user mode.
+2. **Second** tier is **/usr**. Includes majority of **multi-user programs**.
+3. **Third **tier is **/usr/local**. * Software storage * compiled locally.
+* **Locations for programs**:
+* **/sbin** necessary **binaries** for **system administration** (parted or ip)
+* **/bin** **necessary binaries** for **everyone**  (ls, mv, mkdir)
+* **/usr/sbin** **keeps binaries** for **system administration**  (deluser, groupadd)
+* **/usr/bin** has **most executable files accessible** to **all users**  (free, pstree, sudo, man)
+* **/usr/local/sbin** has **locally installed programs** for **system administration** **not handled by package manager**
+* **/usr/local/bin** has **locally installed programs** for **regular user** **not handled by package manager **
+* **/bin and /sbin** are being **substituted** with **symbolic links** to **/usr/bin** or **/usr/sbin**
+* **Regular users** can have **programs in** **/home/$USER/bin** or **/home/$USER/.local/bin**
+* **Find program locations with which**:
+<pre>$ <strong>which git</strong>
+/usr/bin/git</pre>
 ***
 ## Configuration File Storage
 * 
