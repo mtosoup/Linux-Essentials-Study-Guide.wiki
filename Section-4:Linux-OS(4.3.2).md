@@ -43,7 +43,26 @@ KiB Swap:  1046524 total,  1046524 free,        0 used.   873264 avail Mem
 * htop and atop other options for top
 ***
 ## Snapshot of Processes: ps
-* 
+* Provides static info on processes.
+*** Discreet w/out options and only gives processes connected to current shell**:
+<pre>$ <strong>ps</strong>
+  PID TTY          TIME CMD
+ 2318 pts/0    00:00:00 bash
+ 2443 pts/0    00:00:00 ps</pre>
+* Info shown is process identifier(PID), terminal where process runs(TTY), CPU time taken(TIME), and command that began process(CMD).
+* Combo with other switches, -**f displays connection between parent/child processes**:
+<pre>$ <strong>ps -uf</strong>
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+carol       2318  0.0  0.1  21336  5140 pts/1    Ss   08:38   0:00 bash
+carol       2492  0.0  0.0  38304  3332 pts/1    R+   08:51   0:00  \_ ps -uf
+carol       1780  0.0  0.1  21440  5412 pts/0    Ss   08:28   0:00 bash
+carol       2291  0.0  0.7 305352 28736 pts/0    Sl+  08:35   0:00  \_ emacs index.en.adoc -nw
+(...)</pre>
+* ps can **display percentage of memory used with -v switch**:
+<pre>$ <strong>ps -v</strong>
+  PID TTY      STAT   TIME  MAJFL   TRS   DRS   RSS %MEM COMMAND
+ 1163 tty2     Ssl+   0:00      1    67 201224 5576  0.1 /usr/lib/gdm3/gdm-x-session (...)
+ (...)</pre>
 ***
 ## Process Info in the /proc Directory
 * 
