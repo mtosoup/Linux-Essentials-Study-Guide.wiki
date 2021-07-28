@@ -65,7 +65,27 @@ carol       2291  0.0  0.7 305352 28736 pts/0    Sl+  08:35   0:00  \_ emacs ind
  (...)</pre>
 ***
 ## Process Info in the /proc Directory
-* 
+* /proc has numbered subdirectory for all running processes(number is PID of process):
+<pre>bob@debian:~# <strong>ls /proc</strong>
+1    108  13   17   21   27   354  41   665  8    9
+10   109  14   173  22   28   355  42   7    804  915
+103  11   140  18   23   29   356  428  749  810  918
+104  111  148  181  24   3    367  432  75   811
+105  112  149  19   244  349  370  433  768  83
+106  115  15   195  25   350  371  5    797  838
+107  12   16   2    26   353  404  507  798  899
+(...)</pre>
+* **Info** about **process** **included** in **its directory**.
+* List contents of first process(PID 1) shortened:
+<pre># <strong>ls /proc/1/</strong>
+attr        cmdline          environ  io        mem	      ns
+autogroup   comm             exe      limits    mountinfo numa_maps
+auxv        coredump_filter  fd       loginuid  mounts    oom_adj
+...</pre>
+* **Check process executable**:
+<pre># <strong>cat /proc/1/cmdline; echo</strong>
+/sbin/init</pre>
+* Binary which began hierarchy of processes /sbin/init.
 ***
 ## System Load
 * 
