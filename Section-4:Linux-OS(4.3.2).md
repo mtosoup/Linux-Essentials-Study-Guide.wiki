@@ -97,7 +97,9 @@ auxv        coredump_filter  fd       loginuid  mounts    oom_adj
 * Processes were ready to run if resources had been received.
 ***
 ## System Logging and Messaging
-* 
+* **Kernel** and **processes** produce info. Majority sent to files called **logs**.
+* W/out logging finding events on server would be difficult.
+* Logs are determinant and telling for troubleshooting, security, and reliable data sources for comprehending system stats and predicting trends.
 ***
 ## Logging with syslog Daemon
 * 
