@@ -1,1 +1,61 @@
 # [Security and Identity User Types](https://learning.lpi.org/en/learning-materials/010-160/5/5.1/5.1_01/)
+
+## Intro
+* 
+***
+## Accounts
+* 
+***
+## Identifiers(UID/GID)
+* 
+***
+## Superuser
+* 
+***
+## Standard User
+* 
+***
+## System Accounts
+* 
+***
+## Service Accounts
+* 
+***
+## Login Shells and Home Directories
+* 
+***
+## Getting Info on Users
+* 
+***
+## Switch Users and Expand Privilege
+* 
+***
+## Access Control Files
+* 
+***
+## /etc/passwd
+* 
+***
+## /etc/group
+* 
+***
+## /etc/shadow
+* 
+***
+
+## Check for Understanding Questions
+1. 
+2.
+3.  
+4. 
+5.  
+***
+## Exploring Exercises
+1. 
+2.
+3.  
+4. 
+5.
+6. 
+7.  
+***
