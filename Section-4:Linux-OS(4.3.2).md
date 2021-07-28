@@ -88,7 +88,13 @@ auxv        coredump_filter  fd       loginuid  mounts    oom_adj
 * Binary which began hierarchy of processes /sbin/init.
 ***
 ## System Load
-* 
+* **Tries** to **cluster** **load of system **into **single numeric indicator**.
+* Use **uptime** to see **current load**:
+<pre>$ <strong>uptime</strong>
+ 22:12:54 up 13 days, 20:26,  1 user,  load average: 2.91, 1.59, 0.39</pre>
+* Final three digits show load average for last mins,last five mins,last fifteen mins.
+* Each numbers tells number of processes that were waiting for CPU resources or input/output operations to complete.
+* Processes were ready to run if resources had been received.
 ***
 ## System Logging and Messaging
 * 
