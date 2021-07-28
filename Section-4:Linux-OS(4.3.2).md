@@ -175,7 +175,29 @@ access.log  error.log  error.log.1  error.log.2.gz  other_vhosts_access.log</pre
 (...)</pre>
 ***
 ## System Journal: systemd-journald
-* 
+* systemmd replaced SysV Init in majority of Linux distributions.
+* journal daemon has become standard logging component, replacing syslog in most cases.
+* **Data** kept in **binary form**.
+* **journalctl** utility in **needed** to **read logs**.
+* **journald** is **syslog compatible** and able to integrate with syslog.
+* journalctl reads and queries systemd's journal database.
+* **journalctl w/out options prints complete journal**:
+<pre># <strong>journalctl</strong>
+-- Logs begin at Tue 2019-06-04 17:49:40 CEST, end at Tue 2019-06-04 18:13:10 CEST. --
+jun 04 17:49:40 debian systemd-journald[339]: Runtime journal (/run/log/journal/) is 8.0M, max 159.6M, 151.6M free.
+jun 04 17:49:40 debian kernel: microcode: microcode updated early to revision 0xcc, date = 2019-04-01
+Jun 04 17:49:40 debian kernel: Linux version 4.9.0-8-amd64 (debian-kernel@lists.debian.org) (gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1) )
+Jun 04 17:49:40 debian kernel: Command line: BOOT_IMAGE=/boot/vmlinuz-4.9.0-8-amd64 root=/dev/sda1 ro quiet
+(...)</pre>
+* **Adding -k or --dmesg switches is equal to using dmesg**:
+<pre># <strong>journalctl -k</strong>
+[    0.000000] Linux version 4.9.0-9-amd64 (debian-kernel@lists.debian.org) (gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1) ) #1 SMP Debian 4.9.168-1+deb9u2 (2019-05-13)
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-4.9.0-9-amd64 root=UUID=5216e1e4-ae0e-441f-b8f5-8061c0034c74 ro quiet
+(...)</pre>
+* **Options for journalctl below**:
+* **-b, --boot** display boot info
+* **-u** display messages on specified unit. Unit defined as resource handled by systemd. journalctl -u apache2.service applied to read messages related to apache2 web server.
+* **-f** displays most recent messages and prints new entries as they're added to journal- like tail -f.
 ***
 ## Check for Understanding Questions
 1. 
