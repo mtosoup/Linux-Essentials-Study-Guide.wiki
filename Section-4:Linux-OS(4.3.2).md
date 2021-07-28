@@ -114,7 +114,53 @@ auxv        coredump_filter  fd       loginuid  mounts    oom_adj
 * /var/log/messages-keeps system and app data.
 ***
 ## Accessing Log Files
-* 
+* **Be root(if you lack read permission) and use pager(less) when viewing log files**:
+<pre># <strong>less /var/log/messages</strong>
+Jun  4 18:22:48 debian liblogging-stdlog:  [origin software="rsyslogd" swVersion="8.24.0" x-pid="285" x-info="http://www.rsyslog.com"] rsyslogd was HUPed
+Jun 29 16:57:10 debian kernel: [    0.000000] Linux version 4.9.0-8-amd64 (debian-kernel@lists.debian.org) (gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1) ) #1 SMP Debian 4.9.130-2 (2018-10-27)
+Jun 29 16:57:10 debian kernel: [    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-4.9.0-8-amd64 root=/dev/sda1 ro quiet</pre>
+* **Use tail with -f switch to read most recent file messages and dynamically display new lines as they are added**:
+<pre># <strong>tail -f /var/log/messages</strong>
+Jul  9 18:39:37 debian kernel: [    2.350572] RAPL PMU: hw unit of domain psys 2^-0 Joules
+Jul  9 18:39:37 debian kernel: [    2.512802] input: VirtualBox USB Tablet as /devices/pci0000:00/0000:00:06.0/usb1/1-1/1-1:1.0/0003:80EE:0021.0001/input/input7
+Jul  9 18:39:37 debian kernel: [    2.513861] Adding 1046524k swap on /dev/sda5.  Priority:-1 extents:1 across:1046524k FS
+Jul  9 18:39:37 debian kernel: [    2.519301] hid-generic 0003:80EE:0021.0001: input,hidraw0: USB HID v1.10 Mouse [VirtualBox USB Tablet] on usb-0000:00:06.0-1/input0
+Jul  9 18:39:37 debian kernel: [    2.623947] snd_intel8x0 0000:00:05.0: white list rate for 1028:0177 is 48000
+Jul  9 18:39:37 debian kernel: [    2.914805] IPv6: ADDRCONF(NETDEV_UP): enp0s3: link is not ready
+Jul  9 18:39:39 debian kernel: [    4.937283] e1000: enp0s3 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+Jul  9 18:39:39 debian kernel: [    4.938493] IPv6: ADDRCONF(NETDEV_CHANGE): enp0s3: link becomes ready
+Jul  9 18:39:40 debian kernel: [    5.315603] random: crng init done
+Jul  9 18:39:40 debian kernel: [    5.315608] random: 7 urandom warning(s) missed due to ratelimiting</pre>
+* Find output in format below:
+  * Timestamp
+  * Hostname of message source
+  * Name of program/service that made message
+  * PID of program that made message
+  * Description of action that happened.
+* **Log files** normally written in **plain text**. **Few** have **binary data**.
+* **/var/log/wtmp**-keeps **successful login data**.
+* * Use file command to gain insight on /var/log/wtmp:
+<pre>$ <strong>file /var/log/wtmp</strong>
+/var/log/wtmp: dBase III DBT, version number 0, next free block index 8</pre>
+* Files read with special commands. **last** used to interpret data in /var/log/wtmp:
+<pre>$ <strong>last</strong>
+carol    tty2         :0               Thu May 30 10:53   still logged in
+reboot   system boot  4.9.0-9-amd64    Thu May 30 10:52   still running
+carol    tty2         :0               Thu May 30 10:47 - crash  (00:05)
+reboot   system boot  4.9.0-9-amd64    Thu May 30 09:11   still running
+carol    tty2         :0               Tue May 28 08:28 - 14:11  (05:42)
+reboot   system boot  4.9.0-9-amd64    Tue May 28 08:27 - 14:11  (05:43)
+carol    tty2         :0               Mon May 27 19:40 - 19:52  (00:11)
+reboot   system boot  4.9.0-9-amd64    Mon May 27 19:38 - 19:52  (00:13)
+carol    tty2         :0               Mon May 27 19:35 - down   (00:03)
+reboot   system boot  4.9.0-9-amd64    Mon May 27 19:34 - 19:38  (00:04)</pre>
+### Log Rotation
+* logrotate utility applies log rotation or cycling.
+* Implies actions like moving files to new name, archiving/compressing them, emailing them to system administration, and deleting old ones.
+* Naming conventions vary. **Including suffix with integer is common**:
+<pre># <strong>ls /var/log/apache2/</strong>
+access.log  error.log  error.log.1  error.log.2.gz  other_vhosts_access.log</pre>
+* error.log.2.gz already compressed with gunzip(.gz suffix).
 ***
 ## Kernel Ring Buffer
 * 
