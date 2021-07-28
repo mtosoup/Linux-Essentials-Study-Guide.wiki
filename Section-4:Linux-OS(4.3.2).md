@@ -102,7 +102,16 @@ auxv        coredump_filter  fd       loginuid  mounts    oom_adj
 * Logs are determinant and telling for troubleshooting, security, and reliable data sources for comprehending system stats and predicting trends.
 ***
 ## Logging with syslog Daemon
-* 
+* Traditionally messages managed by syslog, syslog-ng, or rsyslog.
+* Logging daemon gathers messages from services and programs and keeps them in log files usually under /var/log.
+* Some services have own logs(example:Apache HTTPD web server).
+* Kernel uses in-memory ring buffer to store log messages.
+### Log Files in /var/log
+* **Names of logs are normally self-explanatory**:
+* /var/log/auth.log-keeps info on authentication
+* /var/log/kern.log-keeps kernel info
+* /var/log/syslog-keeps system info
+* /var/log/messages-keeps system and app data.
 ***
 ## Accessing Log Files
 * 
