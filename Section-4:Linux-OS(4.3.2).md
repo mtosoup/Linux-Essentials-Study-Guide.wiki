@@ -163,7 +163,16 @@ access.log  error.log  error.log.1  error.log.2.gz  other_vhosts_access.log</pre
 * error.log.2.gz already compressed with gunzip(.gz suffix).
 ***
 ## Kernel Ring Buffer
-* 
+* Fixed-sized data structure records kernel boot messages and live kernel messages.
+* **Buffer logs** every kernel message created on boot when **syslog not available**.
+* **dmesg** command **prints** kernel ring buffer(was also stored in /var/log/dmesg).
+* dmesg typically used with grep or pager like less. **Look for boot messages**:
+<pre>$ <strong>dmesg | grep boot</strong>
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-4.9.0-9-amd64 root=UUID=5216e1e4-ae0e-441f-b8f5-8061c0034c74 ro quiet
+[    0.000000] smpboot: Allowing 1 CPUs, 0 hotplug CPUs
+[    0.000000] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-4.9.0-9-amd64 root=UUID=5216e1e4-ae0e-441f-b8f5-8061c0034c74 ro quiet
+[    0.144986] AppArmor: AppArmor disabled by boot time parameter
+(...)</pre>
 ***
 ## System Journal: systemd-journald
 * 
