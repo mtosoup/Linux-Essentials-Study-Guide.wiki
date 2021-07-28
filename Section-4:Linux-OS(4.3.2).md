@@ -200,14 +200,136 @@ Jun 04 17:49:40 debian kernel: Command line: BOOT_IMAGE=/boot/vmlinuz-4.9.0-8-am
 * **-f** displays most recent messages and prints new entries as they're added to journal- like tail -f.
 ***
 ## Check for Understanding Questions
-1. 
-3. 
-4. 
-5. 
-6. 
+1. Look at top listings to answer questions:
+<pre>bob@debian:~$ <strong>top</strong>
+
+top - 13:39:16 up 31 min,  1 user,  load average: 0.12, 0.15, 0.10
+Tasks:  73 total,   2 running,  71 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  0.4 sy,  0.0 ni, 98.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem :  1020332 total,   698700 free,   170664 used,   150968 buff/cache
+KiB Swap:  1046524 total,  1046524 free,        0 used.   710956 avail Mem
+
+  PID USER      PR  NI    VIRT    RES    SHR S %CPU %MEM     TIME+ COMMAND
+  605 nobody    20   0 1137620 132424  34256 S  6.3 13.0   1:47.24 ntopng
+  444 www-data  20   0  364780   4132   2572 S  0.3  0.4   0:00.44 apache2
+  734 root      20   0   95212   7004   6036 S  0.3  0.7   0:00.36 sshd
+  887 bob       20   0   46608   3680   3104 R  0.3  0.4   0:00.03 top
+    1 root      20   0   56988   6688   5240 S  0.0  0.7   0:00.42 systemd
+    2 root      20   0       0      0      0 S  0.0  0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S  0.0  0.0   0:00.09 ksoftirqd/0
+    4 root      20   0       0      0      0 S  0.0  0.0   0:00.87 kworker/0:0
+(...)</pre>
+* Name processes started by user bob.
+* To look for data about top command which virtual directory of /proc should you visit?
+* What was the first process? How do you know?
+* Tell if the info is found in Summary or Task area of top output.
+* Memory-      Swap-        PID-       CPU time-            Commands-
+2. Name command for reading binary files below:
+* /var/log/wtmp-
+* /var/log/btmp
+* /run/log/journal/2a7d9730cd3142f4b15e20d6be631836/system.journal- 
+3. Which commands in combo with grep would you use to get info below on Linux system?
+* Last system reboot(wtmp)-
+* Hard disk installed(kern.log)-
+* Last login(auth.log)-
+4. List two commands to show kernel ring buffer.
+5. Tell where log messages below belong:
+* Jul 10 13:37:39 debian dbus[303]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+* Jul 10 11:23:58 debian kernel: [ 1.923349] usbhid: USB HID core driver
+* Jul 10 14:02:53 debian sudo: pam_unix(sudo:session): session opened for user root by bob(uid=0)
+* Jul 10 11:23:58 debian NetworkManager[322]: <info> [1562750638.8672] NetworkManager (version 1.6.2) is starting…​
+6. Use journalctl to query info about units below:
+* ssh
+* networking
+* rsyslog
+* cron
 ***
 ## Exploring Exercises
-1. 
-2. 
-3. 
+1. Think about top output from previous questions to answer questions below:
+* List two steps to kill apache web server.
+* Show info about physical memory and swap using progress bars.
+* Order processes by memory usuage:
+* Save configurations to be default on next use of top:
+* Which file keeps configuration settings for top? Where does it reside? What way can you see if settings exist?
+2. Look at exec command in Bash. Start a Bash session, find Bash process with ps, run exec /bin/sh, and look for process with same PID again.
+3. Use steps to investigate kernel events and udev's dynamic management of devices:
+* Hotplug USB into computer. Run dmesg and read last lines. List most recent line.
+* Run ls /dev/sd* and confirm USB drive is listed. What's the output?
+* Remove USB and run dmesg once more. What is the most recent line?
+* Type ls /dev/sd* and run again. Confirm device isn't listed. What's the output?
 ***
+## Check for Understanding Answers
+1. Look at top listings to answer questions:
+<pre>bob@debian:~$ <strong>top</strong>
+
+top - 13:39:16 up 31 min,  1 user,  load average: 0.12, 0.15, 0.10
+Tasks:  73 total,   2 running,  71 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  0.4 sy,  0.0 ni, 98.6 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+KiB Mem :  1020332 total,   698700 free,   170664 used,   150968 buff/cache
+KiB Swap:  1046524 total,  1046524 free,        0 used.   710956 avail Mem
+
+  PID USER      PR  NI    VIRT    RES    SHR S %CPU %MEM     TIME+ COMMAND
+  605 nobody    20   0 1137620 132424  34256 S  6.3 13.0   1:47.24 ntopng
+  444 www-data  20   0  364780   4132   2572 S  0.3  0.4   0:00.44 apache2
+  734 root      20   0   95212   7004   6036 S  0.3  0.7   0:00.36 sshd
+  887 bob       20   0   46608   3680   3104 R  0.3  0.4   0:00.03 top
+    1 root      20   0   56988   6688   5240 S  0.0  0.7   0:00.42 systemd
+    2 root      20   0       0      0      0 S  0.0  0.0   0:00.00 kthreadd
+    3 root      20   0       0      0      0 S  0.0  0.0   0:00.09 ksoftirqd/0
+    4 root      20   0       0      0      0 S  0.0  0.0   0:00.87 kworker/0:0
+(...)</pre>
+* Name processes started by user bob.  top
+* To look for data about top command which virtual directory of /proc should you visit?  /proc/887
+* What was the first process? How do you know?  systemd  has PID #1
+* Tell if the info is found in Summary or Task area of top output.
+* Memory- Summary,Task     Swap- Summary       PID- Task      CPU time- Summary,Task       Commands- Task
+2. Name command for reading binary files below:
+* /var/log/wtmp- last
+* /var/log/btmp- lastb
+* /run/log/journal/2a7d9730cd3142f4b15e20d6be631836/system.journal- journalctl
+3. Which commands in **combo with grep** would you use to get info below on Linux system?
+* **Last system reboot(wtmp)- last**
+*** Hard disk installed(kern.log)- less /var/log/kern.log**
+* **Last login(auth.log)- less /var/log/auth.log**
+4. List two commands to s**how kernel ring buffer**.  **dmesg  journalctl -k (journalctl --dmesg)**
+5. Tell where log messages below belong:
+* Jul 10 13:37:39 debian dbus[303]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+* /var/log/syslog
+* Jul 10 11:23:58 debian kernel: [ 1.923349] usbhid: USB HID core driver
+* /var/log/kern.log  /var/log/messages
+* Jul 10 14:02:53 debian sudo: pam_unix(sudo:session): session opened for user root by bob(uid=0)
+* /var/log/auth.log
+* Jul 10 11:23:58 debian NetworkManager[322]: <info> [1562750638.8672] NetworkManager (version 1.6.2) is starting…​
+* /var/log/message
+6. Use **journalctl to query info** about units below:
+* ssh- journalctl -u ssh.services
+* networking- journalctl -u networking.services
+* rsyslog- journalctl -u rsyslog.services
+* cron- journalctl -u cron.services
+***
+## Exploring Answers
+1. Think about top output from previous questions to answer questions below:
+* List two steps to kill apache web server.  Push k  and give kill value
+* Show info about physical memory and swap using progress bars.  Push m one or two times
+* Order processes by memory usuage: M
+* Save configurations to be default on next use of top: W
+* Which file keeps configuration settings for top? Where does it reside? What way can you see if settings exist?
+* ~/.config/props/toprc is found in user's home directory as hidden file. Use ls -a to check. Create file using kbd:[Shift+W] while in top.
+2. Look at exec command in Bash. Start a Bash session, find Bash process with ps, run exec /bin/sh, and look for process with same PID again.
+* Another command takes place of process with exec. Bash process replaced by /bin/sh below:
+<pre>$ <strong>echo $$</strong>
+19877
+$ <strong>ps auxf | grep 19877 | head -1</strong>
+carol  19877  0.0  0.0   7448  3984 pts/25   Ss   21:17   0:00  \_ bash
+$ <strong>exec /bin/sh</strong>
+sh-5.0$ <strong>ps auxf | grep 19877 | head -1</strong>
+carol  19877  0.0  0.0   7448  3896 pts/25   Ss   21:17   0:00  \_ /bin/sh</pre>
+3. Use steps to investigate kernel events and udev's dynamic management of devices:
+* Hotplug USB into computer. Run dmesg and read last lines. List most recent line.
+* Result looks like [ 1967.700468] sd 6:0:0:0: [sdb] Attached SCSI removable disk.
+* Run ls /dev/sd* and confirm USB drive is listed. What's the output?
+* Result looks like /dev/sda /dev/sda1 /dev/sdb  /dev/sdb1 /dev/sdb2. In sample case USB(/dev/sdb) and partitions(/dev/sdb1 /dev/sdb2).
+* Remove USB and run dmesg once more. What is the most recent line?
+* Result looks like [ 2458.881695] usb 1-9: USB disconnect, device number 6.
+* Type ls /dev/sd* and run again. Confirm device isn't listed. What's the output?
+* Sample case /dev/sda /dev/sda1
