@@ -255,7 +255,39 @@ learning.lpi.org.	550	IN	A	208.94.166.198
 * Above see name of DNS record types(A for IPv4)
 ***
 ## Sockets
-* 
+* Communication endpoint for two programs talking.
+* Socket connected over network lets programs run on various devices.
+* For example, web browser on user's laptop and web server in company's data center.
+* **Three main socket types**:
+1. Unix-connects processes on same device
+2. UDP(User Datagram Protocol)-connects apps using protocol that's fast not resilient.
+3. TCP(Tranmission Control Protocol)-more reliable than UDP, confirm receipt of data.
+* Unix sockets only connect apps running on same device.
+* TCP/UDP sockets ability to connect over a network.
+* **TCP makes sure data arrives in order sent**.
+* **UDP packet sent but no guaranteed delivery**. Lacks overhead of TCP.
+* UDP good for low latency apps like video games.
+* TCP/UDP use ports to address multiple sockets on same IP address.
+* Source port normally random, target ports are standard for certain services.
+* **HTTP=port 80 HTTPS=port 443 SSH=port 22** 
+* ss command lets administrator examine all sockets on Linux computer.
+* ss displays all from source address, destination address, and type.
+* ss lets users filter to monitor sockets in connection state of their choice.
+* ss with set options and filter expression to limit info seen.
+* W/out options ss displays all established sockets.
+* With -p info on process using each socket is given.
+* -s displays summary of sockets.
+* -4 and -6 narrow down IP protocol to IPv4 or IPv6.
+* -t and -u let administrator select TCP or UDP sockets.
+* -l displays only socket listening for new connections.
+* **List all TCP sockets currently in use**:
+<pre>$ <strong>ss -t</strong>
+State       Recv-Q  Send-Q    Local Address:Port      Peer Address:Port
+ESTAB       0       0           192.168.0.5:49412      192.168.0.1:https
+ESTAB       0       0           192.168.0.5:37616      192.168.0.1:https
+ESTAB       0       0           192.168.0.5:40114      192.168.0.1:https
+ESTAB       0       0           192.168.0.5:54948      192.168.0.1:imap
+...</pre>
 ***
 ## Check for Understanding Questions
 1. 
