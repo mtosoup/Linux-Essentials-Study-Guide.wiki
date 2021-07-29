@@ -146,7 +146,14 @@ default via 192.168.0.1 dev ens33
 * Only used one time with Address.
 ***
 ## Ipv6 Prefix
-* 
+* **First 64 bits** called **routing prefix**.
+* Prefix used by routers to decide network of device and path of data to be sent.
+* Subnetting takes place within prefix. 
+* ISP gives /48 /58 prefixes to customers. Use 16 or 8 bits for internal subnetting.
+* **Three major prefix types**:
+1. **Global Unique Address**-assigned from blocks reserved for **global addresses**.
+2. **Unique Local Address**-**routed internally**. **Address without need for internet**. **First 8 bits fc** or **fd** **followed by 40 randomly generated bits.
+3. **Link Local Address**- only on particular link. Starts with **fe80**. Used **internally to request more addresses** using **automatic configuration** and **locate more computers** on network using **Neighbor Discovery protocol**.
 ***
 ## Ipv6 Interface Identifier
 * 
