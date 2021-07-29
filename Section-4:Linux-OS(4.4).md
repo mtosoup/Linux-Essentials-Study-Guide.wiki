@@ -156,7 +156,11 @@ default via 192.168.0.1 dev ens33
 3. **Link Local Address**- only on particular link. Starts with **fe80**. Used **internally to request more addresses** using **automatic configuration** and **locate more computers** on network using **Neighbor Discovery protocol**.
 ***
 ## Ipv6 Interface Identifier
-* 
+* Enumerates devices in a network. 
+* Interface identifier=last 64 bits of IPv6 address.
+* On manual assignment of IPv6, interface identifier set as part of address.
+* On automatic assignment, interface identifier is chosen randomly or derived from device's link layer address.
+* Makes variation of link layer address show within IPv6 address.
 ***
 ## Configuring Ipv6 Address
 * 
