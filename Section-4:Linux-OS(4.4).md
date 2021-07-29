@@ -163,7 +163,52 @@ default via 192.168.0.1 dev ens33
 * Makes variation of link layer address show within IPv6 address.
 ***
 ## Configuring Ipv6 Address
-* 
+* Types of automatic configuration:DHCPv6 Stateless Address Autoconfiguration(SLAAC).
+* **SLAAC is built into IPv6 standard**.
+*** Messages use Neighbor Discovery Protocol** letting devices find each other and request info about a network.
+* Info sent by routers and may have Ipv6 prefixes where devices can use by combining them with interface identifier of choice, that's not taken.
+* Devices don't give feedback to router about actual addresses they made.
+* **DHCPv6 is update for IPv6**.
+* Gives more control over info passed to clients, like letting same address be used by same client each time, and sending more options to client than SLAAC.
+* Clients need consent of DHCP server to use address in DHCPv6.
+* Manually assign IPv6 address to interface: 
+* **$ sudo ip addr add 2001:db8:0:abcd:0:0:0:7334/64 dev ens33**
+* **Verify assignment with ip addr show**:
+<pre>$ <strong>ip addr show</strong>
+1: lo: &lt;LOOPBACK,UP,LOWER_UP&gt; mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host
+       valid_lft forever preferred_lft forever
+25: ens33: &lt;BROADCAST,MULTICAST,UP,LOWER_UP&gt; mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:0c:29:33:3b:25 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.0.5/24 192.168.0.255 scope global ens33
+       valid_lft forever preferred_lft forever
+    inet6 fe80::010c:29ff:fe33:3b25/64 scope link noprefixroute
+       valid_lft forever preferred_lft forever
+    inet6 2001:db8:0:abcd::7334/64 scope global
+       valid_lft forever preferred_lft forever</pre>
+* Notice link-local address of fe80::010c:29ff:fe33:3b25/64.
+* **Confirm reachability of devices with ping**:
+<pre>$ <strong>ping 2001:db8:0:abcd::1</strong>
+PING 2001:db8:0:abcd::1(2001:db8:0:abcd::1) 56 data bytes
+64 bytes from 2001:db8:0:abcd::1: icmp_seq=1 ttl=64 time=0.030 ms
+64 bytes from 2001:db8:0:abcd::1: icmp_seq=2 ttl=64 time=0.040 ms
+64 bytes from 2001:db8:0:abcd::1: icmp_seq=3 ttl=64 time=0.072 ms
+
+--- 2001:db8:0:abcd::1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 43ms
+rtt min/avg/max/mdev = 0.030/0.047/0.072/0.018 ms</pre>
+* Verify link-local address again with ping. 
+* **The right interface needs to be specified along with address**:
+<pre>$ <strong>ping6 -c 1 fe80::010c:29ff:fe33:3b25%ens33</strong>
+PING fe80::010c:29ff:fe33:3b25(fe80::010c:29ff:fe33:3b25) 56 data bytes
+64 bytes from fe80::010c:29ff:fe33:3b25%ens33: icmp_seq=1 ttl=64 time=0.049 ms
+
+--- fe80::010c:29ff:fe33:3b25 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 0.049/0.049/0.049/0.000 ms</pre>
 ***
 ## DNS
 * 
