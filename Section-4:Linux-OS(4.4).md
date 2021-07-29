@@ -290,14 +290,63 @@ ESTAB       0       0           192.168.0.5:54948      192.168.0.1:imap
 ...</pre>
 ***
 ## Check for Understanding Questions
-1. 
-3. 
-4. 
-5. 
-6. 
+1. Engineer has to assign two addresses to ens33. One IPv4(192.168.10.10/24) and one IPv6(2001:0:0:abcd:0:8a2e:0370:7334/64). Give commands to accomplish this.
+2. Tell if address is private:
+* 192.168.10.1-   120.56.78.35-   172.16.57.47-   10.100.49.162-  200.120.42.6-
+3. Name entry added to hosts file to assign 192.168.0.15 to example.com.
+4. Describe effect of command: sudo ip -6 route add default via 2001:db8:0:abcd::1
 ***
 ## Exploring Exercises
-1. 
-2. 
-3. 
+1. What DNS record types are used to serve request below:
+* Textual data-            Reverse IP address lookup-   
+* Domain with no address relying on another domain for this info-
+* Mail Server-
+2. What does bridging do and how does bridging help?
+3. Name option used with ss command to see all established UDP sockets.
+4. Name command to display summary of all sockets running on Linux device.
+5. Output based on command of question above. How many TCP and UDP sockets active?
+<pre>Total: 978 (kernel 0)
+TCP:   4 (estab 0, closed 0, orphaned 0, synrecv 0, timewait 0/0), ports 0
+
+Transport Total     IP        IPv6
+*	  0         -         -
+RAW	  1         0         1
+UDP	  7         5         2
+TCP	  4         3         1
+INET	  12        8         4
+FRAG	  0         0         0</pre>
 ***
+## Check for Understanding Answers
+1. Engineer has to assign two addresses to ens33. One IPv4(192.168.10.10/24) and one IPv6(2001:0:0:abcd:0:8a2e:0370:7334/64). Give commands to accomplish this.
+* sudo ip addr add 192.168.10.10/24 dev ens33
+* sudo ip addr add 2001:0:0:abcd:0:8a2e:0370:7334/64 dev ens33
+2. Tell if address is private:
+* 192.168.10.1-Pri 120.56.78.35-No 172.16.57.47-Pri 10.100.49.162-Pri 200.120.42.6-No
+3. Name entry added to hosts file to assign 192.168.0.15 to example.com.
+* 192.168.0.15  example.com
+4. Describe effect of command: sudo ip -6 route add default via 2001:db8:0:abcd::1
+* Adds default route in table that sends all IPv6 traffic to router with internal address of 2001:db8:0:abcd::1.
+***
+## Exploring Answers
+1. What DNS record types are used to serve request below:
+* Textual data-TXT            Reverse IP address lookup-PTR   
+* Domain with no address relying on another domain for this info-CNAME
+* Mail Server-MX
+2. What does bridging do and how does bridging help?
+* Bridge connect multiple networking interfaces. All interfaces on bridge can communicate. Devices use IP addresses from same subnet. No need for router.
+3. Name option used with ss command to see all established UDP sockets.
+* -u 
+4. Name command to display summary of all sockets running on Linux device.
+* ss -s command
+5. Output based on command of question above. How many TCP and UDP sockets active?
+<pre>Total: 978 (kernel 0)
+TCP:   4 (estab 0, closed 0, orphaned 0, synrecv 0, timewait 0/0), ports 0
+
+Transport Total     IP        IPv6
+*	  0         -         -
+RAW	  1         0         1
+UDP	  7         5         2
+TCP	  4         3         1
+INET	  12        8         4
+FRAG	  0         0         0</pre>
+* 11 TCP and UDP 
