@@ -31,13 +31,16 @@
 * **lo** is **loopback device** with **MAC 00:00:00:00:00:00**.
 * **ens33** is **ethernet interface** with **MAC 00:0c:29:33:3b:25.**
 ***
-## Ipv4 Networking
+## IPv4 Networking
+* Packets need the capability of roaming between link networks.
+* Link layer address of network interface not used outside specific link layer network.
+* Global unique addresses required for implementing routing.
+* Addressing scheme and concept of routing is implemented by Internet Protocol(IP).
+***
+## IPv4 Address
 * 
 ***
-## Ipv4 Address
-* 
-***
-## Ipv4 Subnet
+## IPv4 Subnet
 * 
 ***
 ## Private Ipv4 Address
