@@ -132,7 +132,9 @@ default via 192.168.0.1 dev ens33
 192.168.0.0/24 dev ens33 scope link</pre>
 ***
 ## Ipv6 Networking
-* 
+* Has new protocols for automatic network configuration.
+* Use 128 bits per addresses giving enough public address for every device connected.
+* Reduces need for masquerading.
 ***
 ## Ipv6 Address
 * 
