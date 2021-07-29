@@ -59,10 +59,16 @@
 * CIDR shows number of bits set in subnet mask and adds number to IP address.
 * CIDR notation 192.168.0.1/24 means 24 of 32 bits set to 1 in subnet mask.
 ***
-## Private Ipv4 Address
-* 
+## Private IPv4 Address
+* Some subnets reserved for private addressing: 10.0.0.0/8 172.16.0.0/12 192.168.0.0/16
+* Above subnets can't be routed on public internet.
+* Majority of networks use internal addresses for internal communication.
+* Majority of internet connections come with one external IPv4 address assignment.
+* Routers send **internal addresses to external address **to forward packets to internet is called **Network Address Translation(NAT)**.
+* NAT where **internal addresses** to **one external IP **called **masquerading**.
+* Lets devices on inside network make new connections with IP address on internet.
 ***
-## Configuring Ipv4 Address
+## Configuring IPv4 Address
 * 
 ***
 ## Ipv4 Routing
