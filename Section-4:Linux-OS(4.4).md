@@ -9,6 +9,9 @@
 * Link layer=communication for directly connected devices
 * Network layer=routing out of individual networks and unique addressing of devices.
 * Application layer=individual programs connected to one another
+* Packet switching=data grouped with header containing info on the source and destination of the info.
+* Content info is in frame and sent over link to recipient listed in frame's header.
+* Allows many devices to share single link and communicate at nearly the same time.
 ***
 ## Link Layer
 * 
