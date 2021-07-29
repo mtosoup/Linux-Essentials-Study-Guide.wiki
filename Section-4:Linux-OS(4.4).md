@@ -137,7 +137,13 @@ default via 192.168.0.1 dev ens33
 * Reduces need for masquerading.
 ***
 ## Ipv6 Address
-* 
+* Uses 8 groups of 4 hexadecimal digits separated with colon:
+* **2001:0db8:0000:abcd:0000:0000:0000:7334**
+* Leading zeros from group can be removed when written but each group needs one digit:
+* **2001:db8:0:abcd:0:0:0:7334**
+* **Multiple groups** of **sequential zeros** replaced with **::** 
+* **2001:db8:0:abcd::7334**
+* Only used one time with Address.
 ***
 ## Ipv6 Prefix
 * 
