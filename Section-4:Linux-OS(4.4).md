@@ -14,7 +14,22 @@
 * Allows many devices to share single link and communicate at nearly the same time.
 ***
 ## Link Layer
-* 
+* Packet should take info from source to destination via a **link between devices**.
+* **Devices** have to identify themselves which is reason for **link layer address**.
+* Media Access Control Addresses(**MAC**) used in ethernet network for identification.
+* **MAC has 48 bits** not used for routing packets to other links.
+* Packet recipients check if destination address matches own link layer.
+* **Address match=packet is processed**. **Address not matching=packet dropped**.
+* **Exception** is **broadcast packet**=packet **sent to all** in a **local network**.
+* ip link show gives list of network interfaces,link layer addresses, max packet size:
+<pre>$ <strong>ip link show</strong>
+1: lo: &lt;LOOPBACK,UP,LOWER_UP&gt; mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: ens33: &lt;BROADCAST,MULTICAST,UP,LOWER_UP&gt; mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+    link/ether 00:0c:29:33:3b:25 brd ff:ff:ff:ff:ff:ff</pre>
+* Above displays the device has two interfaces, lo and ens33.
+* **lo** is **loopback device** with **MAC 00:00:00:00:00:00**.
+* **ens33** is **ethernet interface** with **MAC 00:0c:29:33:3b:25.**
 ***
 ## Ipv4 Networking
 * 
