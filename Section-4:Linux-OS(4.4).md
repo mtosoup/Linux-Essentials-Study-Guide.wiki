@@ -45,7 +45,19 @@
 * 192.168..0.1 translates to 11000000.10101000.00000000.00000001
 ***
 ## IPv4 Subnet
-* 
+* **IP address** split into **network and host portions** for **routing**.
+* Network portion tells network of device and used to route packets to network.
+* Host portion identifies a device on a network and give packet to a certain recipient once it reaches its link layer network.
+* Address can be made into subnet and hosts parts.
+* subnet mask is splitting point.
+* Look at binary representation of IP address: 11000000.10101000.00000000.00000001
+* The subnet mask of above ip sets each bit of network portion to 1 and host to 0:
+* **11111111.11111111.11111111.00000000** = **255.255.255.0** in **decimal notation**.
+* The above network is from 192.168.0.0 to 192.168.0.255. 
+* First three numbers set in net mask don't change.
+* **Alternative** for **subnet mask** called Classless InterDomain Routing(**CIDR**).
+* CIDR shows number of bits set in subnet mask and adds number to IP address.
+* CIDR notation 192.168.0.1/24 means 24 of 32 bits set to 1 in subnet mask.
 ***
 ## Private Ipv4 Address
 * 
