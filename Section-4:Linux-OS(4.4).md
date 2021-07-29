@@ -105,7 +105,31 @@ rtt min/avg/max/mdev = 1.849/2.473/3.410/0.674 ms</pre>
 * -c 3 parameter tells ping to send 3 echo requests. Ping stop with Ctrl+c.
 ***
 ## Ipv4 Routing
-* 
+* Packet gets from source network to destination network.
+* Every device keeps routing table with info:
+1.  IP network can be directly reached via device's attachment to link layer networks.
+2.  IP networks can be reached via passing packets on to router.
+* default route is a router that receives all packets not matching any other route.
+* Device searches for target's IP address in routing table.
+* Entry matches address=packet sent to link layer network or router in routing table.
+* Routers keep routing tables.
+* On packet reception routers looks up destination address in own routing table and sends packet to next router.
+* Processes repeated until packet arrives at router on destination network.(hop)
+* Last router locates target address in routing table and sends packets to target.
+* Usually home networks have one router from the Internet Service Provider(ISP).
+* Home router forwards packets to ISP's router for further forwarding. Default route 
+* ip route show displays current IPv4 routing table:
+<pre>$ <strong>ip route show</strong>
+127.0.0.0/8 via 127.0.0.1 dev lo0
+192.168.0.0/24 dev ens33 scope link</pre>
+* Add default route with internal address of router that will be default gateway.
+* Router with IP 192.168.0.1 uses command below to set up as default route:
+* **$ sudo ip route add default via 192.168.0.1**
+* **Verify with ip route show**:
+<pre>$ <strong>ip route show</strong>
+default via 192.168.0.1 dev ens33
+127.0.0.0/8 via 127.0.0.1 dev lo0
+192.168.0.0/24 dev ens33 scope link</pre>
 ***
 ## Ipv6 Networking
 * 
