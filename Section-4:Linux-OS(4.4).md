@@ -69,7 +69,40 @@
 * Lets devices on inside network make new connections with IP address on internet.
 ***
 ## Configuring IPv4 Address
-* 
+* Assign address manually or use Dynamic Host Configuration Protocol(DHCP).
+* DHCP uses central server for addresses.
+* * Server cap provide other info about network like IP addresses of DNS servers, IP address of default router, or start an OS from the network.
+* DHCP is default on a lot of systems.
+* **Manually add IP** using **ip addr add**.
+* 192.168.0.5 added to interface ens33. Netmask is 255.255.255.0 = /24 in CIDR:
+**$ sudo ip addr add 192.168.0.5/255.255.255.0 dev ens33**
+* **Verify address** addition with **ip addr show**:
+<pre>$ <strong>ip addr show</strong>
+1: lo: &lt;LOOPBACK,UP,LOWER_UP&gt; mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host
+       valid_lft forever preferred_lft forever
+25: ens33: &lt;BROADCAST,MULTICAST,UP,LOWER_UP&gt; mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:0c:29:33:3b:25 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.0.5/24 192.168.0.255 scope global ens33
+       valid_lft forever preferred_lft forever
+    inet6 fe80::010c:29ff:fe33:3b25/64 scope link noprefixroute
+       valid_lft forever preferred_lft forever</pre>
+* Outpout displays lo interface and ens33 interface with address assigned.
+* **Verify** device is **reachable with ping** ping.
+*  **Sends echo request** to recipient. **Recipient send echo reply** to verify:
+<pre>$ <strong>ping -c 3 192.168.0.1</strong>
+PING 192.168.0.1 (192.168.0.1) 56(84) bytes of data.
+64 bytes from 192.168.0.1: icmp_seq=1 ttl=64 time=2.16 ms
+64 bytes from 192.168.0.1: icmp_seq=2 ttl=64 time=1.85 ms
+64 bytes from 192.168.0.1: icmp_seq=3 ttl=64 time=3.41 ms
+
+--- 192.168.0.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 5ms
+rtt min/avg/max/mdev = 1.849/2.473/3.410/0.674 ms</pre>
+* -c 3 parameter tells ping to send 3 echo requests. Ping stop with Ctrl+c.
 ***
 ## Ipv4 Routing
 * 
