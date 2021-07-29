@@ -38,7 +38,11 @@
 * Addressing scheme and concept of routing is implemented by Internet Protocol(IP).
 ***
 ## IPv4 Address
-* 
+* Indicate data packet source and destination.
+* Addresses are 32 bits wide with approximately 4,294,967,296 addresses.
+* Amount of usable address is way less.
+* Addresses show as four digits separated by a dot. Digits range from 0 to 255:
+* 192.168..0.1 translates to 11000000.10101000.00000000.00000001
 ***
 ## IPv4 Subnet
 * 
