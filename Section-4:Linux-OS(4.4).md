@@ -211,7 +211,48 @@ PING fe80::010c:29ff:fe33:3b25(fe80::010c:29ff:fe33:3b25) 56 data bytes
 rtt min/avg/max/mdev = 0.049/0.049/0.049/0.000 ms</pre>
 ***
 ## DNS
-* 
+* Distributed phone book for mapping **domain names** like example.com to IP addresses.
+* A user enters DNS hostname to navigate to website.
+* Web **browser sends DNS name** to **DNS resolver**.
+* DNS **resolver finds out address matching domain**.
+* Resolver replies with address and browser tries to reach web server at IP address.
+* **Resolvers** configured in **/etc/resolv.conf** configuration **file**:
+<pre>$ <strong>cat /etc/resolv.conf</strong>
+search lpi
+nameserver 192.168.0.1</pre>
+* Resolver checks /etc/hosts file on name lookup to find address for requested name.
+* Returns found address and doesn't contact DNS.
+* Lets network administrators give name resolution w/out going through effort of configuring a complete DNS server.
+* **Each line has one IP address followed by one or more names**:
+<pre>127.0.0.1          localhost.localdomain   localhost
+::1                localhost.localdomain   localhost
+192.168.0.10       server
+2001:db8:0:abcd::f server</pre>
+* **Perform lookup in DNS with host command**:
+<pre>$ <strong>host learning.lpi.org</strong>
+learning.lpi.org has address 208.94.166.198</pre>
+* **Obtain more detail info with dig command**:
+<pre>$ <strong>dig learning.lpi.org</strong>
+; &lt;&lt;&gt;&gt; DiG 9.14.3 &lt;&lt;&gt;&gt; learning.lpi.org
+;; global options: +cmd
+;; Got answer:
+;; -&gt;&gt;HEADER&lt;&lt;- opcode: QUERY, status: NOERROR, id: 21525
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 2ac55879b1adef30a93013705d3306d2128571347df8eadf (bad)
+;; QUESTION SECTION:
+;learning.lpi.org.		IN	A
+
+;; ANSWER SECTION:
+learning.lpi.org.	550	IN	A	208.94.166.198
+
+;; Query time: 3 msec
+;; SERVER: 192.168.0.1#53(192.168.0.1)
+;; WHEN: Sat Jul 20 14:20:21 EST 2019
+;; MSG SIZE  rcvd: 89</pre>
+* Above see name of DNS record types(A for IPv4)
 ***
 ## Sockets
 * 
