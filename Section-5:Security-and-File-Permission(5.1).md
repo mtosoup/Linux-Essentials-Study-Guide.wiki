@@ -134,7 +134,17 @@ $ <strong>sudo cat /sys/devices/virtual/dmi/id/board_serial</strong>
 * sudo lets user enter own password to verify. If authorized in sudoers configuration to run command with privilege, with options allowed, it works.
 ***
 ## Access Control Files
-* 
+* Access controls found in /etc, where system configuration files should be kept.
+* Readable by all system users, but writable by root (default setting).
+* Main files connected to user accounts, attributes and access control:
+* **/etc/passwd**-keeps basic info of users on system(**UID/GID, home directory, shell, etc.**). **No passwords**.
+* **/etc/group**-keeps basic info of user groups on system(**groupname, GID, group members**).
+* **/etc/shadow**-keeps **user passwords**. **Hashed** for security.
+* **/etc/gshadow**-keeps detailed info on groups, has **hashed password granting temporary membership** of a group, list users who can be members of group, and **list** of **group administrator**.
+* **Any user** can enter and **read** files **/etc/passwd** and **etc/group**(default). Only **root** can read **/etc/shadow** or **/etc/gshadow**.
+* Files involved with basic privilege escalation. Only accessible by root user(default).
+* /etc/sudoers-manages who can use sudo commands and how.
+* /etc/sudoers.d-directory might have files supplementing setting on sudoers file.
 ***
 ## /etc/passwd
 * 
