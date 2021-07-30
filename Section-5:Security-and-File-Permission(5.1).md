@@ -11,7 +11,15 @@
 * **Boundaries** are **determined by** **privileges** and **access controls**.
 ***
 ## Identifiers(UID/GID)
-* 
+* **References** to **account** are **User Identifiers**(UIDs) and * Group Identifiers(GIDs).
+* Began as 16-bit integers, but now support 64-bit UIDs/GIDs.
+* Same ID can be used for user and group because users and groups are counted independently.
+* **User has** UID and **primary GID**.
+* primary GID might be unique to one user and possibly not used by another user.
+* The primary GID can be shared too.
+* User can have multiple groups.
+* **User assigned** to **group** with own **username **and **matching UID and GID **by **default**.
+* **New user=linuxperson** **default group=linuxperson**
 ***
 ## Superuser
 * 
