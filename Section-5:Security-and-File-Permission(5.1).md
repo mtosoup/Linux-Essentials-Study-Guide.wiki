@@ -37,7 +37,16 @@
 * Above done on purpose if user won't have console or SSH access, for example, Secure FTP(sftp)access only.
 ***
 ## System Accounts
-* 
+* Normally **pre-created** at **system installation**.
+* Used for facilities, programs, and services **not run as superuser**.
+* System accounts usual attributes:
+    1. Normally **UIDs < 100**(2 digit) **or** **500-1000**(3 digit)
+    2. **No home directory** **or** **directory** typically **outside of /home**.
+    3. **/sbin/nologin** normally with seldom exceptions. Lacks valid login shell.
+* System accounts won't login so no defined shell is need.
+* **Processes owned** and **executed** by **system accounts** **forked** into **own environment** by **system management** **running system account**.
+* **Accounts** normally are **limited** **or** have **no privileges**.
+* System account with valid login shell=security issue.
 ***
 ## Service Accounts
 * 
