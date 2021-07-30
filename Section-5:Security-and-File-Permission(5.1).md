@@ -72,7 +72,46 @@ Enter the new value, or press ENTER for the default
 * **Accounts might** be **configured w/out write access** to own home directory **for security purposes**.
 ***
 ## Getting Info on Users
-* 
+* Users might have to change users and raise privileges for certain tasks.
+* Users can list attributes and from command line.
+* **Find current info on user with command id. Output changes based on login ID**:
+<pre>$ <strong>id</strong>
+uid=1024(bob) gid=1024(bob) 1024(bob),20(games),groups=10240(netusers),20480(netadmin) context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023</pre>
+* User(bob) identifiers explanations below:
+  * 1024 = UID with username(login name) in parenthesis
+  * 1024 = primaryGroup ID(GID) with groupname(common name) in parenthesis
+  * Additional GIDs(groupnames) of user
+* **See last login to system of user with command last**:
+<pre>$ <strong>last</strong>
+bob      pts/3        ::1              Fri Jun 14 04:28   still logged in
+reboot   system boot  5.0.17-300.fc30. Fri Jun 14 04:03   still running
+reboot   system boot  5.0.17-300.fc30. Wed Jun  5 14:32 - 15:19  (00:46)
+reboot   system boot  5.0.17-300.fc30. Sat May 25 18:27 - 19:11  (00:43)
+reboot   system boot  5.0.16-100.fc28. Sat May 25 16:44 - 17:06  (00:21)
+reboot   system boot  5.0.9-100.fc28.x Sun May 12 14:32 - 14:46  (00:14)
+root     tty2                          Fri May 10 21:55 - 21:55  (00:00)
+	...</pre>
+* **Column info may change, but notable entries are below**:
+  * user(bob) logged in by network(psuedo TTY pts/3) and currently logged in
+  * current boot time listed with kernel. 25 minutes before bob logged in.
+  * superuser(root) logged in by virtual console(TTY tty2) in May.
+* **Command lastb lists bad login attempts**. **Commands who and w list active logins**:
+<pre>$ <strong>who</strong>
+bob   pts/3        2019-06-14 04:28 (::1)
+
+$ <strong>w</strong>
+ 05:43:41 up  1:40,  1 user,  load average: 0.25, 0.53, 0.51
+USER     TTY        LOGIN@   IDLE   JCPU   PCPU WHAT
+bob      pts/3     04:28    1:14m  0.04s  0.04s -bash</pre>
+* Commands info overlap. One user(bob) is logged in with psuedo TTY device(pts/3) and login time 04:28.
+* **w command lists more info**:
+  * current time and time system has been up
+  * number of users connected
+  * load averages for 1,5,15 minutes
+* **Additional info for each active user session**.
+  * Select,total CPU usage times(IDLE, JCPU and PCPU)
+  * current process(-bash). total CPU usage time of process is last item (PCPU)
+* Commands w and who have more options for listing info.
 ***
 ## Switch Users and Expand Privilege
 * 
