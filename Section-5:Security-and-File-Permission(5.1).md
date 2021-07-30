@@ -22,7 +22,9 @@
 * **New user=linuxperson** **default group=linuxperson**
 ***
 ## Superuser
-* 
+* **root=superuser account** with **UID 0** and **GID 0**
+* superuser(**system administrator**) **full access** and **control** on system.
+* **/root**= **superuser home directory** accessible by root user only.
 ***
 ## Standard User
 * 
