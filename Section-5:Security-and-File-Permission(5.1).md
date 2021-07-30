@@ -147,7 +147,32 @@ $ <strong>sudo cat /sys/devices/virtual/dmi/id/board_serial</strong>
 * /etc/sudoers.d-directory might have files supplementing setting on sudoers file.
 ***
 ## /etc/passwd
-* 
+* Usually called "**password file**". Lines have multiple fields separated with (:). Normal syntax for line on file:
+* **USERNAME:PASSWORD:UID:GID:GECOS:HOMEDIR:SHELL**
+* USERNAME=username(login name), like root, noob, bob. 
+* PASSWORD=legacy password hash location. Almost always x(means password is kept in /etc/shadow).
+* UID=User ID, like 0 99, 1024.
+* GID=Default Group ID like 0, 99, 1024.
+* GECOS=CSV list of user info like name, location, phone number. Example: Bob Noob, 33 Reems Rd, 555.555.5555
+* HOMEDIR=path to get to user's home directory, like /root, /home/bob, etc.
+* SHELL=shell for user, like /bin/bash, /sbin/nologin, /bin/ksh, etc.
+* Example shows user bob:
+* **bob:x:1000:1000:Bob Noob,33 Reems Rd,555.555.5555:/home/bob:/bin/bash**
+* **GECOS field has 3 or more comma separated fields(list of Comma Separated Values(CSV)). Fields are typically in following order**:
+* **NAME,LOCATION,CONTACT**
+* **NAME**=user's "**Full Name**", or "**Software Name**" in service account
+* **LOCATION**=user's **physical location** in building, room number or contact department/person in case of service account.
+* **CONTACT**=contact info like **home/work telephone number**.
+* Added fields might include home number or email. Change info in GECOS with chfn command and answer questions. 
+*  **No username after command name, you will change info for current user**:
+<pre>$ <strong>chfn</strong>
+
+Changing the user information for emma
+Enter the new value, or press ENTER for the default
+	Full Name: <strong>Bob Noob</strong>
+	Room Number []: <strong>44</strong>
+	Work Phone []: <strong>555.555.5555</strong>
+	Home Phone []: <strong>555.555.5566</strong></pre>
 ***
 ## /etc/group
 * 
