@@ -167,7 +167,7 @@ $ <strong>sudo cat /sys/devices/virtual/dmi/id/board_serial</strong>
 *  **No username after command name, you will change info for current user**:
 <pre>$ <strong>chfn</strong>
 
-Changing the user information for emma
+Changing the user information for bob
 Enter the new value, or press ENTER for the default
 	Full Name: <strong>Bob Noob</strong>
 	Room Number []: <strong>44</strong>
@@ -175,7 +175,16 @@ Enter the new value, or press ENTER for the default
 	Home Phone []: <strong>555.555.5566</strong></pre>
 ***
 ## /etc/group
-* 
+* Has fields always delimited by (:), keeping basic info on groups on system. Called the "group file". 
+* Syntax for each line: **NAME:PASSWORD:GID:MEMBERS**
+* **NAME**=group name, like root, users, bob, etc.
+* **PASSWORD**=optional group password hash legacy location. Almost always x(means password(if defined) is kept in /etc/gshadow). 
+* **GID**=Group ID, like 0, 99, 1024.
+* MEMBERS=comma-separated list of usernames that are group members, like bready, bob.
+* **Line with info on students group**:
+* **students:x:1023:snoob,bob**
+* **Users don't need** to be **included** in **members field** when **group is primary group of user**.
+* Listing user is redundant(no change in functionality).
 ***
 ## /etc/shadow
 * 
