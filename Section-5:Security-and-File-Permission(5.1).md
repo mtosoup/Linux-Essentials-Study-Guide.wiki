@@ -217,18 +217,64 @@ Enter the new value, or press ENTER for the default
 ***
 
 ## Check for Understanding Questions
-1. 
-2.
-3.  
-4. 
-5.  
+1. Look at output of id command:
+<pre>$ <strong>id bob</strong>
+uid=1000(bob) gid=1000(bob) groups=1000(bob),4(adm),5(tty),10(uucp),20(dialout),27(sudo),46(plugdev)</pre>
+* Which files are UID and GID and Groups stored?
+* Which file is user password stored?
+2. What is default cryptography for local password storage on Linux system?
+3. What type of account would have a UID less than 1000?  
+4. What can you do to get list of active logins in your system and count them?
+5. We got results of info about user bob using grep.
+$ grep bob /etc/passwd
+bob:x:1000:1000:Bob Noob,33 Reems Rd,555.555.5555,:/home/bob:/bin/ksh
+* Fill in info using output about user bob.
+* Username-      Password-          UID-      Primary GID-        GECOS-         Home Directory-             Shell-
 ***
 ## Exploring Exercises
-1. 
-2.
-3.  
-4. 
-5.
-6. 
-7.  
+1. Compare last to w and who. Give details missing from each command compared to each other.
+2. Issue commands who andw -his.
+* What info is excluded from output of w command with "no header"(-h) and 'short"(-s) options?
+* Tell info added in output of w command with "ip address"(-i) option?
+3. What file keeps one-way password hash for user? 
+4. What file has list of groups that a user account is a member? Use logic to obtain a list of groups that a user account is a member?
+5. What files are not readable by regular, unprivileged users by default?
+6. Change current user's login shell to Korn Shell(/usr/bin/ksh) in non-interactive mode?
+7. Explain reason of root user home directory not being in /home directory. 
 ***
+
+## Check for Understanding Answers
+1. Look at output of id command:
+<pre>$ <strong>id bob</strong>
+uid=1000(bob) gid=1000(bob) groups=1000(bob),4(adm),5(tty),10(uucp),20(dialout),27(sudo),46(plugdev)</pre>
+* Which files are UID and GID and Groups stored?
+* **UID/GID-/etc/passwd**   **Groups-/etc/group**
+* Which file is user password stored?
+* **hashed user password-/etc/shadow**
+2. What is default cryptography for local password storage on Linux system? **one-way hash **
+3. What type of account would have a UID less than 1000? **Generally system accounts **
+4. What can you do to get list of active logins in your system and count them?
+* **w command **
+5. We got results of info about user bob using grep.
+$ grep bob /etc/passwd
+bob:x:1000:1000:Bob Noob,33 Reems Rd,555.555.5555,:/home/bob:/bin/ksh
+* Fill in info using output about user bob.
+* **Username-bob Password-x   UID-1000  Primary GID-1000  GECOS-Bob Noob,33 Reems Rd,555.555.5555 Home Directory-/home/bob  Shell-/bin/ksh**
+***
+## Exploring Answers
+1. Compare last to w and who. Give details missing from each command compared to each other.
+* **w and who list current users logged in system. last lists users that have disconnected. w lists system usage, who doesn't list usage.**
+2. Issue commands who and w -his.
+* What info is excluded from output of w command with "no header"(-h) and 'short"(-s) options?
+* **header not printed(useful for parsing), login time and select CPU info not listed.**
+* Tell info added in output of w command with "ip address"(-i) option?
+* **Prints IP address**. w option better matches output of last command.
+3. What file keeps one-way password hash for user? **/etc/shadow**
+4. What file has list of groups that a user account is a member? Use logic to obtain a list of groups that a user account is a member?
+* **/etc/group** has CSV list of usernames in **last field, "members", **of any line for group. 
+* **Line** in **/etc/group** file where **user listed in "members"** means **user is member of group**(with correctly formatted CSV).
+* user's **primary group membership** in **/etc/passwd** will have **matching entry** in **/etc/group** for **group name and GID**.
+5. What files are not readable by regular, unprivileged users by default? **/etc/shadow /etc/sudoers**
+6. Change current user's login shell to Korn Shell(/usr/bin/ksh) in non-interactive mode? **$ chsh -s /usr/bin/ksh**
+7. Explain reason of root user home directory not being in /home directory. 
+* root needed to troubleshoot and fix errors including file system issues of /home directory. root should be functional even when /home is not available.
