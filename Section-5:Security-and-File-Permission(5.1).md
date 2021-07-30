@@ -187,7 +187,33 @@ Enter the new value, or press ENTER for the default
 * Listing user is redundant(no change in functionality).
 ***
 ## /etc/shadow
-* 
+* Table lists attributes kept in /etc/shadow(called "shadow file"). Fields delimited by (:).
+* **Syntax for line in file**:
+* **USERNAME:PASSWORD:LASTCHANGE:MINAGE:MAXAGE:WARN:INACTIVE:EXPDATE**
+* **USERNAME**=username(same as /etc/passwd), like root, user, bob.
+* **PASSWORD**=one-way hash of password, with preceding salt. Example: !!,  !$1$01234567$ABC..., $6$0123456789ABCDEF$012... .
+* **LASTCHANGE**=last password change date in days since "epoch", like 17909.
+* **MINAGE**=minimum password age in days
+* **MAXAGE**=maximum password age in days
+* **WARN**=warning period before password expiration, in days
+* **INACTIVE**=maximum password age past expiration, in days
+* **EXPDATE**=password expiration date, in days since "epoch".
+* **Sample entry from /etc/shadow. INACTIVE/EXPDATE not defined**:
+<pre>bob:$6$nP532JDDogQYZF8I$bjFNh9eT1xpb9/n6pmjlIwgu7hGjH/eytSdttbmVv0MlyTMFgBIXESFNUmTo9EGxxH1OT1HGQzR0so4n1npbE0:18064:0:99999:7:::</pre>
+* "epoch" of POSIX system is midnight (0000), Universal Coordinate Time (UTC), on Thursday, January 1st, 1970. 
+* Majority of POSIX dates/times are in seconds since "epoch", or in the case of /etc/shadow, days since "epoch".
+* One-way hash makes sure password not stored in clear-text. Turn password into hash but(ideally) not possible to turn hash into password.
+* Brute force method needed to hash all combos of password, until one matches.
+* Linux systems alleviate issue of cracked password hash by using random "salt" on each password hash for user.
+* Hash for user password on one system will normally not match another system even if password is the same.
+* **Password might have various forms in /etc/shadow**:
+* **!!**="disabled" account(no authentication possible), no hash stored.
+* **!1234567$ABC…**​="disabled" account(because of initial exclamation mark), with prior hash function,hash salt/hash string stored.
+* **123456789ABC12…**​="enabled" account, with hash function, hash salt/hash string are preceded and delimited by $. Hash salt must be 8-16 characters.
+* **Examples of three most common**:
+* **$1$01234567$ABC…​**=hash function of MD5 (1), with example hash length of eight.
+* **$5$01234567ABCD12…**​=hash function of SHA256 (5), with example hash of twelve.
+* **$6$1234567ABCD12…​ **=hash function of SHA512 (5), with example hash of twelve.
 ***
 
 ## Check for Understanding Questions
