@@ -58,7 +58,18 @@
 * Fedora distros user for Apache Web server has UID/GID 48, a system account, even with home directory(normally at /usr/share/httpd or /var/www/html).
 ***
 ## Login Shells and Home Directories
-* 
+* User can **change login shell** with **chsh** command.
+* Command **runs in interactive mode **by default and shows **prompt asking for which shell to use**.
+* Use **Full path to shell binary**:
+<pre>$ <strong>chsh</strong>
+
+Changing the login shell for bob
+Enter the new value, or press ENTER for the default
+	Login Shell [/bin/bash]: /usr/bin/zsh</pre>
+* **Add -s to chsh followed by path to binary for non-interactive mode**:
+* **$ chsh -s /usr/bin/zsh**
+* **Majority of accounts** have **home directory** which is normally only location where user has **write access**(not file system areas).
+* **Accounts might** be **configured w/out write access** to own home directory **for security purposes**.
 ***
 ## Getting Info on Users
 * 
