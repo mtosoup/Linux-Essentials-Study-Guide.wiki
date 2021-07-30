@@ -1,7 +1,9 @@
 # [Security and Identity User Types](https://learning.lpi.org/en/learning-materials/010-160/5/5.1/5.1_01/)
 
 ## Intro
-* 
+* Security is designed based on Unix access controls.
+* Modern LDEs and interfaces make creating and managing users easier.
+* Assignment of access controls are frequently automatic on user login.
 ***
 ## Accounts
 * 
