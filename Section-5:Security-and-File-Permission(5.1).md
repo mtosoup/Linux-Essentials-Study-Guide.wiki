@@ -114,7 +114,24 @@ bob      pts/3     04:28    1:14m  0.04s  0.04s -bash</pre>
 * Commands w and who have more options for listing info.
 ***
 ## Switch Users and Expand Privilege
-* 
+* Commands for **privilege escalation** are **su and sudo**. Always use su - to switch to superuser.
+* su raises privileges to root, default user if no username. 
+* Not good practice to switch to another user with su: users should login from another system, over network, or physical console or terminal on system.
+<pre>bob ~$ <strong>su -</strong>
+Password:
+root ~#</pre>
+* Enter superuser(root) password for **superuser shell**(**# at end of command prompt**).
+* Password sharing is security risk, so little need for su command in modern Linux system.
+* **$** symbol terminates prompt for **non-privileged user shell**.
+* **Regular user session compromise leads to possible superuser password capture. Reason for "Switch User Do" (or "Superuser Do")**:
+<pre>$ <strong>cat /sys/devices/virtual/dmi/id/board_serial</strong>
+cat: /sys/devices/virtual/dmi/id/board_serial: Permission denied
+
+$ <strong>sudo cat /sys/devices/virtual/dmi/id/board_serial</strong>
+[sudo] password for bob:
+/6789ABC/</pre>
+* User tries to look up serial number of system board but permission is denied(info marked privileged).
+* sudo lets user enter own password to verify. If authorized in sudoers configuration to run command with privilege, with options allowed, it works.
 ***
 ## Access Control Files
 * 
