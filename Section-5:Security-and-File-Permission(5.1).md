@@ -49,7 +49,13 @@
 * System account with valid login shell=security issue.
 ***
 ## Service Accounts
-* 
+*** Made when services are installed and configured**. Used for facilities, programs, and services not run by superuser.
+* Location of **home directories** **not usually** in **/home**, if defined(service accounts more likely to have one), and no valid login shell.
+* Service and system accounts differ on UID/GID.
+* System account=UID/GID < 100(2 digit) or < 500-1000(3 digit)
+* Service account=UID/GID > 1000(4+ digit), not "standard"/"regular" user account, account for services, with UID/GID > 1000(4+ digits)
+* Distros exist with pre-reserved service accounts with UID<100, could be considered system accounts too.
+* Fedora distros user for Apache Web server has UID/GID 48, a system account, even with home directory(normally at /usr/share/httpd or /var/www/html).
 ***
 ## Login Shells and Home Directories
 * 
