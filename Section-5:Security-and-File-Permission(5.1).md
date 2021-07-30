@@ -27,7 +27,14 @@
 * **/root**= **superuser home directory** accessible by root user only.
 ***
 ## Standard User
-* 
+* User account signals "regular" (**unprivileged**) or standard user account.
+* Regular user accounts contain certain properties with particular exceptions:
+    1. **1000**(4 digits) **starting number** for **UIDs**. **Old systems** might use **500** to start.
+    2. **Home directory** normally **subdirectory of /home ** based on configuration.
+    3. **Login shell**. **Bourne Again Shell(/bin/bash)** is normally **default**. 
+* W/out valid shell user can't open interactive shell.
+* /sbin/nologin used frequently as invalid shell.
+* Above done on purpose if user won't have console or SSH access, for example, Secure FTP(sftp)access only.
 ***
 ## System Accounts
 * 
