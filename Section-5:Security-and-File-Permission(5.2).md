@@ -23,8 +23,8 @@
 
 ##File /etc/group
 * Has list of groups, each on own line: **developer:x:1002:**
-* Group Name=name of group
-* Group Password=x for shadow passwords if no encrypted password of group
+* **Group Name**=name of group
+* **Group Password**=x for shadow passwords if no encrypted password of group
 * **GID**=ID number of group in system
 * **Member list**=list of users in group(comma-separated), except if this is user's primary group
 ***
@@ -44,7 +44,12 @@
 ***
  
 ##File /etc/gshadow
-*  
+* Readable by root or root privileged user. Keeps encrypted passwords of groups, each on own line: 
+<pre>developer:$6$7QUIhUX1WdO6$H7kOYgsboLkDseFHpk04lwAtweSUQHipoxIgo83QNDxYtYwgmZTCU0qSCuCkErmyR263rvHiLctZVDR7Ya9Ai1::</pre>
+* **Group Name**=name of group
+* **Encrypted password**=encrypted password for group(used when non-group member wants to join group using newgrp command. **Password starting with !=no group access with newgrp**).
+* **Group Administrators**=comma-separated list of group administrators(change group password and **add/remove group members using gpasswd** command).
+* **Group members**= list of group members(comma-delimited)
 ***
 
 ##Adding and Deleting User Accounts
