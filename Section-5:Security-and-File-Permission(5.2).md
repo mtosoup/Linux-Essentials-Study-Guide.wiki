@@ -12,7 +12,13 @@
 ***
  
 ##File /etc/passwd
-*  
+* Has list of users, each on own line: **frank:x:1001:1001::/home/frank:/bin/bash**
+* Username=login name
+* Password=x for shadow passwords if no encrypted password
+* **UID**=ID number of user in system
+* **GID**=primary group number of user in system
+* **GECOS**(optional)=adds more info on user(like Full Name). May use comma-separated entries.
+* Shell=absolute path of program automatically started on user login (example:/bin/bash).
 ***
 
 ##File /etc/group
