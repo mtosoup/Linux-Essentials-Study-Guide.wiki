@@ -51,12 +51,37 @@
 * **Group Administrators**=comma-separated list of group administrators(change group password and **add/remove group members using gpasswd** command).
 * **Group members**= list of group members(comma-delimited)
 ***
-
 ##Adding and Deleting User Accounts
-*  
-***
-##Skeleton Directory
-* 
+* Add **new user account** with **useradd** command. **Delete user account** with **userdel** command.
+* **Create user account called Bob with default setting**: **# useradd bob**
+* **Set password with passwd**:
+<pre># <strong>passwd bob</strong>
+Changing password for user bob.
+New UNIX password:
+Retype new UNIX password:
+passwd: all authentication tokens updated successfully.</pre>
+* User/group info kept in password and group databases are updated for new accounts.
+* If defined, home directory of new user and primary group(same name as user account) is created.
+* Use **grep username /etc/passwd** or **cat /etc/passwd | grep username** to **view basic info** of **new user account**
+* **Important options for useradd**:
+* -c make user account with custom comments(like full name).
+* -d make user account with custom home directory.
+* -e make user account setting a date to disable account.
+* -f make user account setting number of days after password expiration during which user should update password.
+* -g make user account with a certain GID.
+* -G make user account adding it to multiple secondary groups.
+* -m make user account with own home directory.
+* -M make user account w/out own home directory.
+* -s make user account with a certain login shell
+* -u make user account with a certain UID
+* Use **id** and **groups commands** to **view info** on **UID, GID**, and **groups**:
+<pre># <strong>id bob</strong>
+uid=1000(bob) gid=1000(bob) groups=1000(bob)
+# <strong>groups bob</strong>
+bob : bob</pre>
+* **/etc/login.defs determines configuration parameters for creation of users and groups**
+* userdel deletes all entries referring to a particular user and updates info in account databases. 
+* -r removes user's home directory, contents, and mail spool. Files located elsewhere have to be manually removed: **# userdel -r bob**
 ***
  
 ##Adding and Deleting Groups
