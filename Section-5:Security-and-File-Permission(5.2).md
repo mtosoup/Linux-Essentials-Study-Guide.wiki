@@ -83,7 +83,12 @@ bob : bob</pre>
 * userdel deletes all entries referring to a particular user and updates info in account databases. 
 * -r removes user's home directory, contents, and mail spool. Files located elsewhere have to be manually removed: **# userdel -r bob**
 ***
- 
+##Skeleton Directory
+*** New home directory** has **files/folders** copied **from skeleton directory**(default /etc/skel).
+* Logical when **system administrator** wants **new users** with **same files** and **directories** in **their home**.
+* Customized files/folders need to be added to skeleton directory so they are included in home directory. 
+* **ls-Al** to see **files/folders** in **skeleton directory**. 
+***
 ##Adding and Deleting Groups
 *  
 ***
