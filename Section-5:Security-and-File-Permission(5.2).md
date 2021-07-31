@@ -22,7 +22,11 @@
 ***
 
 ##File /etc/group
-* 
+* Has list of groups, each on own line: **developer:x:1002:**
+* Group Name=name of group
+* Group Password=x for shadow passwords if no encrypted password of group
+* **GID**=ID number of group in system
+* **Member list**=list of users in group(comma-separated), except if this is user's primary group
 ***
 
 ##File /etc/shadow
