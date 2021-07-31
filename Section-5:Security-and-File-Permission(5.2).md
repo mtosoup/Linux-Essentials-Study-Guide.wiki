@@ -13,12 +13,12 @@
  
 ##File /etc/passwd
 * Has list of users, each on own line: **frank:x:1001:1001::/home/frank:/bin/bash**
-* Username=login name
-* Password=x for shadow passwords if no encrypted password
+* **Username**=login name
+* **Password**=x for shadow passwords if no encrypted password
 * **UID**=ID number of user in system
 * **GID**=primary group number of user in system
 * **GECOS**(optional)=adds more info on user(like Full Name). May use comma-separated entries.
-* Shell=absolute path of program automatically started on user login (example:/bin/bash).
+* **Shell**=absolute path of program automatically started on user login (example:/bin/bash).
 ***
 
 ##File /etc/group
@@ -30,7 +30,17 @@
 ***
 
 ##File /etc/shadow
-* 
+* Readable by root or root privileged user. Keeps encrypted passwords of users, each on own line:
+<pre>frank:$6$i9gjM4Md4MuelZCd$7jJa8Cd2bbADFH4dwtfvTvJLOYCCCBf/.jYbK1IMYx7Wh4fErXcc2xQVU2N1gb97yIYaiqH.jjJammzof2Jfr/:18029:0:99999:7:::</pre>
+* **Username**=login name
+* **Encrypted password**=encrypted password of user(!=locked account)
+* **Last password change date**=last password change date, as number of days since 1/1/1970. 0 means required change on next access.
+* **Min password age**=lowest number of days to wait before permission granted to change password again.
+* **Max password age**(optional)=highest amount of days required to pass before password change is necessary.
+* **Password warning period**=number of days before password expiration during which user warned that password change is necessary.
+* **Password inactivity period**=number of days after password expiration during which user should update password. **No update=disabled account**.
+* **Account expiration date**=Date(number of days since 1/1/1970) in which user account will be disabled. **Empty field=account never expires**.
+* **Reserved filed**=reserved for future usage.
 ***
  
 ##File /etc/gshadow
