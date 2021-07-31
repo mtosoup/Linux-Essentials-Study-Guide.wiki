@@ -90,9 +90,12 @@ bob : bob</pre>
 * **ls-Al** to see **files/folders** in **skeleton directory**. 
 ***
 ##Adding and Deleting Groups
-*  
+* Manage groups with **groupadd** or **groupdel** commands. Create new group called developer as root: **# groupadd -g 1090 developer**
+* -g makes group with specific GID.
+* **Delete developer group**:  **# groupdel developer**
+* When adding new user account, primary group and secondary groups must exist before using useradd command.
+* **Can't delete** group if **group is primary** of **user account**.
 ***
-
 ##passwd Command
 *  
 ***
