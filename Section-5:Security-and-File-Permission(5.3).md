@@ -104,9 +104,33 @@ Hello LPI World!</pre>
 * **-rw-rw---- 1 martian martian  765 Dec 20 21:28 text.txt**
 ***
 ##Symbolic Mode
-*  
+* First charter tells whose permissions to change: user(u), group(g), other(o), and all(a) three.
+* Next tell command what to do: grant permission(+), revoke(-), or set(=).
+* Finally, specify permission to affect: read(r), write(w), or execute(x).
+* File **text.txt with following permission set**:
+<pre>$ <strong>ls -l text.txt</strong>
+-rw-r--r-- 1 martian martian 765 Dec 20 21:25 text.txt</pre> 
+* Grant **permissions to members of group owning file** using **g+w** parameter. **Command would be**: **$ chmod g+w text.txt**
+* Check results with ls:
+<pre>$ <strong>ls -l text.txt</strong>
+-rw-rw-r-- 1 martian martian 765 Dec 20 21:25 text.txt</pre>
+* **Remove read permissions for owner of same file** using **u-r** parameter. 
+<pre>$ <strong>chmod u-r text.txt</strong>
+$ <strong>ls -l text.txt</strong>
+--w-rw-r-- 1  martian martian 765 Dec 20 21:25 text.txt</pre>
+* Set **permissions as rw- for all** using **a=rw-**:
+<pre>$ <strong>chmod a=rw- text.txt</strong>
+$ <strong>ls -l text.txt</strong>
+-rw-rw-rw- 1 martian martian 765 Dec 20 21:25 text.txt</pre>
+* Modify multiple permissions at same time using a comma(,):
+<pre>$ <strong>chmod u+rwx,g-x text.txt</strong>
+$ <strong>ls -lh text.txt</strong>
+-rwxrw-rw- 1 martian martian 765 Dec 20 21:25 text.txt</pre>
+* User(u),give(+)read,write,execute(rwx)permissions,for group(g),remove(-),execute(x) permissions.
+* **On directory chmod changes only directory's permissions**.
+* **chmod** has **recursive mode** to **change permissions** of **all files in directory and its subdirectories**. Add -R to chmod:
+* **$ chmod -R u+rwx Another_Directory/** means Recursively(-R),for user(u), give(+) read, write, and execute(rwx) permissions.
 ***
-
 ##Numeric Mode
 *  
 ***
