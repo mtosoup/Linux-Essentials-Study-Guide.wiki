@@ -185,7 +185,35 @@ $ <strong>ls -ld Another_Directory</strong>
 drwxr-xr-t 2 martian martian 4,0K Dec 20 18:46 Another_Directory</pre>
 ***
 ##Set GID
-*  
+* SGID Has octal of 2 and symbolic of s on group permissions. Can be applied to executable files or directories.
+* On executables, grants process resulting from executing file access to privileges of group who owns file.
+* With directories, SGID makes every file/directory made under it inherit group from parent directory.
+* **Files/directories with SGID bit display s to replace x on permissions for group on output ls -l**:
+<pre>$ <strong>ls -l test.sh</strong>
+-rwxr-sr-x 1 martian martian 33 Dec 11 10:36 test.sh</pre> 
+* **Add SGID permissions in symbolic mode**:
+<pre>$ <strong>chmod g+s test.sh</strong>
+$ <strong>ls -l test.sh</strong>
+-rwxr-sr-x 1 martian root     33 Dec 11 10:36 test.sh</pre> 
+* **Directory named Sample_Directory owned by user martian and group users with following permission structure**:
+<pre>$ <strong>ls -ldh Sample_Directory/</strong>
+drwxr-xr-x 2 martian users 4,0K Jan 18 17:06 Sample_Directory/</pre>
+* **Change to directory and with touch, make empty file inside**:
+<pre>$ <strong>cd Sample_Directory/</strong>
+$ <strong>touch newfile</strong>
+$ <strong>ls -lh newfile</strong>
+-rw-r--r-- 1 martian martian 0 Jan 18 17:11 newfile</pre>
+* File owned by user martian and group martian. If directory had SGID permission set, result would be different.
+* Add SGID bit to Sample_Directory and view results:
+<pre>$ <strong>sudo chmod g+s Sample_Directory/</strong>
+$ <strong>ls -ldh Sample_Directory/</strong>
+drwxr-sr-x 2 martian users 4,0K Jan 18 17:17 Sample_Directory/</pre>
+* **s on group permissions indicates SGID bit is set. Change to this directory and make empty file with touch**:
+<pre>$ <strong>cd Sample_Directory/</strong>
+$ <strong>touch emptyfile</strong>
+$ <strong>ls -lh emptyfile</strong>
+ -rw-r--r-- 1 carol users 0 Jan 18 17:20 emptyfile</pre>
+* Group who owns file is users. SGID bit made file inherit group owner of its parent directory(users).
 ***
 
 ##Set UID
