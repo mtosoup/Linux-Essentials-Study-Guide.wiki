@@ -66,14 +66,12 @@ drwxrwxr-x 2 martian martian   4096 Dec 10 17:59 Another_Directory
 2. **c(character device)**=**virtual or physical device**. Example=terminals(like /dev/ttyS0) and serial ports.
 3. **s(socket)**="conduits" **passing info** **between two programs**.
 ***
-
-##Comprehending Permissions
-*  
-***
 ##Permissions on Files
-* 
+* **r=read** and has **octal** of **4**. Permission to **open and read** file contents.
+* **w=write** and has **octal** of **2**. Permission to **edit or delete**.
+* **x=execute** and has **octal** of **1**. Can be **run as executable or script**.
+* File with **rw-** means **read, write, but no execute**.
 ***
- 
 ##Permissions on Directories
 *  
 ***
