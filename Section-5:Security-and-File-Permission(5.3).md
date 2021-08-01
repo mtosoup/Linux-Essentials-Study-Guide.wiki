@@ -34,7 +34,13 @@ total 1,2G
 ***
 
 ##What about Directories?
-* 
+* Querying **info** on **directory** with **ls -l**, displays **listing** of **directory contents**:
+<pre>$ <strong>ls -l Another_Directory/</strong>
+total 0
+-rw-r--r-- 1 carol carol 0 Dec 10 17:59 another_file.txt</pre>
+* Query **info** about **directory itself** with **ls -d**:
+<pre>$ <strong>ls -l -d Another_Directory/</strong>
+drwxrwxr-x 2 carol carol 4096 Dec 10 17:59 Another_Directory/</pre>
 ***
 
 ##Hidden Files
