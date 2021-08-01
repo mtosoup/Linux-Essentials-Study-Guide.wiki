@@ -132,7 +132,15 @@ $ <strong>ls -lh text.txt</strong>
 * **$ chmod -R u+rwx Another_Directory/** means Recursively(-R),for user(u), give(+) read, write, and execute(rwx) permissions.
 ***
 ##Numeric Mode
-*  
+* Specified as three-digit numeric value on octal notation.
+* r=4 w=2 x=1. no permission=0. rwx=7(4+2+1) r-x=5(4+0+1)
+* First of three digits on set is permissions for user(u), second for group(g), and third for other(o). rw-rw----=660 in octal:
+<pre>$ <strong>chmod 660 text.txt</strong>
+$ <strong>ls -l text.txt</strong>
+-rw-rw---- 1 martian martian 765 Dec 20 21:25 text.txt</pre> 
+* First parameter is permission of change and second parameter points to file/directory where change will occur.
+* **Numeric mode** for **changing permissions to specific value** like 640(rw- r-- ---).
+* **Symbolic mode** for a **specific value**, regardless of current permissions for file. Example: execute permission for user chmod u+x script.sh
 ***
 ##Changing File Ownership
 *  
