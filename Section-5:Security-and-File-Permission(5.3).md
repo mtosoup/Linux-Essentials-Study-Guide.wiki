@@ -173,7 +173,16 @@ carol</pre>
 * Files can have three other special permissions which can change way directory works or program runs. Specified in symbolic or numeric mode. 
 ***
 ##Sticky Bit
-*  
+* Known as **restricted deletion flag**, octal of 1 and symbolic of t within other's permissions. 
+* Applies to directories, and on Linux it stops users from removing or renaming file in directory unless they own file or directory.
+* Directories with sticky bit display t replacing the x on permissions for others on output ls -l:
+<pre>$ <strong>ls -ld Sample_Directory/</strong>
+drwxr-xr-t 2 martian martian 4096 Dec 20 18:46 Sample_Directory/</pre>  
+* Numeric mode use 4-digit notation, with first digit represents special permission. 
+* **Set sticky bit(1) for directory Another_Directory in numeric mode, with permission 755**:
+<pre>$ <strong>chmod 1755 Another_Directory</strong>
+$ <strong>ls -ld Another_Directory</strong>
+drwxr-xr-t 2 martian martian 4,0K Dec 20 18:46 Another_Directory</pre>
 ***
 ##Set GID
 *  
