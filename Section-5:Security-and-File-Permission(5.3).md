@@ -157,7 +157,17 @@ $ <strong>ls -l text.txt</strong>
 * Only root can change ownership of file owned by another user or group. 
 ***
 ##Query Groups
-*  
+* Know groups existing on system, which users are members of a group, and which groups a user belongs before changing ownership. 
+* Use **groups** and **groupmems **to **query**.  
+* View groups on system with groups:
+<pre>$ <strong>groups</strong>
+martian students cdrom sudo dip plugdev lpadmin sambashare</pre>
+* View groups of a user by adding username as parameter:
+<pre>$ <strong>groups martian</strong>
+martian : martian students cdrom sudo dip plugdev lpadmin sambashare</pre>
+* **Show users belonging to a group use groupmems**. **Parameter -g specifies group, -l list all members**:
+<pre>$ <strong>sudo groupmems -g cdrom -l</strong>
+carol</pre>
 ***
 ##Special Permissions
 *  
