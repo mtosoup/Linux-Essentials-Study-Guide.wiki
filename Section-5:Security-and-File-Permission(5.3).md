@@ -143,7 +143,18 @@ $ <strong>ls -l text.txt</strong>
 * **Symbolic mode** for a **specific value**, regardless of current permissions for file. Example: execute permission for user chmod u+x script.sh
 ***
 ##Changing File Ownership
-*  
+* chown modifies ownership of file or directory: **$ chown username:groupname filename** 
+* Check file text.txt:
+<pre>$ <strong>ls -l text.txt</strong>
+-rw-rw---- 1 martian martian 1881 Dec 10 15:57 text.txt</pre>
+* File owner is martian, and group is martian. Modify group owning file to other group, students:
+<pre>$ <strong>chown martian:students text.txt</strong>
+$ <strong>ls -l text.txt</strong>
+-rw-rw---- 1 martian students 1881 Dec 10 15:57 text.txt</pre>
+* **File owner doesn't have to belong to group who owns file**. User martian has to be member of group to transfer file's group ownership to group.
+* User/group can be omitted if you don't want to change them. Change just group owning file: **chown :students text.txt**.
+* Change just user: **chown martian text.txt** Also use **chgrp students text.txt** to change only group.
+* Only root can change ownership of file owned by another user or group. 
 ***
 ##Query Groups
 *  
