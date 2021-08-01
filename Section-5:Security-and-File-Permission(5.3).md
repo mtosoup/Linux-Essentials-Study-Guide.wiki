@@ -228,17 +228,110 @@ $ <strong>ls -lh emptyfile</strong>
 -rwsr-sr-x 1 martian martian 66 Jan 18 17:29 test.sh</pre>
 ***
 ##Check for Understanding Questions
-1. 
-2. 
-3. 
-4. 
-5. 
-6.  
+1. Make directory emptydir using mkdir emptydir. Use ls to list permissions of emptydir.  
+2. Make empty file emptyfile with touch emptyfile. Use chmod with symbolic notation, add execute permissions for owner of emptyfile, and remove write and execute permissions for everyone else using chmod.
+3. Name permissions for file text.txt using chmod 754 text.txt. 
+4. File test.sh is shell script with following permissions and ownership:
+* **-rwx-sr-x 1 martian root      33 Dec 12 10:45 test.sh**
+* List permissions of file owner.
+* user pluto runs script under which user's privileges?
+* With numeric notation, what should be syntax of chmod to "unset" special permission granted to file?
+5. Look at file:
+<pre>$ <strong>ls -l /dev/sdb1</strong>
+brw-rw---- 1 root disk 8, 17 Dec 21 18:51 /dev/sdb1</pre>
+* Name kind of file of sdb1. Who can write to sdb1? 
+6. Look at 4 files:
+<pre>drwxr-xr-t 2 martian martian 4,0K Dec 20 18:46 Another_Directory
+----r--r-- 1 martian martian    0 Dec 11 10:55 foo.bar
+-rw-rw-r-- 1 martian martian 1,2G Dec 20 18:22 HugeFile.zip
+drwxr-sr-x 2 martian users 4,0K Jan 18 17:26 Sample_Directory</pre>
+* Write permissions for files and directories using numeric 4 digit notation.
+* Another_Directory-       foo.bar-       Hugefile.zip-         Sample_Directory-  
 ***
 ##Exploring Exercises
-1. 
-2. 
-3. 
-4. 
-5. 
+1. On terminal: make empty file named emptyfile with touch emptyfile. Zero out permissions for file with chmod 000 emptyfile. 
+* What happens if you change permissions for emptyfile by passing only one value for chmod in numeric mode, like chmod 4 emptyfile?
+* What happens with two, like chmod 44 emptyfile?
+* What is learned about way chmod reads numerical value? 
+2. Is it possible to execute file with permissions(--x)? Why or Why not? 
+3. Look at permissions for temporary directory on Linux system, /tmp:
+<pre>$ <strong>ls -l /tmp</strong>
+drwxrwxrwt  19 root root  16K Dec 21 18:58 tmp</pre>
+* User,group, and others granted full permissions. Can regular user delete any files in directory? Why is this?
+4. File test.sh has following permissions: -rwsr-xr-x(SUID bit set). Run following commands:
+<pre>$ <strong>chmod u-x test.sh</strong>
+$ <strong>ls -l test.sh</strong>
+-rwSr-xr-x 1 martian martian 33 Dec 11 10:36 test.sh</pre>
+* What was done and what is purpose of uppercase S?
+5. Make directory called Box where all files are automatically owned by group users, and can only be deleted by user who made them.
 ***
+##Check for Understanding Answers
+1. Make directory emptydir using mkdir emptydir. Use ls to list permissions of emptydir.  **ls -l -d emptydir** or *ls -ld emptydir** 
+2. Make empty file emptyfile with touch emptyfile. Use chmod with symbolic notation, add execute permissions for owner of emptyfile, and remove write and execute permissions for everyone else using chmod.
+* **chmod u+x,go-wx emptyfile**
+3. Name permissions for file text.txt using chmod 754 text.txt. **7(4+2+1)=rwx, 5(4+0+1)=r-x, 4(4+0+0)=r--  together rwxr-xr-**-
+4. File test.sh is shell script with following permissions and ownership:
+* **-rwx-sr-x 1 martian root      33 Dec 12 10:45 test.sh**
+* List permissions of file owner.
+* Permission for owner(2nd to 4th characters in output of ls -l) are **rwx. Read, write and execute**
+* user pluto runs script under which user's privileges?
+* Root owns file(r-s permission on group). Script started by regular user will run with user's privileges.
+* With numeric notation, what should be syntax of chmod to "unset" special permission granted to file?
+* **Unset** special permissions by **passing 4th digit, 0, to chmod**. Current permissions are 755, command would be **chmod 0755**.
+5. Look at file:
+<pre>$ <strong>ls -l /dev/sdb1</strong>
+brw-rw---- 1 root disk 8, 17 Dec 21 18:51 /dev/sdb1</pre>
+* Name kind of file of sdb1. Who can write to sdb1? 
+* b is block device, normally a disk(internal/external) connected to machine. Owner(root) and any users of group disk have write permission.
+6. Look at 4 files:
+<pre>drwxr-xr-t 2 martian martian 4,0K Dec 20 18:46 Another_Directory
+----r--r-- 1 martian martian    0 Dec 11 10:55 foo.bar
+-rw-rw-r-- 1 martian martian 1,2G Dec 20 18:22 HugeFile.zip
+drwxr-sr-x 2 martian users 4,0K Jan 18 17:26 Sample_Directory</pre>
+* Write permissions for files and directories using numeric 4 digit notation.
+* Another_Directory-1755   foo.bar-0044     Hugefile.zip-0664      Sample_Directory-2755  
+***
+##Exploring Answers
+1. On terminal: make empty file named emptyfile with touch emptyfile. Zero out permissions for file with chmod 000 emptyfile. 
+<pre>---------- 1 carol carol    0 Dec 11 10:55 emptyfile</pre>
+* What happens if you change permissions for emptyfile by passing only one value for chmod in numeric mode, like chmod 4 emptyfile?
+<pre>$ <strong>chmod 4 emptyfile</strong>
+$ <strong>ls -l emptyfile</strong>
+-------r-- 1 martian martian 0 Dec 11 10:55 emptyfile</pre>
+* What happens with two, like chmod 44 emptyfile?
+<pre>$ <strong>chmod 44 emptyfile</strong>
+$ <strong>ls -l emptyfile</strong>
+----r--r-- 1 carol carol 0 Dec 11 10:55 emptyfile</pre>
+* What is learned about way chmod reads numerical value? 
+* **Conclude chmod reads files backwards from least important to most important**.
+2. Is it possible to execute file with permissions(--x)? Why or Why not? 
+* W/out read permission system can't open file and read contents to execute. Can't execute file w/out read permission.
+3. Look at permissions for temporary directory on Linux system, /tmp:
+<pre>$ <strong>ls -l /tmp</strong>
+drwxrwxrwt  19 root root  16K Dec 21 18:58 tmp</pre>
+* User,group, and others granted full permissions. Can regular user delete any files in directory? Why is this?
+* Any user can write to /tmp. **sticky bit** is set with **t** on permissions of others. **Users can delete only the file they made in /tmp**.
+4. File test.sh has following permissions: -rwsr-xr-x(SUID bit set). Run following commands:
+<pre>$ <strong>chmod u-x test.sh</strong>
+$ <strong>ls -l test.sh</strong>
+-rwSr-xr-x 1 martian martian 33 Dec 11 10:36 test.sh</pre>
+* What was done and what is purpose of uppercase S?
+* Execution permissions for user who owns file are removed. s(or t) replaces x on output ls-l. 
+* System needs method to display if user has execution permission or not. System changes case of special character.
+* s on first group of permissions means owner(user) of file has execute permissions and SUID bit is set. 
+* S means owner(user) of file lacks(-) execute permissions and SUID bit is set.
+* Same for SGID. 
+* s on second group means owner(group) of file has execute permissions and SGID bit is set.
+* S means owner(group) of file lacks(-) execute permissions and SGID bit is set.
+* Applies to sticky bit(t) in third group of permissions.
+* t means sticky bit set and others have execute permissions.
+* T means sticky bit set and others don't have execute permissions.
+5. Make directory called Box where all files are automatically owned by group users, and can only be deleted by user who made them.
+* Create directory **$ mkdir Box**
+* Use symbolic mode:
+<pre>$ <strong>chown :users Box/</strong>
+$ <strong>chmod g+wxs Box/</strong></pre>
+* User not belong to group users will have to use sudo before commands above to do change as root.
+* Only user who made file can delete file. **$ chmod o+t Box/**
+* Permissions on directory Box: **drwxrwsr-t 2 martian users  4,0K Jan 18 19:09 Box**
+* Specify SGID and sticky bit with one chmod command: **$ chmod g+wxs,o+t Box/**
