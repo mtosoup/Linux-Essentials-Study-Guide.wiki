@@ -78,9 +78,9 @@ drwxrwxr-x 2 martian martian   4096 Dec 10 17:59 Another_Directory
 * **x=execute** and has **octal** of **1**. Permission to **enter directory, not list its files**(r permission required for that).
 * **Directory called Another_Directory with following permissions**:
 <pre>$ <strong>ls -ld Another_Directory/</strong>
-d--xr-xr-x 2 carol carol 4,0K Dec 20 18:46 Another_Directory</pre>
+d--xr-xr-x 2 martian martian 4,0K Dec 20 18:46 Another_Directory</pre>
 * **Inside directory exist a shell script named hello.sh with following permission**:
-<pre>-rwxr-xr-x 1 carol carol 33 Dec 20 18:46 hello.sh</pre
+<pre>-rwxr-xr-x 1 martian martian 33 Dec 20 18:46 hello.sh</pre
 * You are user martian and try to list contents of Another_Directory, an error message appears, because you lack read permission on directory:
 <pre>$ <strong>ls -l Another_Directory/</strong>
 ls: cannot open directory 'Another_Directory/': Permission denied</pre>
@@ -92,9 +92,16 @@ Hello LPI World!</pre>
 * If false, system sees if current user is part of group owning file, if true, second set of permissions only.
 * For anything else, system applies third set of permissions.
 ***
-
 ##Changing File Permissions
-*  
+* **chmod** used to **modify file permissions**, takes **minimum** of **two parameters**:
+* **First** parameter **states permissions to modify**.
+* **Second** points to **file or directory where change will be made**.
+* Permissions to modify explained in two ways("modes").
+* **symbolic mode** gives **precise control**, letting you **add or remove single permission** w/out modifying others on set.
+* **numeric mode** lets you set **all permission values at once**.
+* Modes give sane end results:
+* **$ chmod ug+rw-x, o-rwx text.txt**  and **$ chmod 660 text.txt** create same output:
+* **-rw-rw---- 1 martian martian  765 Dec 20 21:28 text.txt**
 ***
 ##Symbolic Mode
 *  
