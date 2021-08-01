@@ -57,7 +57,14 @@ drwxrwxr-x 2 martian martian   4096 Dec 10 17:59 Another_Directory
 * **Each directory has . and .. directories**.
 ***
 ##Filetypes
-*  
+* **Three most common file types**:  
+1.**-**(normal file)=can have **any kind of data**. Files can be changed, moved, copied, and deleted.
+2.**d**(directory)=**has** other **files/directories** and **aids in file system organization**. Directories are special files.
+3.**l(soft link)**=**pointer **to **another file/directory** elsewhere in **filesystem**.
+* **Three other types of significance**:
+1. **b(block device)**=**virtual or physical device**, normally disks or other storage devices. Example=first system hard disk(**/dev/sda**)
+2. **c(character device)**=**virtual or physical device**. Example=terminals(like /dev/ttyS0) and serial ports.
+3. **s(socket)**="conduits" **passing info** **between two programs**.
 ***
 
 ##Comprehending Permissions
