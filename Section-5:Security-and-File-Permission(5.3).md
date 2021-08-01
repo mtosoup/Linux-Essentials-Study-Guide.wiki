@@ -73,7 +73,24 @@ drwxrwxr-x 2 martian martian   4096 Dec 10 17:59 Another_Directory
 * File with **rw-** means **read, write, but no execute**.
 ***
 ##Permissions on Directories
-*  
+* **r=read** and has **octal** of **4**. Permission to **read directory's contents, like filenames**. Doesn't imply permission to read files.
+* **w=write** and has **octal** of **2**. Permission to **make or delete files in directory, or change names, permissions, and owners**. With write permission on directory, user can modify any permissions of any file in directory, even w/out permissions on file or file being owned by another user.
+* **x=execute** and has **octal** of **1**. Permission to **enter directory, not list its files**(r permission required for that).
+* **Directory called Another_Directory with following permissions**:
+<pre>$ <strong>ls -ld Another_Directory/</strong>
+d--xr-xr-x 2 carol carol 4,0K Dec 20 18:46 Another_Directory</pre>
+* **Inside directory exist a shell script named hello.sh with following permission**:
+<pre>-rwxr-xr-x 1 carol carol 33 Dec 20 18:46 hello.sh</pre
+* You are user martian and try to list contents of Another_Directory, an error message appears, because you lack read permission on directory:
+<pre>$ <strong>ls -l Another_Directory/</strong>
+ls: cannot open directory 'Another_Directory/': Permission denied</pre>
+* User martian has execute permissions, which means he can enter directory. User martian can access files in directory with correct permissions.
+* User has full permissions for script hello.sh, he can run script, even if he can't read contents of directory. Only complete filename is needed.
+<pre>$ <strong>sh Another_Directory/hello.sh</strong>
+Hello LPI World!</pre>
+* System sees if current user owns file, if true it applies first set of permissions only.
+* If false, system sees if current user is part of group owning file, if true, second set of permissions only.
+* For anything else, system applies third set of permissions.
 ***
 
 ##Changing File Permissions
