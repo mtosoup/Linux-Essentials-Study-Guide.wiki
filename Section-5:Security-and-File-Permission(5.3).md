@@ -215,9 +215,17 @@ $ <strong>ls -lh emptyfile</strong>
  -rw-r--r-- 1 carol users 0 Jan 18 17:20 emptyfile</pre>
 * Group who owns file is users. SGID bit made file inherit group owner of its parent directory(users).
 ***
-
 ##Set UID
-*  
+* Has octal of 4 and symbolic mode of s. Applies to files and its behavior is similar to SGID bit. 
+* Process runs with privileges of user who owns file.
+* **s replaces x on permissions for user on output of ls -l**: 
+<pre>$ <strong>ls -ld test.sh</strong>
+-rwsr-xr-x 1 martian martian 33 Dec 11 10:36 test.sh</pre>
+* Combine special permissions by adding them together. Set SGID(value 2) and SUID(value 4) in numeric mode for script test.sh with permission 755:
+<pre>$ <strong>chmod 6755 test.sh</strong></pre>
+* Result:
+<pre>$ <strong>ls -lh test.sh</strong>
+-rwsr-sr-x 1 martian martian 66 Jan 18 17:29 test.sh</pre>
 ***
 ##Check for Understanding Questions
 1. 
