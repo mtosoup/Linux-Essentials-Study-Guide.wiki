@@ -42,11 +42,20 @@ total 0
 <pre>$ <strong>ls -l -d Another_Directory/</strong>
 drwxrwxr-x 2 carol carol 4096 Dec 10 17:59 Another_Directory/</pre>
 ***
-
 ##Hidden Files
-* 
+* Files beginning with (.) are hidden. **Display  hidden files** with * -a parameter on ls:
+<pre>$ <strong>ls -l -a</strong>
+total 544
+drwxrwxr-x 3 martian martian   4096 Dec 10 16:01 .
+drwxrwxr-x 4 martian martian   4096 Dec 10 15:56 ..
+drwxrwxr-x 2 martian martian   4096 Dec 10 17:59 Another_Directory
+-rw------- 1 martian martian 539663 Dec 10 10:43 picture.jpg
+-rw-rw-r-- 1 martian martian   1881 Dec 10 15:57 text.txt
+-rw-r--r-- 1 martian martian      0 Dec 10 16:01 .thisIsHidden</pre>
+* File .thisIsHidden starts with . so it's hidden.
+* **.** = **pointer** to **current directory**. **..** = **pointer** to **parent directory**.
+* **Each directory has . and .. directories**.
 ***
- 
 ##Filetypes
 *  
 ***
