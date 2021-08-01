@@ -170,7 +170,7 @@ martian : martian students cdrom sudo dip plugdev lpadmin sambashare</pre>
 carol</pre>
 ***
 ##Special Permissions
-*  
+* Files can have three other special permissions which can change way directory works or program runs. Specified in symbolic or numeric mode. 
 ***
 ##Sticky Bit
 *  
