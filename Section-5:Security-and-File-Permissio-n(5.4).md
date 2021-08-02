@@ -37,15 +37,31 @@ drwxrwxrwt 16 root root 4,0K Jun  7 09:15 /var/tmp/</pre>
 * **Two link types on Linux system**: 
 1. **Symbolic links(soft links)**-points to path of another file. If file is deleted, the link exists but is useless.
 2. **Hard links**-Like second name of original file not duplicates. They are additional entries to file system pointing to same place(inode) on disk.
-* inode=data structure that stores attributes for object(file or directory) o
+* inode=data structure that stores attributes(filename, permissions, and ownership) for object(file or directory) on filesystem.
 ***
-
 ##Working with Hard Links
-*  
+1. Making Hard Links
+*  Command to make hard link is ln: **$ ln TARGET LINK_NAME** 
+* TARGET must already exist and if target isn't on current directory, or if you want to make the link elsewhere, specify full path to it.
+* **$ ln target.txt /home/bob/Documents/hardlink** makes file hardlink on directory /home/bob/Documents/, linked to file target.txt on current directory.
+* Link with same name created if last parameter(LINK_NAME) is left out.
+2. Managing Hard Links
+* All hard link names are equal and can refer to a file. Changing contents of one link will change content of other links.
+* Delete one of names doesn't erase all names.
+* Only entry is deleted but data is not erased. View this by using -i parameter with ls:
+<pre>$ <strong>ls -li</strong>
+total 224
+3806696 -r--r--r-- 2 bob bob 111702 Jun  7 10:13 hardlink
+3806696 -r--r--r-- 2 bob bob 111702 Jun  7 10:13 target.txt</pre>
+* Number before permissions is inode number. Each hard link pointing to file increases link count(number after permissions) of file.
+* Default link count of file is 1 and 2 for directories. Only make hard links to files. Link and target must be in same file system.
+3. Moving and Removing Hard Links
+* **Hard links** can be **deleted with rm** and **renamed or moved** in filesystem with **mv**.
+* Hard link moved freely since it points to same inode of target.
 ***
 ##Symbolic links
 * 
-***
+
  
 ##Check for Understanding Questions
 1. 
