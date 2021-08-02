@@ -19,9 +19,18 @@
 * Programs requiring more than one run-time file might make subdirectories here. Location **needs** to be **cleared** during **system boot-up**.
 * Purpose of directory **was served by /var/run**, and on some systems **/var/run may be symbolic link to /run**.
 ***
-
 ##Permissions on temp files
-* 
+* System-wide temp directories on multiuser system produces challenges in regards to access permission.
+* **Special permission** named **stick bit** applies to directories and files. Linux **kernel ignores sticky bit** when **applied to files**.
+* When special bit is set for directory, it stops users from removing or renaming file in that directory unless they own file.
+* The sticky bit set to t replaces x on permission for others in output for ls -l. View permissions for /tmp and /var/tmp directories:
+<pre>$ <strong>ls -ldh /tmp/ /var/tmp/</strong>
+drwxrwxrwt 25 root root 4,0K Jun  7 18:52 /tmp/
+drwxrwxrwt 16 root root 4,0K Jun  7 09:15 /var/tmp/</pre>
+* By t replacing x on permission for others, both directories have sticky bit set. 
+* *Set sticky bit on directory with chmod in numeric mode, use four-digit notation and 1 as first digit.
+*  **$ chmod 1755 temp** sets sticky bit for directory temp and permissions as rwxr-xr-t.
+* Use parameter **t with symbolic mode**. **+t sets** sticky bit and **-t disables** sticky bit. **$ chmod +t temp**
 ***
  
 ##Understanding Links
