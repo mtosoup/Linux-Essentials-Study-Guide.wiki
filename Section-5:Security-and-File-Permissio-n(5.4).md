@@ -92,18 +92,135 @@ $ <strong>less ../softlink</strong>
 <pre>$ <strong>ls -lh</strong>
 total 112K
 lrwxrwxrwx 1 bob bob   40 Jun  7 19:34 softlink -&gt; /home/carol/Documents/original.txt</pre>
+***
 ##Check for Understanding Questions
-1. 
-2. 
-3.
-4. 
-5.   
+1. Program needs to make a one-use temp file that won't be needed again after program is closed. Where should the file be made?
+2. What temp directory needs to be cleared during boot?
+3. Name parameter for chmod in symbolic mode to enable sticky bit on directory?
+4. A file called document.txt on directory /home/bob/Documents exist. Name command to make symbolic link to it called text.txt on current directory?
+5. Elaborate on how hard link to a file and copy of this file differ.  
 ***
-
 ##Exploring Exercises
-1. 
-2. 
-3.
-4. 
-5.  
+1. Inside directory create file recipes.txt. In directory, make a hard link to file, named receitas.txt, and symbolic link to this named rezepte.txt.
+<pre>$ <strong>touch recipes.txt</strong>
+$ <strong>ln recipes.txt receitas.txt</strong>
+$ <strong>ln -s recipes.txt rezepte.txt</strong></pre>
+* Directory contents should look like this:
+<pre>$ <strong>ls -lhi</strong>
+total 160K
+5388833 -rw-r--r-- 4 bob bob 77K jun 17 17:25 receitas.txt
+5388833 -rw-r--r-- 4 bob bob 77K jun 17 17:25 recipes.txt
+5388837 lrwxrwxrwx 1 bob bob  12 jun 24 10:12 rezepte.txt -&gt; receitas.txt</pre>
+* As a hard link, receitas.txt points to same inode of recipes.txt. What happens to soft link rezepte.txt if name receitas is deleted? Why?
+2. A flash drive plugged into system, and mounted on /media/youruser/FlashA. In home directory create a link named schematics.pdf, pointing to esquema.pdf in root directory of flash drive. Type command: **$ ln /media/youruser/FlashA/esquema.pdf ~/schematics.pdf**
+* What happens and why?
+3. Look at output of ls -lah:
+<pre>$ <strong>ls -lah</strong>
+total 3,1M
+drwxr-xr-x 2 bob bob 4,0K jun 17 17:27 .
+drwxr-xr-x 5 bob bob 4,0K jun 17 17:29 ..
+-rw-rw-r-- 1 bob bob 2,8M jun 17 15:45 compressed.zip
+-rw-r--r-- 4 bob bob  77K jun 17 17:25 document.txt
+-rw-rw-r-- 1 bob bob 216K jun 17 17:25 image.png
+-rw-r--r-- 4 bob bob  77K jun 17 17:25 text.txt</pre>
+*Give number of links pointing to document.txt.
+* Are links soft or hard?
+* Pass parameter to ls to view inode of each file occupies.
+4. In ~/Documents you have file called clients.txt with client names and directory called somedir. Inside somedir there's a different file called clients.txt with other names. **Replicate structure with following commands**:
+<pre>$ <strong>cd ~/Documents</strong>
+$ <strong>echo "Joh, Micel, Bob" &gt; clients.txt</strong>
+$ <strong>mkdir somedir</strong>
+$ <strong>echo "Boll, Eukl, Larl" &gt; somedir/clients.txt</strong></pre>
+* Make link in somedir called partners.txt pointing to this file:
+<pre>$ <strong>cd somedir/</strong>
+$ <strong>ln -s clients.txt partners.txt</strong></pre>
+* Directory structure looks like:
+<pre>Documents
+|-- clients.txt
+`-- somedir
+    |-- clients.txt
+    `-- partners.txt -&gt; clients.txt</pre>
+* Move partners.txt from somedir to ~/Documents and list its contents.
+<pre>$ <strong>cd ~/Documents/</strong>
+$ <strong>mv somedir/partners.txt .</strong>
+$ <strong>less partners.txt</strong></pre>
+* Does link still work? If yes, which file will have contents listed and why?
+5. Look at files:
+<pre>-rw-r--r-- 1 bob bob 19 Jun 24 11:12 clients.txt
+lrwxrwxrwx 1 bob bob 11 Jun 24 11:13 partners.txt -&gt; clients.txt</pre>
+* Tell access permissions for partners.txt. How do you know?  
 ***
+##Check for Understanding Answers
+1. Program needs to make a one-use temp file that won't be needed again after program is closed. Where should the file be made? **/tmp**
+2. What temp directory needs to be cleared during boot? **/run or /var/run**
+3. Name parameter for chmod in symbolic mode to enable sticky bit on directory? t add permission to directory with **+t**
+4. A file called document.txt on directory /home/bob/Documents exist. Name command to make symbolic link to it called text.txt on current directory? 
+* **ln -s** creates symbolic link. Specify full path to file: **$ ln -s /home/carol/Documents/document.txt text.txt**
+5. Elaborate on how hard link to a file and copy of this file differ. 
+* Hard link is just another name for file points to same data on disk as original. Changes reflected on original. Copy is completely independent. 
+***
+##Exploring Answers
+1. Inside directory create file recipes.txt. In directory, make a hard link to file, named receitas.txt, and symbolic link to this named rezepte.txt.
+<pre>$ <strong>touch recipes.txt</strong>
+$ <strong>ln recipes.txt receitas.txt</strong>
+$ <strong>ln -s recipes.txt rezepte.txt</strong></pre>
+* Directory contents should look like this:
+<pre>$ <strong>ls -lhi</strong>
+total 160K
+5388833 -rw-r--r-- 4 bob bob 77K jun 17 17:25 receitas.txt
+5388833 -rw-r--r-- 4 bob bob 77K jun 17 17:25 recipes.txt
+5388837 lrwxrwxrwx 1 bob bob  12 jun 24 10:12 rezepte.txt -&gt; receitas.txt</pre>
+* As a hard link, receitas.txt points to same inode of recipes.txt. What happens to soft link rezepte.txt if name receitas is deleted? Why?
+* Soft link rezepte.txt won't work. Soft links point to names, not inodes, and name receitas.txt is gone, even if data is on disk under name recipes.txt.
+2. A flash drive plugged into system, and mounted on /media/youruser/FlashA. In home directory create a link named schematics.pdf, pointing to esquema.pdf in root directory of flash drive. Type command: **$ ln /media/youruser/FlashA/esquema.pdf ~/schematics.pdf**
+* What happens and why?
+* Command fails. Error message would be Invalid cross-device link: hard links can't point to target in different partition or device.
+* Only way to create link like this is using symbolic or soft link, adding -s to ln.
+3. Look at output of ls -lah:
+<pre>$ <strong>ls -lah</strong>
+total 3,1M
+drwxr-xr-x 2 bob bob 4,0K jun 17 17:27 .
+drwxr-xr-x 5 bob bob 4,0K jun 17 17:29 ..
+-rw-rw-r-- 1 bob bob 2,8M jun 17 15:45 compressed.zip
+-rw-r--r-- 4 bob bob  77K jun 17 17:25 document.txt
+-rw-rw-r-- 1 bob bob 216K jun 17 17:25 image.png
+-rw-r--r-- 4 bob bob  77K jun 17 17:25 text.txt</pre>
+*Give number of links pointing to document.txt. Total link count for file is 4 so 3 links point to file.
+* Are links soft or hard? Hard links
+* Pass parameter to ls to view inode of each file occupies. Parameter is -i. Inode seen as first column in output of ls:
+<pre>$ <strong>ls -lahi</strong>
+total 3,1M
+5388773 drwxr-xr-x 2 rigues rigues 4,0K jun 17 17:27 .
+5245554 drwxr-xr-x 5 rigues rigues 4,0K jun 17 17:29 ..
+5388840 -rw-rw-r-- 1 rigues rigues 2,8M jun 17 15:45 compressed.zip
+5388833 -rw-r--r-- 4 rigues rigues  77K jun 17 17:25 document.txt
+5388837 -rw-rw-r-- 1 rigues rigues 216K jun 17 17:25 image.png
+5388833 -rw-r--r-- 4 rigues rigues  77K jun 17 17:25 text.txt</pre>
+4. In ~/Documents you have file called clients.txt with client names and directory called somedir. Inside somedir there's a different file called clients.txt with other names. **Replicate structure with following commands**:
+<pre>$ <strong>cd ~/Documents</strong>
+$ <strong>echo "Joh, Micel, Bob" &gt; clients.txt</strong>
+$ <strong>mkdir somedir</strong>
+$ <strong>echo "Boll, Eukl, Larl" &gt; somedir/clients.txt</strong></pre>
+* Make link in somedir called partners.txt pointing to this file:
+<pre>$ <strong>cd somedir/</strong>
+$ <strong>ln -s clients.txt partners.txt</strong></pre>
+* Directory structure looks like:
+<pre>Documents
+|-- clients.txt
+`-- somedir
+    |-- clients.txt
+    `-- partners.txt -&gt; clients.txt</pre>
+* Move partners.txt from somedir to ~/Documents and list its contents.
+<pre>$ <strong>cd ~/Documents/</strong>
+$ <strong>mv somedir/partners.txt .</strong>
+$ <strong>less partners.txt</strong></pre>
+* Does link still work? If yes, which file will have contents listed and why?
+* Link works and file listed wil be one in ~/Documents, with names Joh, Micel, Bob.
+* Since full path to target clients.txt when making soft link partners.txt, target location will be interpreted as relative to location of link.
+* Linked moved to ~/Documents/somedir to ~/Documents should stop working, since target was not in same directory as link.
+* There is a file called clients.txt on ~/Documents, so link points to this file, instead of original target inside ~/somedir. 
+* Always specify full path to target when making symbolic link.
+5. Look at files:
+<pre>-rw-r--r-- 1 bob bob 19 Jun 24 11:12 clients.txt
+lrwxrwxrwx 1 bob bob 11 Jun 24 11:13 partners.txt -&gt; clients.txt</pre>
+* Tell access permissions for partners.txt. How do you know?  rw-r-r, link inherits same access permissions as target.
