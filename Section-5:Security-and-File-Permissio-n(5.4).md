@@ -60,9 +60,38 @@ total 224
 * Hard link moved freely since it points to same inode of target.
 ***
 ##Symbolic links
-* 
-
- 
+1. Making Symbolic Links
+* Create symbolic link with ln and -s parameter: **$ ln -s target.txt /home/bob/Documents/softlink**
+* Makes file softlink in directory /home/bob/Documents/, pointing to file target.txt in current directory.
+* Omit link name to create link with same name as target in current directory.
+2. Managing Symbolic Links
+*  Point to another path in filesystem. Make soft links to files and directories, even on different partitions. **Symbolic link on output with ls**:
+<pre>$ <strong>ls -lh</strong>
+total 112K
+-rw-r--r-- 1 bob bob 110K Jun  7 10:13 target.txt
+lrwxrwxrwx 1 bob bob   12 Jun  7 10:14 softlink -&gt; target.txt</pre>
+* First character is l, showing symbolic link. Following filename we view name of target the link points to, which is target.txt. 
+* With files/directory listings, soft links always show permissions rwx for user, group, and others, but **access permissions are same as target**.
+3. Moving and Removing Symbolic Links
+* Removed with rm and moved or renamed with mv. Be careful when making them to avoid "breaking" link if ti's moved from original location.
+* Unless a path is fully specified, location of target is understood as relative to location of link. 
+* May make problems if link, or file it points to, is moved.
+* File called original.txt in current directory and we want to create symbolic link named softlink: **$ ln -s original.txt softlink**
+* **View output with ls**:
+<pre>$ <strong>ls -lh</strong>
+total 112K
+-r--r--r-- 1 bob bob 110K Jun  7 10:13 original.txt
+lrwxrwxrwx 1 bob bob   12 Jun  7 19:23 softlink -&gt; original.txt</pre>
+* Soft link points to(->) original.txt. Now **move link to parent directory and try to show its contents using command less**:
+<pre>$ <strong>mv softlink ../</strong>
+$ <strong>less ../softlink</strong>
+../softlink: No such file or directory</pre>
+* Path to orignal.txt wasn't specified, system assumes that it's in same directory as link. When this is not true, link stops working.
+* Prevent this by **specifying full path to target when making link**: **$ ln -s /home/bob/Documents/original.txt softlink**
+* Link will work wherever you move the link, because **link points to absolute location of target. View with ls**:
+<pre>$ <strong>ls -lh</strong>
+total 112K
+lrwxrwxrwx 1 bob bob   40 Jun  7 19:34 softlink -&gt; /home/carol/Documents/original.txt</pre>
 ##Check for Understanding Questions
 1. 
 2. 
