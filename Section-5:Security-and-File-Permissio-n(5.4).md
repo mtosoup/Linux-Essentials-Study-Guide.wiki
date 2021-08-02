@@ -34,7 +34,10 @@ drwxrwxrwt 16 root root 4,0K Jun  7 09:15 /var/tmp/</pre>
 ***
  
 ##Understanding Links
-*  
+* **Two link types on Linux system**: 
+1. **Symbolic links(soft links)**-points to path of another file. If file is deleted, the link exists but is useless.
+2. **Hard links**-Like second name of original file not duplicates. They are additional entries to file system pointing to same place(inode) on disk.
+* inode=data structure that stores attributes for object(file or directory) o
 ***
 
 ##Working with Hard Links
