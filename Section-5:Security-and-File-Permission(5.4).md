@@ -5,7 +5,8 @@
 ***
  
 ##Temporary Files
-*  
+* Where programs keep data needed for a short time.
+* Data comes running processes, crash logs, scratch files from autosave, intermediary files from file conversion, cache files, and more.
 ***
 
 ##Location of temp Files 
