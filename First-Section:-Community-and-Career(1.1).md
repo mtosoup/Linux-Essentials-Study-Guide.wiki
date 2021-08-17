@@ -120,7 +120,7 @@
 2. What are the most prevalent environments/platforms where Linux is incorporated? List 3 environments/platforms and 1 distro you can use for each.
 *  **Smartphone, desktop and server**. Used by **Android on smartphones**. **On desktop and server**, it can be used by any **distribution suitable with the functionality of that machine**, from **Debian, Ubuntu to CentOS and RHEL**.
 3. When choosing a Linux distro, What 4 things should you considered?
-*  **Cost, performance, scalability, stability**, and the** hardware demand of the system**.
+*  **Cost, performance, scalability, stability**, and the **hardware demand of the system**.
 4. Besides smartphones, list 3 devices that use Android OS.
 *  **Smart TVs, tablet computers, Android Auto, and smartwatches**.
 5. What are 3 advantages of cloud computing?
