@@ -105,7 +105,7 @@
 ***
 ### Check for Understanding
 1. How does Ubuntu differ from Debian? List 2 Aspects.
-2. What are the most prevelant environments/platforms where Linux is incorporated? List 3 environments/platforms and 1 distro you can use for each.
+2. What are the most prevalent environments/platforms where Linux is incorporated? List 3 environments/platforms and 1 distro you can use for each.
 3. When choosing a Linux distro, What 4 things should you considered?
 4. Besides smartphones, list 3 devices that use Android OS.
 5. What are 3 advantages of cloud computing?
@@ -115,12 +115,20 @@
 3. What are 3 common and 2 different distros offered by AWS and GCP?
 ***
 ### Check for Understanding Answers
-1. **Ubuntu** is based on a **snapshot of Debian**. However, there are differences between them. One **difference** is **applicability for beginners**. **Ubuntu** is **recommended** for its **ease of use**. **Debian** is recommended for **more advanced users**. The major **difference** is the **complexity of the user configuration **that **Ubuntu doesn’t require during the installation **process. Another **difference** is the **stability** of each distribution. **Debian is more stable** compared to Ubuntu. **Debian receives fewer updates** that are tested in detail and the entire operating system is more stable. **Ubuntu enables** the **user to use the latest releases** of software and all the **new technologies**.
-2. **Smartphone, desktop and server**. Used by **Android on smartphones**. **On desktop and server**, it can be used by any **distribution suitable with the functionality of that machine**, from **Debian, Ubuntu to CentOS and RHEL**.
-3. **Cost, performance, scalability, stability**, and the** hardware demand of the system**.
-4. **Smart TVs, tablet computers, Android Auto, and smartwatches**.
-5. **Flexibility, easy to recover, and low use cost**. Services are **easy to implement and scale**, depending on the business requirements. It enables **businesses to recover from incidents faster and with less repercussions**. It **reduces operation costs**, as it **allows to pay** just for the **resources that a business uses,** on a **subscription-based** model.
+1. How does Ubuntu differ from Debian? List 2 Aspects.
+*  **Ubuntu** is based on a **snapshot of Debian**. However, there are differences between them. One **difference** is **applicability for beginners**. **Ubuntu** is **recommended** for its **ease of use**. **Debian** is recommended for **more advanced users**. The major **difference** is the **complexity of the user configuration **that **Ubuntu doesn’t require during the installation **process. Another **difference** is the **stability** of each distribution. **Debian is more stable** compared to Ubuntu. **Debian receives fewer updates** that are tested in detail and the entire operating system is more stable. **Ubuntu enables** the **user to use the latest releases** of software and all the **new technologies**.
+2. What are the most prevalent environments/platforms where Linux is incorporated? List 3 environments/platforms and 1 distro you can use for each.
+*  **Smartphone, desktop and server**. Used by **Android on smartphones**. **On desktop and server**, it can be used by any **distribution suitable with the functionality of that machine**, from **Debian, Ubuntu to CentOS and RHEL**.
+3. When choosing a Linux distro, What 4 things should you considered?
+*  **Cost, performance, scalability, stability**, and the** hardware demand of the system**.
+4. Besides smartphones, list 3 devices that use Android OS.
+*  **Smart TVs, tablet computers, Android Auto, and smartwatches**.
+5. What are 3 advantages of cloud computing?
+*  **Flexibility, easy to recover, and low use cost**. Services are **easy to implement and scale**, depending on the business requirements. It enables **businesses to recover from incidents faster and with less repercussions**. It **reduces operation costs**, as it **allows to pay** just for the **resources that a business uses,** on a **subscription-based** model.
 ### Exploring Answers
-1. **CentOS** is one of the **most suitable** distributions to be used by **business**. It **incorporates** all **Red Hat products**, **while being free** to use. **Ubuntu LTS **releases **guarantee support** for a **longer period of time**. The **stable versions of Debian GNU/Linux **are also used.
-2. **Raspberry Pi is small, low cost, can handle web traffic, and many other functionalities**. Used as a **server, firewall**, and can be used as the **main board** for robots, and other small devices.
-3. **Common distros** are **Ubuntu, CentOS, and RHEL**. **Amazon** has **Amazon Linux and Kali**, **Google **has **FreeBSD and Windows Servers**.
+1. Which distros are best for a business that wants to reduce licensing costs and keep performance at it highest? Explain choices.
+*  **CentOS** is one of the **most suitable** distributions to be used by **business**. It **incorporates** all **Red Hat products**, **while being free** to use. **Ubuntu LTS **releases **guarantee support** for a **longer period of time**. The **stable versions of Debian GNU/Linux **are also used.
+2. What advantages does the Raspberry Pi have and how can they function in business?
+*  **Raspberry Pi is small, low cost, can handle web traffic, and many other functionalities**. Used as a **server, firewall**, and can be used as the **main board** for robots, and other small devices.
+3. What are 3 common and 2 different distros offered by AWS and GCP?
+*  **Common distros** are **Ubuntu, CentOS, and RHEL**. **Amazon** has **Amazon Linux and Kali**, **Google **has **FreeBSD and Windows Servers**.
