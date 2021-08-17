@@ -120,7 +120,7 @@
 3. **Cost, performance, scalability, stability**, and the** hardware demand of the system**.
 4. **Smart TVs, tablet computers, Android Auto, and smartwatches**.
 5. **Flexibility, easy to recover, and low use cost**. Services are **easy to implement and scale**, depending on the business requirements. It enables **businesses to recover from incidents faster and with less repercussions**. It **reduces operation costs**, as it **allows to pay** just for the **resources that a business uses,** on a **subscription-based** model.
-### Exploring Questions
+### Exploring Answers
 1. **CentOS** is one of the **most suitable** distributions to be used by **business**. It **incorporates** all **Red Hat products**, **while being free** to use. **Ubuntu LTS **releases **guarantee support** for a **longer period of time**. The **stable versions of Debian GNU/Linux **are also used.
 2. **Raspberry Pi is small, low cost, can handle web traffic, and many other functionalities**. Used as a **server, firewall**, and can be used as the **main board** for robots, and other small devices.
 3. **Common distros** are **Ubuntu, CentOS, and RHEL**. **Amazon** has **Amazon Linux and Kali**, **Google **has **FreeBSD and Windows Servers**.
