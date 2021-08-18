@@ -36,17 +36,14 @@
 * **Enterprise solution software** for easily using **Linux** in **professional server environments**.
 * **Some elements** are **fee-based subscriptions** or **licenses**.
 * Use **rpm package format**.
-1. **CentOS** = **free** source code of** RHEL **and **compiles** to a **free distro** **without commercial support**.
-* **Optimized **for **server environment** like RHEL.
-2. **Fedora **project founded in **2003** **aim**ed at **desktop** computers.
+1. **CentOS** = **free** source code of **RHEL** and **compiles** to a **free distro** **without commercial support**.
+* **Optimized** for **server environment** like RHEL.
+2. **Fedora** project founded in **2003** **aimed** at **desktop** computers.
 * Initiated and maintained by Red Hat.
 * Progressive, new tech adopter, test-bed for new tech that may be included in RHEL.
 ***
-
-
-
 ### SUSE Family
-* **Unix service provider** founded in **Germany****** in **1992**.
+* **Unix service provider** founded in **Germany** in **1992**.
 * **Version 1** of **SUSE Linux** released in **1994**.
 * **Mostly known for YaST** configuration tool.
 * Tool allows **administrators** to **install** and **configure** **software **and **hardware**, **set** up **servers** and **networks**.
