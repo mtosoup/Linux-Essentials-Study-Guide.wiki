@@ -61,10 +61,10 @@
 * **Combo** of ****computer hardware**** and **software** made to have a **certain function** in a **larger system**.
 * Usually **help control other devices**.
 * Found in **auto**, **medical**, **military** **apps**.
-* To **use embedded systems** a **variety of operating systems** **based** on the** Linux Kernel** was developed.
+* To **use embedded systems** a **variety of operating systems** **based** on the **Linux Kernel** was developed.
 * Many **Smart devices** have **Linux kernel based OS** running.
 * **Embedded software accesses **the **hardware** and** makes** it **usable**.
-* **Advantages** of embedded software = **cross vendor** platform **compatible**, **development**, **support**, and **no **license **fee**.
+* **Advantages** of embedded software = **cross vendor** platform **compatible**, **development**, **support**, and **no** license **fee**.
 * 2 most popular** embedded software projects** are **Android** and **Raspbian**.
 1. **Android** = mainly **mobile OS** by **Google**. **Android Inc**. founded in **2003**.
 * **Originally** created as **OS** for **digital cameras**.
