@@ -16,12 +16,12 @@
 ***
 
 ### Debian Family
-* **Debian Family **uses **dpkg** **package manager **for **software management** on OS.
+* **Debian Family** uses **dpkg** **package manager** for **software management** on OS.
 ***Voluntary** community **members maintain packages** installed by package manger.
 * **Deb** package **format** **specifies** software **install** and **default configuration**.
 * **Package** = software **bundle**, corresponding **configuration**, and **docs** that make **install**, **updates**, and **use easier**.
 1.  **Debian GNU/Linux** = **biggest** distro of **Debian family**.
-* **Started **by **Ian Murdock** in 1993.
+* **Started** by **Ian Murdock** in 1993.
 *  **Purpose** = **reliable** OS.
 * **Freedom** of user to **use, study, distribute, improve software** of OS.(Richard Stallman's vision)
 * **No proprietary** software = **default**
