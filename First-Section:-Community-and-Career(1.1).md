@@ -27,7 +27,7 @@
 * **No proprietary** software = **default**.
 2. **Ubuntu** created in **2004** by **Mark Shuttleworth** and his team. 
 *  Provide a **simple** to use **Linux desktop environment**,**free software** to all, and **cut cost** of pro services.
-* **6 month release** schedule and **long-term **support release every **2 years**.
+* **6 month release** schedule and **long-term** support release every **2 years**.
 ***
 
 ### Red Hat Family
