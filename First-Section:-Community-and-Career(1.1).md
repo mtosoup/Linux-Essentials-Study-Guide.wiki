@@ -46,7 +46,7 @@
 * **Unix service provider** founded in **Germany** in **1992**.
 * **Version 1** of **SUSE Linux** released in **1994**.
 * **Mostly known for YaST** configuration tool.
-* Tool allows **administrators** to **install** and **configure** **software **and **hardware**, **set** up **servers** and **networks**.
+* Tool allows **administrators** to **install** and **configure** **software** and **hardware**, **set** up **servers** and **networks**.
 * **SUSE Linux Enterprise Server** = **commercial** edition suitable for **enterprise** and **production deployment**.
 * Distro can be **server** or **desktop** with **fit-for-purpose packages**.
 1. **openSUSE** project = **free** with the **opportunity** to **test** and **develop SUSE**.
