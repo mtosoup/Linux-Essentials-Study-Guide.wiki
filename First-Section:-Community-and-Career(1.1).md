@@ -24,9 +24,9 @@
 * **Started** by **Ian Murdock** in 1993.
 *  **Purpose** = **reliable** OS.
 * **Freedom** of user to **use, study, distribute, improve software** of OS.(Richard Stallman's vision)
-* **No proprietary** software = **default**
-2. **Ubuntu** created in **2004** by **Mark Shuttleworth** and his team 
-*  Provide a **simple **to use **Linux desktop environment**,** free software **to all, and **cut cost** of pro services.
+* **No proprietary** software = **default**.
+2. **Ubuntu** created in **2004** by **Mark Shuttleworth** and his team. 
+*  Provide a **simple** to use **Linux desktop environment**,**free software** to all, and **cut cost** of pro services.
 * **6 month release** schedule and **long-term **support release every **2 years**.
 ***
 
