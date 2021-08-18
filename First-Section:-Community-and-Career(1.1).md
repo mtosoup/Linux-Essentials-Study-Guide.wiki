@@ -2,7 +2,7 @@
 ## About Linux
 * Started by **Linus Torvalds** in 1991 who was **inspired by Unix**.
 * **Unix** was for **"small" computers**. "small" means **< $1,000,000**.
-* Linus saw **Unix** was** not available on office computers based on x86 platform** so he wanted to solve this problem.
+* Linus saw **Unix** was **not available on office computers based on x86 platform** so he wanted to solve this problem.
 * **Linux **uses ideas of Unix** without Unix code**.
 * Linux is **free** to use by anyone.
 
