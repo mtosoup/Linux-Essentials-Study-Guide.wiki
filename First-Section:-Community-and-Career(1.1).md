@@ -65,17 +65,17 @@
 * Many **Smart devices** have **Linux kernel based OS** running.
 * **Embedded software accesses **the **hardware** and** makes** it **usable**.
 * **Advantages** of embedded software = **cross vendor** platform **compatible**, **development**, **support**, and **no** license **fee**.
-* 2 most popular** embedded software projects** are **Android** and **Raspbian**.
+* 2 most popular **embedded software projects** are **Android** and **Raspbian**.
 1. **Android** = mainly **mobile OS** by **Google**. **Android Inc**. founded in **2003**.
 * **Originally** created as **OS** for **digital cameras**.
-* **Bought** by **Google **in **2005** and transformed into **one of** the **largest mobile operating systems**.
+* **Bought** by **Google** in **2005** and transformed into **one of** the **largest mobile operating systems**.
 * **Base of Android** is **modified Linux kernel** with **added open source software**.
-* Used for **touchscreen** devices, **TV**, and** watches**,** game consoles**, **digital cameras**, and **PC**s.
+* Used for **touchscreen** devices, **TV**, and **watches**,** game consoles**, **digital cameras**, and **PCs**.
 * Available in open source as **Android Open Source Project(AOSP)**.
 * **Google** offers **proprietary components** with **open source core of Android**.
 * Components include Google Calendar, Google Maps, GMail, Chrome Browser, and Google Play Store which helps with app installation. 
 * Almost all shipped **Android mobile devices** in **Europe** and** America **have **proprietary Google software**.
-* **Advantages **on embedded devices = OS is **intuitive** and **easy to use with GUI**, easy to find help due to **large development community**, **supported **by most **hardware vendors** with **Android driver**, **cost effective to prototype** a whole system.
+* **Advantages** on embedded devices = OS is **intuitive** and **easy to use with GUI**, easy to find help due to **large development community**, **supported** by most **hardware vendors** with **Android driver**, **cost effective to prototype** a whole system.
 2. Raspbian and the Raspberry Pi 
 * **Raspberry Pi** = **low cost credit-card sized computer** that can be **used** as a **desktop computer** or in an **embedded Linux system**.
 * Raspberry Pi Foundation = educational charity in UK to teach kids to learn programming and computer functionality.
@@ -84,18 +84,18 @@
 * **GPIO allows use of RaPi** **as** a **hardware development platform**.
 * Used in **DIY projects** and **industrial prototyping** when **developing embedded systems**.
 * **RaPi** uses **ARM processors**. Various operating systems, like** Linux**, **run on RaPi**.
-* **RaPi OS** is **start**ed from **SD memory card**.(**No HDD**)
+* **RaPi OS** is **started** from **SD memory card**.(**No HDD**)
 * **Raspbian distro** is part of **Debian family**.
 * **Raspbian** is **customized for RaPi hardware** and has **35000+ optimized packages**.
 * **Kodi** makes **Raspberry** Pi a **media center**.
 ***
 ### Linux + Cloud
-* **Cloud computing** = **consuming computing resources** by **purchase** from a **public cloud** provider or **running **a **private cloud**.
+* **Cloud computing** = **consuming computing resources** by **purchase** from a **public cloud** provider or **running** a **private cloud**.
 * **Linux runs 90%** of **public cloud workload**.(2017 report)
 * **Every cloud provider** offers **forms** **of Linux**.
 * **Usually** offered as **Infrastructure as a Service(IaaS)**.
-* **IaaS instances **are **virtual machines** **provisioned** quickly in the **cloud**.
-* **Providers offer images** with installations of both **popular Linux distros **along **with their own versions** of **Linux**.
+* **IaaS instances** are **virtual machines** **provisioned** quickly in the **cloud**.
+* **Providers offer images** with installations of both **popular Linux distros** along **with their own versions** of **Linux**.
 * Cloud **user chooses** an **image** and can **use** a cloud **instance running** their Linux **distribution choice**.
 * Cloud **providers add tools to images** to **change installation** to a **specific cloud instance**.
 * **Tools** can **extend** the **file systems** of the image to **fit** the **virtual machine's hard disk**.
@@ -124,8 +124,8 @@
 *  **Flexibility, easy to recover, and low use cost**. Services are **easy to implement and scale**, depending on the business requirements. It enables **businesses to recover from incidents faster and with less repercussions**. It **reduces operation costs**, as it **allows to pay** just for the **resources that a business uses,** on a **subscription-based** model.
 ### Exploring Answers
 1. Which distros are best for a business that wants to reduce licensing costs and keep performance at it highest? Explain choices.
-*  **CentOS** is one of the **most suitable** distributions to be used by **business**. It **incorporates** all **Red Hat products**, **while being free** to use. **Ubuntu LTS **releases **guarantee support** for a **longer period of time**. The **stable versions of Debian GNU/Linux **are also used.
+*  **CentOS** is one of the **most suitable** distributions to be used by **business**. It **incorporates** all **Red Hat products**, **while being free** to use. **Ubuntu LTS **releases** guarantee support** for a **longer period of time**. The **stable versions of Debian GNU/Linux **are also used.
 2. What advantages does the Raspberry Pi have and how can they function in business?
 *  **Raspberry Pi is small, low cost, can handle web traffic, and many other functionalities**. Used as a **server, firewall**, and can be used as the **main board** for robots, and other small devices.
 3. What are 3 common and 2 different distros offered by AWS and GCP?
-*  **Common distros** are **Ubuntu, CentOS, and RHEL**. **Amazon** has **Amazon Linux and Kali**, **Google **has **FreeBSD and Windows Servers**.
+*  **Common distros** are **Ubuntu, CentOS, and RHEL**. **Amazon** has **Amazon Linux and Kali**, **Google** has **FreeBSD and Windows Servers**.
