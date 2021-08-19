@@ -2,7 +2,7 @@
 ## Intro
 * App is a program tied to user performed tasks.
 * Linux has office apps, browsers, media players, editors, etc.
-* A choice of apps to perform a certain job
+* A choice of apps to perform a certain job.
 ***
 ## Software Packages
 * Most distros offer pre-installed default apps.
